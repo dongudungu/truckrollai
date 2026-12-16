@@ -24,7 +24,7 @@
   <!-- Analytics: set GA4_MEASUREMENT_ID in build_site.py and rebuild to add the Google tag. -->
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://dongudungu.github.io/truckrollai/#website","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/","description":"TruckRoll AI publishes plain, price-checked guides to AI, software and automation for one-to-five truck HVAC, plumbing and home service shops.","inLanguage":"en-US","publisher":{"@id":"https://dongudungu.github.io/truckrollai/#organization"}},{"@type":"Organization","@id":"https://dongudungu.github.io/truckrollai/#organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"}]}</script>
 </head>
-<body>
+<body id="top">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-inner">
@@ -40,14 +40,27 @@
 <main id="main">
   <section class="hero">
     <div class="wrap hero-inner">
-      <p class="eyebrow">AI &amp; software guides for home service shops</p>
-      <h1>The AI stack for one-to-five truck home service shops.</h1>
-      <p class="hero-lead">Plain, price-checked guides to the software and AI tools being sold to HVAC, plumbing and electrical shops — what it costs, what it actually does, and where it is a waste of money.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="blog/ai-receptionist-cost-for-home-service-contractors/">Read the AI receptionist price guide <span aria-hidden="true">→</span></a>
-        <a class="btn btn-secondary" href="#articles">Browse all guides</a>
+      <div class="hero-copy">
+        <p class="eyebrow">AI &amp; software guides for home service shops</p>
+        <h1>The AI stack for one-to-five truck home service shops.</h1>
+        <p class="hero-lead">Plain, price-checked guides to the software and AI tools being sold to HVAC, plumbing and electrical shops — what it costs, what it actually does, and where it is a waste of money.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="blog/ai-receptionist-cost-for-home-service-contractors/">Read the AI receptionist price guide <span aria-hidden="true">→</span></a>
+          <a class="btn btn-secondary" href="#articles">Browse all guides</a>
+        </div>
+        <p class="hero-note">Every price is read from the vendor's own page on the date shown in the article. Price tables are re-checked quarterly.</p>
       </div>
-      <p class="hero-note">Every price is read from the vendor's own page on the date shown in the article. Price tables are re-checked quarterly.</p>
+      <aside class="hero-card" aria-label="Price snapshot from the AI receptionist price guide">
+        <p class="hero-card-label">Price snapshot <span aria-hidden="true">·</span> Dec 2026</p>
+        <ul class="hero-card-rows">
+          <li><span class="hero-card-name">Receptionish</span><span class="hero-card-price">$49<small>/mo</small></span></li>
+          <li><span class="hero-card-name">Goodcall</span><span class="hero-card-price">$79<small>/mo</small></span></li>
+          <li><span class="hero-card-name">Voniq</span><span class="hero-card-price">$197<small>/mo</small></span></li>
+          <li><span class="hero-card-name">Sameday</span><span class="hero-card-price">$449<small>/mo</small></span></li>
+        </ul>
+        <p class="hero-card-foot">Entry prices for 4 of the 10 AI answering services compared, read from vendor pricing pages on Dec 17, 2026.</p>
+        <a class="hero-card-link" href="blog/ai-receptionist-cost-for-home-service-contractors/">See the full price table <span aria-hidden="true">→</span></a>
+      </aside>
     </div>
   </section>
 
@@ -96,12 +109,14 @@
     </div>
   </section>
 
-  <section class="wrap section section-muted" aria-labelledby="about-teaser-heading">
-    <div class="about-teaser">
-      <h2 id="about-teaser-heading">Why trust a price table?</h2>
-      <p>TruckRoll AI is a small independent publication for people who run home service businesses in the United States. We show the price with the date we read it, separate the writing AI is good at from the math it should never touch, and name the shops a tool is wrong for. <a href="about/">More about us</a>.</p>
-    </div>
-  </section>
+  <div class="section-muted">
+    <section class="wrap section" aria-labelledby="about-teaser-heading">
+      <div class="about-teaser">
+        <h2 id="about-teaser-heading">Why trust a price table?</h2>
+        <p>TruckRoll AI is a small independent publication for people who run home service businesses in the United States. We show the price with the date we read it, separate the writing AI is good at from the math it should never touch, and name the shops a tool is wrong for. <a href="about/">More about us</a>.</p>
+      </div>
+    </section>
+  </div>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-inner">
