@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dongudungu.github.io/truckrollai/sitemap.xml

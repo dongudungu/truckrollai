@@ -1,0 +1,8 @@
+# ads.txt — TruckRoll AI
+# Placeholder. AdSense is intentionally NOT enabled yet (the plan is to apply
+# after ~3 months and 20+ articles). Do not add ad code before approval.
+#
+# After AdSense approves the site, replace the commented line below with your
+# real publisher ID (AdSense > Account > Account information > Publisher ID,
+# it looks like pub-0000000000000000) and remove the leading '#':
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
