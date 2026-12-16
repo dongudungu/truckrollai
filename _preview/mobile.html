@@ -12,6 +12,20 @@
     iframe { display: block; border: 0; width: 390px; height: 2600px; background: #fff; }
     iframe.narrow { width: 360px; }
   </style>
+  <script>
+    function bust() {
+      document.querySelectorAll('iframe').forEach(function (f) {
+        try {
+          var d = f.contentDocument;
+          d.querySelectorAll('link[rel="stylesheet"]').forEach(function (l) {
+            if (l.href.indexOf('v=') < 0) l.href = l.href.split('?')[0] + '?v=' + Date.now();
+          });
+        } catch (e) {}
+      });
+    }
+    document.addEventListener('DOMContentLoaded', function () { setTimeout(bust, 1200); });
+    window.addEventListener('load', function () { setTimeout(bust, 1500); });
+  </script>
 </head>
 <body>
   <div class="phones">
