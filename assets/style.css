@@ -713,6 +713,8 @@ a:hover { color: var(--accent-strong); }
   -moz-appearance: textfield;
 }
 .calc-cell:focus { border-color: var(--accent); outline: 3px solid var(--accent); outline-offset: 1px; }
+.calc-cell::-webkit-outer-spin-button,
+.calc-cell::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 .calc-row-del {
   width: 2.1rem;
   height: 2.1rem;
