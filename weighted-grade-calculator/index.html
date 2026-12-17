@@ -222,7 +222,7 @@
     scoreEl.setAttribute('min', '0');
     scoreEl.setAttribute('max', '150');
     scoreEl.setAttribute('step', '0.1');
-    scoreEl.setAttribute('placeholder', 'Score %');
+    scoreEl.setAttribute('placeholder', 'Score');
     scoreEl.setAttribute('aria-label', 'Score for this category, in percent');
     scoreEl.setAttribute('autocomplete', 'off');
     scoreEl.value = (seed.score === undefined || seed.score === null) ? '' : String(seed.score);
@@ -234,7 +234,7 @@
     weightEl.setAttribute('min', '0');
     weightEl.setAttribute('max', '100');
     weightEl.setAttribute('step', '0.1');
-    weightEl.setAttribute('placeholder', 'Weight %');
+    weightEl.setAttribute('placeholder', 'Weight');
     weightEl.setAttribute('aria-label', 'Weight for this category, in percent');
     weightEl.setAttribute('autocomplete', 'off');
     weightEl.value = (seed.weight === undefined || seed.weight === null) ? '' : String(seed.weight);

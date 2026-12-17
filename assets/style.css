@@ -695,7 +695,7 @@ a:hover { color: var(--accent-strong); }
   color: var(--muted);
 }
 .calc-row-head span:nth-child(2),
-.calc-row-head span:nth-child(3) { text-align: right; }
+.calc-row-head span:nth-child(3) { text-align: left; }
 .calc-row { border-top: 1px solid var(--border); }
 .calc-row:first-child { border-top: 0; }
 .calc-cell {
