@@ -183,8 +183,8 @@
     var needed = (tgt - cur * (1 - w)) / w;
     var lowest = cur * (1 - w);
     var highest = cur * (1 - w) + 100 * w;
-    rangeEl.textContent = 'With a ' + fmt(cur) + '% going in, the lowest you can finish with is ' +
-      fmt(lowest) + '% and the highest is ' + fmt(highest) + '.';
+    rangeEl.textContent = 'Going in at ' + fmt(cur) + '%, the lowest you can finish with is ' +
+      fmt(lowest) + '% and the highest is ' + fmt(highest) + '%.';
     if (needed > 100) {
       outEl.textContent = fmt(needed) + '%';
       outEl.className = 'calc-value calc-value-warn';
