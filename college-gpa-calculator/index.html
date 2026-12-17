@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College GPA Calculator — Semester and Cumulative GPA (4.0 Scale) | TruckRoll AI</title>
+  <meta name="description" content="Free college GPA calculator on the 4.0 scale: enter courses, credits and letter grades to get your semester GPA, and add the GPA you already have to see your cumulative GPA.">
+  <link rel="canonical" href="https://dongudungu.github.io/truckrollai/college-gpa-calculator/">
+  <meta property="og:site_name" content="TruckRoll AI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="College GPA Calculator — Semester and Cumulative GPA (4.0 Scale)">
+  <meta property="og:description" content="Free college GPA calculator on the 4.0 scale: enter courses, credits and letter grades to get your semester GPA, and add the GPA you already have to see your cumulative GPA.">
+  <meta property="og:url" content="https://dongudungu.github.io/truckrollai/college-gpa-calculator/">
+  <meta property="og:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TruckRoll AI — plain, price-checked guides for home service shops">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta name="theme-color" content="#0f1c2a">
+  <meta name="color-scheme" content="light dark">
+  <meta name="google-site-verification" content="w_bFUxRUcsNczt0t7jTHujs8_uF7z_VXFFeXUVn1qmw">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2510N9W4TK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2510N9W4TK');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://dongudungu.github.io/truckrollai/college-gpa-calculator/#calculator","name":"College GPA Calculator — Semester and cumulative GPA (4.0 scale)","url":"https://dongudungu.github.io/truckrollai/college-gpa-calculator/","description":"Free college GPA calculator on the 4.0 scale: enter courses, credits and letter grades to get your semester GPA, and add the GPA you already have to see your cumulative GPA.","applicationCategory":"EducationalApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"inLanguage":"en-US"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is college GPA calculated?","acceptedAnswer":{"@type":"Answer","text":"GPA = total quality points ÷ total credit hours. Each course contributes its grade points times its credits: a 4-credit B (3.0) adds 12 quality points, a 3-credit A (4.0) adds 12. Add every graded course, then divide by the credits you were graded on. Credits, not course count, is what makes a four-credit C hurt more than a one-credit A helps."}},{"@type":"Question","name":"What is the difference between semester GPA and cumulative GPA?","acceptedAnswer":{"@type":"Answer","text":"Semester GPA counts only this term's courses. Cumulative GPA is every graded course on your transcript: cumulative = (prior GPA × prior credits + this term's quality points) ÷ (prior credits + this term's credits). Enter both numbers in the boxes above the course list and the calculator does that addition for you."}},{"@type":"Question","name":"Does this calculator work on a 4.3 or 5.0 scale?","acceptedAnswer":{"@type":"Answer","text":"The grade points here are the standard 4.0 scale, with A+ capped at 4.0. If your school awards 4.3 for an A+ or grades on a 5.0 scale, the letter-to-point table in your catalog replaces the one used here — but the method is identical, and the credits-weighted result still shows how a term moves your average. Many schools also publish a conversion table from their own scale to 4.0."}},{"@type":"Question","name":"How many credits of straight A does it take to raise my GPA?","acceptedAnswer":{"@type":"Answer","text":"Credits of A grades needed = (target GPA × current credits − current quality points) ÷ (4.0 − target GPA). At 3.10 with 60 credits completed, reaching 3.30 takes 17.2 credits of straight A — one heavy term. Reaching 3.50 from the same place takes 48 credits, which is most of two years of perfect grades."}},{"@type":"Question","name":"Are pass/fail, transfer and repeated courses counted?","acceptedAnswer":{"@type":"Answer","text":"Usually not the way people assume. A pass/fail course normally earns credits but no quality points, so it lifts the credit total without lifting the GPA numerator. Transfer credits often appear as credit with no grade. A repeated course either replaces the first attempt or averages with it, depending on the school's grade-forgiveness policy. The calculator only knows what you type into it."}},{"@type":"Question","name":"Why is my school's GPA different from this calculator?","acceptedAnswer":{"@type":"Answer","text":"Four usual reasons: the school does not use plus and minus grades at all (so an A− is a 4.0 there), a repeated course is handled by a policy rule, a W, IP or NG grade is excluded from the arithmetic, or the registrar rounds differently. A gap of 0.03 or less is almost always one of those; a larger gap usually means a missing course or the wrong credit value."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dongudungu.github.io/truckrollai/"},{"@type":"ListItem","position":2,"name":"College GPA calculator","item":"https://dongudungu.github.io/truckrollai/college-gpa-calculator/"}]}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="TruckRoll AI — home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../#articles">Articles</a>
+      <a href="../#calculators">Free calculators</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container page calc-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../">Home</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">College GPA calculator</span>
+  </nav>
+  <header class="post-header page-header">
+    <p class="eyebrow">Free tool <span aria-hidden="true">·</span> no sign-up</p>
+    <h1>College GPA calculator</h1>
+    <p class="dek">Enter each course, its credits and the letter grade. The calculator returns your semester GPA on the 4.0 scale — and, if you add the GPA and credits you already have, the cumulative GPA this term leaves you with.</p>
+  </header>
+
+  <section class="calc-card" aria-labelledby="calc-heading">
+    <h2 class="calc-card-title" id="calc-heading">Semester and cumulative GPA calculator</h2>
+    <form id="gpa-form" novalidate>
+      <div class="calc-grid calc-grid-2">
+        <div class="calc-field">
+          <label for="gpa-prior">Cumulative GPA before this term <span>(optional)</span></label>
+          <input id="gpa-prior" name="prior" type="number" inputmode="decimal" min="0" max="5" step="0.01" placeholder="3.42" autocomplete="off">
+          <p class="calc-help">On the same scale as the courses below. Leave it empty to see this term alone.</p>
+        </div>
+        <div class="calc-field">
+          <label for="gpa-prior-credits">Credits behind that GPA <span>(optional)</span></label>
+          <input id="gpa-prior-credits" name="prior-credits" type="number" inputmode="decimal" min="0" step="1" placeholder="58" autocomplete="off">
+          <p class="calc-help">Total credits completed before this term, not this term's.</p>
+        </div>
+      </div>
+
+      <div class="calc-rows">
+        <div class="calc-row-head" aria-hidden="true"><span>Course (optional)</span><span>Credits</span><span>Grade</span><span></span></div>
+        <div id="gpa-rows"></div>
+      </div>
+      <p class="calc-row-actions"><button type="button" class="calc-add" id="gpa-add">+ Add course</button><span class="calc-total" id="gpa-total">No credits entered yet</span></p>
+    </form>
+
+    <div class="calc-result" role="status" aria-live="polite">
+      <p class="calc-result-label">Semester GPA <span aria-hidden="true">·</span> 4.0 scale</p>
+      <p class="calc-value" id="gpa-semester">—</p>
+      <p class="calc-message" id="gpa-message">Add the credits for at least one course.</p>
+      <div class="calc-stats">
+        <div class="calc-stat"><p class="calc-stat-label">Cumulative GPA</p><p class="calc-stat-value" id="gpa-cumulative">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Credits this term</p><p class="calc-stat-value" id="gpa-credits">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Quality points</p><p class="calc-stat-value" id="gpa-points">—</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="prose">
+    <p><strong>The short answer:</strong> GPA = quality points ÷ credit hours. Each letter grade is worth grade points — A 4.0, B 3.0, C 2.0, D 1.0, F 0.0, with plus and minus steps in between — and every course contributes grade points × credits. A 3-credit A− (11.1), a 4-credit B+ (13.2) and a 3-credit A (12.0) add up to 36.3 quality points over 10 credits: a <strong>3.63</strong> semester GPA.</p>
+
+    <h2>How college GPA is calculated on the 4.0 scale</h2>
+    <p><strong>GPA = total quality points ÷ total credit hours</strong>, where a course's quality points = grade points × its credits.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Letter grade</th><th scope="col">Grade points</th><th scope="col">Quality points in a 3-credit course</th></tr></thead>
+      <tbody>
+        <tr><td>A+</td><td>4.0*</td><td>12.0</td></tr>
+        <tr><td>A</td><td>4.0</td><td>12.0</td></tr>
+        <tr><td>A−</td><td>3.7</td><td>11.1</td></tr>
+        <tr><td>B+</td><td>3.3</td><td>9.9</td></tr>
+        <tr><td>B</td><td>3.0</td><td>9.0</td></tr>
+        <tr><td>B−</td><td>2.7</td><td>8.1</td></tr>
+        <tr><td>C+</td><td>2.3</td><td>6.9</td></tr>
+        <tr><td>C</td><td>2.0</td><td>6.0</td></tr>
+        <tr><td>C−</td><td>1.7</td><td>5.1</td></tr>
+        <tr><td>D+</td><td>1.3</td><td>3.9</td></tr>
+        <tr><td>D</td><td>1.0</td><td>3.0</td></tr>
+        <tr><td>D−</td><td>0.7</td><td>2.1</td></tr>
+        <tr><td>F</td><td>0.0</td><td>0.0</td></tr>
+      </tbody>
+    </table></div>
+    <p class="table-hint" aria-hidden="true">Swipe the table sideways to see every column <span aria-hidden="true">→</span></p>
+    <p>*Most US colleges cap an A+ at 4.0; a minority award 4.3. Some schools do not use plus or minus grades at all, so an A− is simply a 4.0 there. The catalog's grade-point table is the version that counts.</p>
+
+    <h3>Worked example: one term</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Course</th><th scope="col">Credits</th><th scope="col">Grade</th><th scope="col">Grade points</th><th scope="col">Quality points</th></tr></thead>
+      <tbody>
+        <tr><td>Intro to Statistics</td><td>3</td><td>A−</td><td>3.7</td><td>11.1</td></tr>
+        <tr><td>Microeconomics</td><td>4</td><td>B+</td><td>3.3</td><td>13.2</td></tr>
+        <tr><td>English Composition</td><td>3</td><td>A</td><td>4.0</td><td>12.0</td></tr>
+        <tr><td><strong>Term total</strong></td><td><strong>10</strong></td><td></td><td></td><td><strong>36.3</strong></td></tr>
+      </tbody>
+    </table></div>
+    <p class="table-hint" aria-hidden="true">Swipe the table sideways to see every column <span aria-hidden="true">→</span></p>
+    <p>36.3 ÷ 10 = <strong>3.63</strong>. Note that the 4-credit B+ carried more weight than the 3-credit A−: same neighbourhood of letters, different effect on the term.</p>
+
+    <h2 id="cumulative">How one term moves the GPA you already have</h2>
+    <p>Cumulative GPA is not the average of your semester GPAs. It is all your quality points divided by all your credits:</p>
+    <p><strong>Cumulative GPA = (prior GPA × prior credits + this term's quality points) ÷ (prior credits + this term's credits)</strong></p>
+    <p>Say you started the term at 3.42 over 58 credits — 198.36 quality points on the transcript. Add this term's 36.3 quality points and 10 credits: 234.66 ÷ 68 = <strong>3.451</strong>, which your registrar will show as 3.45. A 3.63 term lifted a 3.42 cumulative by 0.03, and that is normal: the further into a degree you are, the less any single term can move the number. Enter your own prior GPA and credits in the two boxes above the course list to see the same arithmetic with your record.</p>
+
+    <h2>Semester GPA vs cumulative GPA</h2>
+    <ul>
+      <li><strong>Semester GPA</strong> answers "how did this term go?" — it is what academic-standing warnings and Dean's List thresholds look at.</li>
+      <li><strong>Cumulative GPA</strong> answers "how is the degree going?" — it is what scholarships, transfer applications, graduate school and most employer screens ask for.</li>
+      <li>A strong term that barely moves the cumulative is not a wasted term; it is the only route to a better cumulative. The reverse is also true: one bad term in your last year costs less than the same term as a first-year.</li>
+    </ul>
+
+    <h2>Three mistakes that make the number wrong</h2>
+    <ul>
+      <li><strong>Averaging course GPAs instead of weighting by credits.</strong> An A− in a 3-credit course and a C in a 4-credit course: the simple average of 3.7 and 2.0 is 2.85, but the real GPA is (3.7 × 3 + 2.0 × 4) ÷ 7 = 19.1 ÷ 7 = <strong>2.73</strong>. The heavier course sits where the damage is.</li>
+      <li><strong>Counting credits you have not finished.</strong> A course in progress has no grade, so it belongs in neither the numerator nor the denominator until the grade posts.</li>
+      <li><strong>Assuming a repeat replaces the first attempt.</strong> Grade forgiveness is a school policy, not arithmetic. Many schools average both attempts and show a note on the transcript; some replace, some exclude. Check the policy before you plan a retake around it.</li>
+    </ul>
+
+    <h2>How many credits of straight A does it take to move the GPA?</h2>
+    <p><strong>Credits of A grades needed = (target GPA × current credits − current quality points) ÷ (4.0 − target GPA)</strong>, where current quality points = current GPA × current credits.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Current GPA</th><th scope="col">Credits completed</th><th scope="col">Target GPA</th><th scope="col">Credits of straight A needed</th></tr></thead>
+      <tbody>
+        <tr><td>2.80</td><td>30</td><td>3.00</td><td><strong>6.0</strong></td></tr>
+        <tr><td>3.10</td><td>60</td><td>3.30</td><td><strong>17.2</strong></td></tr>
+        <tr><td>3.10</td><td>60</td><td>3.50</td><td><strong>48.0</strong></td></tr>
+        <tr><td>3.60</td><td>90</td><td>3.70</td><td><strong>30.0</strong></td></tr>
+      </tbody>
+    </table></div>
+    <p class="table-hint" aria-hidden="true">Swipe the table sideways to see every column <span aria-hidden="true">→</span></p>
+    <p>Read the second and third rows together: from 3.10 with 60 credits, one more 0.2 costs 17 credits of perfect grades, and the next 0.2 costs 31 more. That is the arithmetic behind "start early" — not advice, just division.</p>
+
+    <h2>What this calculator cannot know</h2>
+    <p>It knows the credits and letters you typed. It does not know your school's plus/minus rules, whether a repeated course replaces the first attempt, which credits transferred without a grade, or whether a course is on a pass/fail basis. Those live in the catalog and the registrar's system. If your number differs by a few hundredths, it is almost always rounding or a grade mode; if it differs by tenths, a course or its credit value is missing. If you are also trying to work out the score you need on a final exam, the <a href="../final-grade-calculator/">final grade calculator</a> takes the weighted average from here and turns it into a single number; the <a href="../weighted-grade-calculator/">weighted grade calculator</a> is the one to use while the term is still running.</p>
+
+    <h2>FAQ</h2>
+<details class="faq-item">
+<summary>How is college GPA calculated?</summary>
+<div class="faq-answer"><p>GPA = total quality points ÷ total credit hours. Each course contributes its grade points times its credits: a 4-credit B (3.0) adds 12 quality points, a 3-credit A (4.0) adds 12. Add every graded course, then divide by the credits you were graded on. Credits, not course count, is what makes a four-credit C hurt more than a one-credit A helps.</p></div>
+</details>
+<details class="faq-item">
+<summary>What is the difference between semester GPA and cumulative GPA?</summary>
+<div class="faq-answer"><p>Semester GPA counts only this term&#x27;s courses. Cumulative GPA is every graded course on your transcript: cumulative = (prior GPA × prior credits + this term&#x27;s quality points) ÷ (prior credits + this term&#x27;s credits). Enter both numbers in the boxes above the course list and the calculator does that addition for you.</p></div>
+</details>
+<details class="faq-item">
+<summary>Does this calculator work on a 4.3 or 5.0 scale?</summary>
+<div class="faq-answer"><p>The grade points here are the standard 4.0 scale, with A+ capped at 4.0. If your school awards 4.3 for an A+ or grades on a 5.0 scale, the letter-to-point table in your catalog replaces the one used here — but the method is identical, and the credits-weighted result still shows how a term moves your average. Many schools also publish a conversion table from their own scale to 4.0.</p></div>
+</details>
+<details class="faq-item">
+<summary>How many credits of straight A does it take to raise my GPA?</summary>
+<div class="faq-answer"><p>Credits of A grades needed = (target GPA × current credits − current quality points) ÷ (4.0 − target GPA). At 3.10 with 60 credits completed, reaching 3.30 takes 17.2 credits of straight A — one heavy term. Reaching 3.50 from the same place takes 48 credits, which is most of two years of perfect grades.</p></div>
+</details>
+<details class="faq-item">
+<summary>Are pass/fail, transfer and repeated courses counted?</summary>
+<div class="faq-answer"><p>Usually not the way people assume. A pass/fail course normally earns credits but no quality points, so it lifts the credit total without lifting the GPA numerator. Transfer credits often appear as credit with no grade. A repeated course either replaces the first attempt or averages with it, depending on the school&#x27;s grade-forgiveness policy. The calculator only knows what you type into it.</p></div>
+</details>
+<details class="faq-item">
+<summary>Why is my school&#x27;s GPA different from this calculator?</summary>
+<div class="faq-answer"><p>Four usual reasons: the school does not use plus and minus grades at all (so an A− is a 4.0 there), a repeated course is handled by a policy rule, a W, IP or NG grade is excluded from the arithmetic, or the registrar rounds differently. A gap of 0.03 or less is almost always one of those; a larger gap usually means a missing course or the wrong credit value.</p></div>
+</details>
+
+    <aside class="cta-box calc-cta" aria-label="Free final exam score sheet">
+      <p class="eyebrow">Free download</p>
+      <h2>Running this for five courses at once?</h2>
+      <p>The <strong>Final Exam Score Calculator</strong> is a one-page spreadsheet, free on Gumroad: five course rows, the grade you have so far, the final's weight and the letter you want. It returns the score the final has to be, and says so when a target is already secured or out of reach. Excel 2016+, Google Sheets or LibreOffice Calc — no account, no macros.</p>
+      <p class="cta-actions"><a class="btn btn-secondary" href="https://truckrollai.gumroad.com/l/final-exam-score-calculator?utm_source=blog&utm_medium=cta&utm_campaign=college-gpa-calculator" target="_blank" rel="noopener">Get the free sheet on Gumroad <span aria-hidden="true">→</span></a></p>
+      <p class="calc-help">Free · 2 files (XLSX + PDF) · instant download</p>
+    </aside>
+
+    <aside class="cta-box calc-cta" aria-label="Semester Command Center">
+      <p class="eyebrow">From the shop</p>
+      <h2>Track the GPA, not just this term's</h2>
+      <p>The <strong>Semester Command Center</strong> ($6.99) keeps the arithmetic this page does for one term: weighted grades per course, the needed-on-the-final number for each target, and three kinds of GPA — semester, cumulative with your prior credits, and the GPA you need next term to reach a goal. It also holds an editable grade scale, so a non-4.0 school still works, and a 16-week deadline view. Excel, Google Sheets or one offline HTML app; no account, no macros.</p>
+      <p class="cta-actions"><a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/semester-command-center?utm_source=blog&utm_medium=cta&utm_campaign=college-gpa-calculator" target="_blank" rel="noopener">Get the Semester Command Center — $6.99 <span aria-hidden="true">→</span></a></p>
+      <p class="calc-help">One-time download · 4 files · Secure checkout on Gumroad</p>
+    </aside>
+
+    <p class="calc-foot">This calculator runs entirely in your browser. Nothing you type is sent anywhere or saved. <a href="../disclaimer/">General information, not academic advice</a> — your registrar's record and your catalog's grade-point table are the authority.</p>
+  </div>
+  <section class="related" aria-labelledby="related-heading">
+    <h2 id="related-heading">More free calculators</h2>
+    <div class="card-grid">
+<a class="card" href="../final-grade-calculator/">
+  <span class="card-tag">Free tool</span>
+  <span class="card-title">Final grade calculator</span>
+  <span class="card-desc">What you need on the final exam, worked out from your current grade, the final&#x27;s weight and your target.</span>
+  <span class="card-foot"><span class="card-more">Open the calculator <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../weighted-grade-calculator/">
+  <span class="card-tag">Free tool</span>
+  <span class="card-title">Weighted grade calculator</span>
+  <span class="card-desc">Your current weighted average and the score you still need on what is left in the course.</span>
+  <span class="card-foot"><span class="card-more">Open the calculator <span aria-hidden="true">→</span></span></span>
+</a>
+    </div>
+  </section>
+  <script>
+(function () {
+  var GRADE_POINTS = {'A+': 4.0, 'A': 4.0, 'A-': 3.7, 'B+': 3.3, 'B': 3.0, 'B-': 2.7,
+                      'C+': 2.3, 'C': 2.0, 'C-': 1.7, 'D+': 1.3, 'D': 1.0, 'D-': 0.7, 'F': 0.0};
+  var GRADES = ['A+', 'A', 'A-', 'B+', 'B', 'B-', 'C+', 'C', 'C-', 'D+', 'D', 'D-', 'F'];
+
+  var rowsEl = document.getElementById('gpa-rows');
+  if (!rowsEl) { return; }
+  var form = document.getElementById('gpa-form');
+  var addBtn = document.getElementById('gpa-add');
+  var totalEl = document.getElementById('gpa-total');
+  var priorEl = document.getElementById('gpa-prior');
+  var priorCrEl = document.getElementById('gpa-prior-credits');
+  var termEl = document.getElementById('gpa-semester');
+  var cumEl = document.getElementById('gpa-cumulative');
+  var crEl = document.getElementById('gpa-credits');
+  var qpEl = document.getElementById('gpa-points');
+  var msgEl = document.getElementById('gpa-message');
+  var rows = [];
+
+  function two(n) { return (Math.round(n * 100) / 100).toFixed(2); }
+  function one(n) { return (Math.round(n * 10) / 10).toFixed(1); }
+  function trim(n) { return String(Math.round(n * 10) / 10); }
+
+  function makeRow(seed) {
+    seed = seed || {};
+    var rowEl = document.createElement('div');
+    rowEl.className = 'calc-row';
+
+    var nameEl = document.createElement('input');
+    nameEl.type = 'text';
+    nameEl.className = 'calc-cell calc-cell-name';
+    nameEl.setAttribute('placeholder', 'Course name (optional)');
+    nameEl.setAttribute('aria-label', 'Course name');
+    nameEl.setAttribute('autocomplete', 'off');
+    nameEl.value = seed.name || '';
+
+    var crInput = document.createElement('input');
+    crInput.type = 'number';
+    crInput.className = 'calc-cell';
+    crInput.setAttribute('inputmode', 'decimal');
+    crInput.setAttribute('min', '0');
+    crInput.setAttribute('max', '30');
+    crInput.setAttribute('step', '0.5');
+    crInput.setAttribute('placeholder', '3');
+    crInput.setAttribute('aria-label', 'Credits for this course');
+    crInput.setAttribute('autocomplete', 'off');
+    crInput.value = (seed.credits === undefined || seed.credits === null) ? '' : String(seed.credits);
+
+    var gradeEl = document.createElement('select');
+    gradeEl.className = 'calc-cell';
+    gradeEl.setAttribute('aria-label', 'Letter grade for this course');
+    for (var i = 0; i < GRADES.length; i += 1) {
+      var opt = document.createElement('option');
+      opt.value = GRADES[i];
+      opt.textContent = GRADES[i];
+      gradeEl.appendChild(opt);
+    }
+    gradeEl.value = seed.grade || 'A';
+
+    var delEl = document.createElement('button');
+    delEl.type = 'button';
+    delEl.className = 'calc-row-del';
+    delEl.setAttribute('aria-label', 'Remove this course');
+    delEl.textContent = '\u00d7';
+
+    rowEl.appendChild(nameEl);
+    rowEl.appendChild(crInput);
+    rowEl.appendChild(gradeEl);
+    rowEl.appendChild(delEl);
+    rowsEl.appendChild(rowEl);
+
+    var row = {rowEl: rowEl, crInput: crInput, gradeEl: gradeEl};
+    rows.push(row);
+
+    crInput.addEventListener('input', run);
+    crInput.addEventListener('change', run);
+    gradeEl.addEventListener('change', run);
+    delEl.addEventListener('click', function () { dropRow(row); });
+    return row;
+  }
+
+  function dropRow(row) {
+    if (rows.length <= 1) {
+      row.crInput.value = '';
+      run();
+      return;
+    }
+    rowsEl.removeChild(row.rowEl);
+    rows.splice(rows.indexOf(row), 1);
+    run();
+  }
+
+  function run() {
+    var credits = 0;
+    var quality = 0;
+    for (var i = 0; i < rows.length; i += 1) {
+      var c = parseFloat(rows[i].crInput.value);
+      if (!isNaN(c) && c > 0) {
+        credits += c;
+        quality += c * (GRADE_POINTS[rows[i].gradeEl.value] || 0);
+      }
+    }
+    totalEl.textContent = credits > 0
+      ? (trim(credits) + (credits === 1 ? ' credit counted' : ' credits counted'))
+      : 'No credits entered yet';
+
+    if (credits <= 0) {
+      termEl.textContent = '\u2014';
+      termEl.className = 'calc-value';
+      crEl.textContent = '\u2014';
+      qpEl.textContent = '\u2014';
+      cumEl.textContent = '\u2014';
+      msgEl.textContent = 'Add the credits for at least one course. The credits and the letter grade are all the math needs.';
+      return;
+    }
+
+    var term = quality / credits;
+    termEl.textContent = two(term);
+    termEl.className = 'calc-value' + (term >= 3.0 ? ' calc-value-good' : (term < 2.0 ? ' calc-value-warn' : ''));
+    crEl.textContent = trim(credits);
+    qpEl.textContent = one(quality);
+
+    var priorGpa = parseFloat(priorEl.value);
+    var priorCr = parseFloat(priorCrEl.value);
+    var hasGpa = !isNaN(priorGpa) && priorGpa > 0 && priorGpa <= 5;
+    var hasCr = !isNaN(priorCr) && priorCr > 0;
+
+    if (hasGpa && hasCr) {
+      var cum = (priorGpa * priorCr + quality) / (priorCr + credits);
+      cumEl.textContent = two(cum);
+      msgEl.textContent = 'This term is ' + two(term) + ' over ' + trim(credits) + ' credits. With ' +
+        trim(priorCr) + ' credits already at ' + two(priorGpa) + ', your cumulative GPA becomes ' +
+        two(cum) + '.';
+    } else if (hasGpa || hasCr) {
+      cumEl.textContent = '\u2014';
+      msgEl.textContent = 'Fill in both boxes above the courses — the GPA before this term and the credits behind it — to see your cumulative GPA.';
+    } else {
+      cumEl.textContent = '\u2014';
+      msgEl.textContent = 'Semester GPA, rounded to two decimals. Add the GPA and credits you already have above to see the cumulative figure.';
+    }
+  }
+
+  priorEl.addEventListener('input', run);
+  priorEl.addEventListener('change', run);
+  priorCrEl.addEventListener('input', run);
+  priorCrEl.addEventListener('change', run);
+  addBtn.addEventListener('click', function () {
+    var row = makeRow({});
+    if (row.crInput.focus) { row.crInput.focus(); }
+  });
+  form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
+
+  [
+    {name: 'Intro to Statistics', credits: 3, grade: 'A-'},
+    {name: 'Microeconomics', credits: 4, grade: 'B+'},
+    {name: 'English Composition', credits: 3, grade: 'A'}
+  ].forEach(makeRow);
+  run();
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+      <p>Plain, price-checked guides to AI and software for one-to-five truck home service shops.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../final-grade-calculator/">Final grade calculator</a>
+      <a href="../college-gpa-calculator/">College GPA calculator</a>
+      <a href="../weighted-grade-calculator/">Weighted grade calculator</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+      <a href="../privacy-policy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../disclaimer/">Disclaimer</a>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© 2026 TruckRoll AI. Independent publication — not affiliated with any vendor mentioned. Nothing on this site is legal, tax or trade advice. <a href="../disclaimer/">Read the full disclaimer</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

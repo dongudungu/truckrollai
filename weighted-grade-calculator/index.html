@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weighted Grade Calculator — Current Average and What You Need Next | TruckRoll AI</title>
+  <meta name="description" content="Free weighted grade calculator: enter each category&#x27;s score and its syllabus weight to get your current weighted average and the score you still need to reach your target grade.">
+  <link rel="canonical" href="https://dongudungu.github.io/truckrollai/weighted-grade-calculator/">
+  <meta property="og:site_name" content="TruckRoll AI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Weighted Grade Calculator — Current Average and What You Need Next">
+  <meta property="og:description" content="Free weighted grade calculator: enter each category&#x27;s score and its syllabus weight to get your current weighted average and the score you still need to reach your target grade.">
+  <meta property="og:url" content="https://dongudungu.github.io/truckrollai/weighted-grade-calculator/">
+  <meta property="og:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TruckRoll AI — plain, price-checked guides for home service shops">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta name="theme-color" content="#0f1c2a">
+  <meta name="color-scheme" content="light dark">
+  <meta name="google-site-verification" content="w_bFUxRUcsNczt0t7jTHujs8_uF7z_VXFFeXUVn1qmw">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2510N9W4TK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2510N9W4TK');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://dongudungu.github.io/truckrollai/weighted-grade-calculator/#calculator","name":"Weighted Grade Calculator — Current average and what you need next","url":"https://dongudungu.github.io/truckrollai/weighted-grade-calculator/","description":"Free weighted grade calculator: enter each category's score and its syllabus weight to get your current weighted average and the score you still need to reach your target grade.","applicationCategory":"EducationalApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"inLanguage":"en-US"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate a weighted grade?","acceptedAnswer":{"@type":"Answer","text":"Multiply each category's score by its weight, add those products, then divide by the total weight of the categories that have been graded. Homework 92% at 20%, quizzes 85% at 30% and a midterm 78% at 20% give 18.4 + 25.5 + 15.6 = 59.5 points out of 70 graded, which is 85.0% — not 59.5%."}},{"@type":"Question","name":"Why divide by the graded weight instead of 100?","acceptedAnswer":{"@type":"Answer","text":"Because the part of the course that has not been graded yet is not a zero. Dividing by 100 treats every ungraded category as a missed assignment and produces a number that appears nowhere in your gradebook. Dividing by the weight actually graded answers the only useful question in week five: how am I doing on the work I have been given?"}},{"@type":"Question","name":"What if my weights add up to more than 100%?","acceptedAnswer":{"@type":"Answer","text":"The calculator divides by the weight you entered, so extra credit that pushes the total past 100% still works: 105% of weight can produce a grade above 100%. If the total is over 100 and you did not intend extra credit, one weight is a typo — the line under the course rows shows the sum so you can catch it."}},{"@type":"Question","name":"What score do I need on the final to reach my target?","acceptedAnswer":{"@type":"Answer","text":"Needed on what is left = (target − points already earned) ÷ remaining weight. At 85.0% with 70% graded and an 88% target: (88 − 59.5) ÷ 0.30 = 95.0% on the remaining 30%. If the answer is over 100%, the target is out of reach on the work that is left, and the calculator shows the highest grade you can still finish with."}},{"@type":"Question","name":"Does this work for a course graded on total points instead of categories?","acceptedAnswer":{"@type":"Answer","text":"Yes, two ways. Put every point in one row: 312 out of 370 points is 84.3%, so enter 84.3 with a weight of 100. Or use one row per exam with points possible as the weight: a 100-point exam scored 78, a 100-point exam scored 84 and a 200-point final scored 91 weighted as 100, 100 and 200 produce the same average as the point total."}},{"@type":"Question","name":"What if one category contains many assignments?","acceptedAnswer":{"@type":"Answer","text":"Collapse the category first: total the points earned in that category, divide by the points possible, and enter the resulting percentage once with the category's weight. Ten quizzes worth 180 of 200 points is 90% at the quiz weight — one row, not ten."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dongudungu.github.io/truckrollai/"},{"@type":"ListItem","position":2,"name":"Weighted grade calculator","item":"https://dongudungu.github.io/truckrollai/weighted-grade-calculator/"}]}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="TruckRoll AI — home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../#articles">Articles</a>
+      <a href="../#calculators">Free calculators</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container page calc-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../">Home</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">Weighted grade calculator</span>
+  </nav>
+  <header class="post-header page-header">
+    <p class="eyebrow">Free tool <span aria-hidden="true">·</span> no sign-up</p>
+    <h1>Weighted grade calculator</h1>
+    <p class="dek">Enter each graded category with the score you have and the weight from your syllabus. The calculator returns your current weighted average — divided by the weight actually graded, not by 100 — and the score you still need on what is left to reach your target.</p>
+  </header>
+
+  <section class="calc-card" aria-labelledby="calc-heading">
+    <h2 class="calc-card-title" id="calc-heading">Current average and what is still needed</h2>
+    <form id="wg-form" novalidate>
+      <div class="calc-field calc-field-narrow">
+        <label for="wg-target">Target grade <span>(%) — optional</span></label>
+        <input id="wg-target" name="target" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="88" autocomplete="off">
+        <p class="calc-help">The overall grade you want to finish with. Clear it to see only your current average.</p>
+      </div>
+
+      <div class="calc-rows">
+        <div class="calc-row-head" aria-hidden="true"><span>Category (optional)</span><span>Score %</span><span>Weight %</span><span></span></div>
+        <div id="wg-rows"></div>
+      </div>
+      <p class="calc-row-actions"><button type="button" class="calc-add" id="wg-add">+ Add category</button><span class="calc-total" id="wg-total">No weights entered yet</span></p>
+    </form>
+
+    <div class="calc-result" role="status" aria-live="polite">
+      <p class="calc-result-label">Current weighted average</p>
+      <p class="calc-value" id="wg-current">—</p>
+      <p class="calc-message" id="wg-message">Enter a score and a weight for at least one graded category.</p>
+      <div class="calc-stats">
+        <div class="calc-stat"><p class="calc-stat-label">Weight graded</p><p class="calc-stat-value" id="wg-graded">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Weight still open</p><p class="calc-stat-value" id="wg-remaining">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Needed on what is left</p><p class="calc-stat-value" id="wg-needed">—</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="prose">
+    <p><strong>The short answer:</strong> weighted average = earned weighted points ÷ the weight actually graded. Homework 92% at 20%, quizzes 85% at 30% and a midterm 78% at 20% earn 18.4 + 25.5 + 15.6 = 59.5 points out of 70 graded, so you are at <strong>85.0%</strong> — not 59.5%. With 30% of the course still open, an 88% target needs (88 − 59.5) ÷ 0.30 = <strong>95.0%</strong> on what is left.</p>
+
+    <h2>How the weighted grade formula works</h2>
+    <p>Every category contributes <strong>score × weight ÷ 100</strong> points. Those points live on a 0–100 scale, so the total you have earned is out of however much weight you have completed — not out of 100.</p>
+    <p><strong>Current weighted average = earned points ÷ weight graded × 100</strong></p>
+    <p><strong>Score needed on what is left = (target − earned points) ÷ weight still open × 100</strong></p>
+    <p>Worked through: 92 × 0.20 = 18.4, 85 × 0.30 = 25.5, 78 × 0.20 = 15.6 — 59.5 points over 70% of the weight, so 59.5 ÷ 70 × 100 = 85.0%. For the target: 88 − 59.5 = 28.5 points still to find, spread over the 30% that is left, so 28.5 ÷ 30 × 100 = 95.0%.</p>
+
+    <h3>The mistake that makes students panic in week five</h3>
+    <p>Dividing by 100 instead of by the graded weight. That turns the 85.0% above into 59.5% — a grade that exists nowhere in the gradebook, because it counts the ungraded final as a zero. The same error in the other direction is worse: a student at 59.5% of the way through a course with 60% graded is doing fine, and one who believes otherwise drops a class they were passing.</p>
+
+    <h2>Worked examples</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Weight graded</th><th scope="col">Current average</th><th scope="col">Weight still open</th><th scope="col">Target</th><th scope="col">Needed on what is left</th></tr></thead>
+      <tbody>
+        <tr><td>70%</td><td>85.0%</td><td>30%</td><td>88%</td><td><strong>95.0%</strong></td></tr>
+        <tr><td>60%</td><td>79.0%</td><td>40%</td><td>80%</td><td><strong>81.5%</strong></td></tr>
+        <tr><td>85%</td><td>92.0%</td><td>15%</td><td>90%</td><td><strong>78.7%</strong></td></tr>
+        <tr><td>50%</td><td>68.0%</td><td>50%</td><td>75%</td><td><strong>82.0%</strong></td></tr>
+        <tr><td>90%</td><td>74.0%</td><td>10%</td><td>80%</td><td><strong>out of reach</strong> (76.6% ceiling)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="table-hint" aria-hidden="true">Swipe the table sideways to see every column <span aria-hidden="true">→</span></p>
+    <p>The last row is the useful one: at 74.0% with only 10% of the weight left, a perfect score finishes at 76.6%, so an 80% target cannot be reached on the remaining work. Knowing that in November is worth more than knowing it in December.</p>
+
+    <h2>When the weights do not add up to 100</h2>
+    <ul>
+      <li><strong>A dropped quiz.</strong> If the syllabus drops your lowest quiz, only 25 of the 30 quiz weight counts — enter the quizzes you want counted at 25%, not 30%.</li>
+      <li><strong>Extra credit.</strong> Extra credit usually adds weight without removing any, so totals above 100% are real. This calculator divides by the weight you entered, so it handles that; if you did not intend extra credit, the sum under the rows shows the mistake.</li>
+      <li><strong>Categories that have not started.</strong> Leave the score empty and keep the weight: the row counts as "not graded yet", which is exactly how the remaining weight is worked out.</li>
+      <li><strong>Two categories with the same weight.</strong> Either combine them into one row (average the scores first) or keep both rows — the arithmetic is the same.</li>
+    </ul>
+
+    <h2>Courses graded on total points, not categories</h2>
+    <p>Plenty of syllabi are just points: 312 out of 370 so far is 312 ÷ 370 = 84.3%. Two ways to use this page:</p>
+    <ol>
+      <li>One row: score 84.3, weight 100. The current average is 84.3%.</li>
+      <li>One row per exam, with <strong>points possible as the weight</strong>: a 100-point exam scored 78 (weight 100), another scored 84 (weight 100), and a 200-point final scored 91 (weight 200) produce the same average as the point total, because the weights carry the point values.</li>
+    </ol>
+    <p>For that second route, leave the score of an exam you have not taken empty and its points possible stay in the remaining weight — the needed-score number then comes out in percent of that exam, which is the number to aim at.</p>
+
+    <h2>From a percentage to a letter, and from letters to GPA</h2>
+    <p>This page stops at the percentage because that is where the arithmetic is unambiguous. Turning it into a letter needs your syllabus's cutoffs: an A is 93 at some schools, 90 at others, and 92.5 is an A− here and an A there. Once you have the letter in each course and the credits for each, the <a href="../college-gpa-calculator/">college GPA calculator</a> turns the term into a semester GPA and a cumulative GPA. If the only thing left is one final exam, the <a href="../final-grade-calculator/">final grade calculator</a> answers that single question directly.</p>
+
+    <h2>FAQ</h2>
+<details class="faq-item">
+<summary>How do I calculate a weighted grade?</summary>
+<div class="faq-answer"><p>Multiply each category&#x27;s score by its weight, add those products, then divide by the total weight of the categories that have been graded. Homework 92% at 20%, quizzes 85% at 30% and a midterm 78% at 20% give 18.4 + 25.5 + 15.6 = 59.5 points out of 70 graded, which is 85.0% — not 59.5%.</p></div>
+</details>
+<details class="faq-item">
+<summary>Why divide by the graded weight instead of 100?</summary>
+<div class="faq-answer"><p>Because the part of the course that has not been graded yet is not a zero. Dividing by 100 treats every ungraded category as a missed assignment and produces a number that appears nowhere in your gradebook. Dividing by the weight actually graded answers the only useful question in week five: how am I doing on the work I have been given?</p></div>
+</details>
+<details class="faq-item">
+<summary>What if my weights add up to more than 100%?</summary>
+<div class="faq-answer"><p>The calculator divides by the weight you entered, so extra credit that pushes the total past 100% still works: 105% of weight can produce a grade above 100%. If the total is over 100 and you did not intend extra credit, one weight is a typo — the line under the course rows shows the sum so you can catch it.</p></div>
+</details>
+<details class="faq-item">
+<summary>What score do I need on the final to reach my target?</summary>
+<div class="faq-answer"><p>Needed on what is left = (target − points already earned) ÷ remaining weight. At 85.0% with 70% graded and an 88% target: (88 − 59.5) ÷ 0.30 = 95.0% on the remaining 30%. If the answer is over 100%, the target is out of reach on the work that is left, and the calculator shows the highest grade you can still finish with.</p></div>
+</details>
+<details class="faq-item">
+<summary>Does this work for a course graded on total points instead of categories?</summary>
+<div class="faq-answer"><p>Yes, two ways. Put every point in one row: 312 out of 370 points is 84.3%, so enter 84.3 with a weight of 100. Or use one row per exam with points possible as the weight: a 100-point exam scored 78, a 100-point exam scored 84 and a 200-point final scored 91 weighted as 100, 100 and 200 produce the same average as the point total.</p></div>
+</details>
+<details class="faq-item">
+<summary>What if one category contains many assignments?</summary>
+<div class="faq-answer"><p>Collapse the category first: total the points earned in that category, divide by the points possible, and enter the resulting percentage once with the category&#x27;s weight. Ten quizzes worth 180 of 200 points is 90% at the quiz weight — one row, not ten.</p></div>
+</details>
+
+    <aside class="cta-box calc-cta" aria-label="Free final exam score sheet">
+      <p class="eyebrow">Free download</p>
+      <h2>Doing this per class, per week?</h2>
+      <p>The <strong>Final Exam Score Calculator</strong> is a one-page spreadsheet, free on Gumroad: five course rows with the grade you have so far, the final's weight and the letter you want — and the score each final has to be. It is the same arithmetic as this page, in the file you keep open all term. Excel 2016+, Google Sheets or LibreOffice Calc; no account, no macros.</p>
+      <p class="cta-actions"><a class="btn btn-secondary" href="https://truckrollai.gumroad.com/l/final-exam-score-calculator?utm_source=blog&utm_medium=cta&utm_campaign=weighted-grade-calculator" target="_blank" rel="noopener">Get the free sheet on Gumroad <span aria-hidden="true">→</span></a></p>
+      <p class="calc-help">Free · 2 files (XLSX + PDF) · instant download</p>
+    </aside>
+
+    <aside class="cta-box calc-cta" aria-label="Semester Command Center">
+      <p class="eyebrow">From the shop</p>
+      <h2>Every course, every weight, one file</h2>
+      <p>The <strong>Semester Command Center</strong> ($6.99) holds what this page does for one course: the category weights from each syllabus, the current weighted grade divided by the weight graded, the needed-on-the-final number per course, and the GPA implications — semester, cumulative and next-term target. A 16-week deadline view shows the weeks where three things land together, and an editable grade scale covers schools that are not on 4.0. Excel, Google Sheets or an offline HTML app.</p>
+      <p class="cta-actions"><a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/semester-command-center?utm_source=blog&utm_medium=cta&utm_campaign=weighted-grade-calculator" target="_blank" rel="noopener">Get the Semester Command Center — $6.99 <span aria-hidden="true">→</span></a></p>
+      <p class="calc-help">One-time download · 4 files · Secure checkout on Gumroad</p>
+    </aside>
+
+    <p class="calc-foot">This calculator runs entirely in your browser. Nothing you type is sent anywhere or saved. <a href="../disclaimer/">General information, not academic advice</a> — your syllabus and your instructor's gradebook are the authority.</p>
+  </div>
+  <section class="related" aria-labelledby="related-heading">
+    <h2 id="related-heading">More free calculators</h2>
+    <div class="card-grid">
+<a class="card" href="../final-grade-calculator/">
+  <span class="card-tag">Free tool</span>
+  <span class="card-title">Final grade calculator</span>
+  <span class="card-desc">What you need on the final exam, worked out from your current grade, the final&#x27;s weight and your target.</span>
+  <span class="card-foot"><span class="card-more">Open the calculator <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../college-gpa-calculator/">
+  <span class="card-tag">Free tool</span>
+  <span class="card-title">College GPA calculator</span>
+  <span class="card-desc">Semester and cumulative GPA on the 4.0 scale, weighted by credits — not by course count.</span>
+  <span class="card-foot"><span class="card-more">Open the calculator <span aria-hidden="true">→</span></span></span>
+</a>
+    </div>
+  </section>
+  <script>
+(function () {
+  var rowsEl = document.getElementById('wg-rows');
+  if (!rowsEl) { return; }
+  var form = document.getElementById('wg-form');
+  var addBtn = document.getElementById('wg-add');
+  var totalEl = document.getElementById('wg-total');
+  var targetEl = document.getElementById('wg-target');
+  var curEl = document.getElementById('wg-current');
+  var gradedEl = document.getElementById('wg-graded');
+  var remainingEl = document.getElementById('wg-remaining');
+  var neededEl = document.getElementById('wg-needed');
+  var msgEl = document.getElementById('wg-message');
+  var rows = [];
+
+  function one(n) { return (Math.round(n * 10) / 10).toFixed(1); }
+  function trim(n) { return String(Math.round(n * 10) / 10); }
+
+  function makeRow(seed) {
+    seed = seed || {};
+    var rowEl = document.createElement('div');
+    rowEl.className = 'calc-row';
+
+    var nameEl = document.createElement('input');
+    nameEl.type = 'text';
+    nameEl.className = 'calc-cell calc-cell-name';
+    nameEl.setAttribute('placeholder', 'Category (optional)');
+    nameEl.setAttribute('aria-label', 'Category name');
+    nameEl.setAttribute('autocomplete', 'off');
+    nameEl.value = seed.name || '';
+
+    var scoreEl = document.createElement('input');
+    scoreEl.type = 'number';
+    scoreEl.className = 'calc-cell';
+    scoreEl.setAttribute('inputmode', 'decimal');
+    scoreEl.setAttribute('min', '0');
+    scoreEl.setAttribute('max', '150');
+    scoreEl.setAttribute('step', '0.1');
+    scoreEl.setAttribute('placeholder', 'Score %');
+    scoreEl.setAttribute('aria-label', 'Score for this category, in percent');
+    scoreEl.setAttribute('autocomplete', 'off');
+    scoreEl.value = (seed.score === undefined || seed.score === null) ? '' : String(seed.score);
+
+    var weightEl = document.createElement('input');
+    weightEl.type = 'number';
+    weightEl.className = 'calc-cell';
+    weightEl.setAttribute('inputmode', 'decimal');
+    weightEl.setAttribute('min', '0');
+    weightEl.setAttribute('max', '100');
+    weightEl.setAttribute('step', '0.1');
+    weightEl.setAttribute('placeholder', 'Weight %');
+    weightEl.setAttribute('aria-label', 'Weight for this category, in percent');
+    weightEl.setAttribute('autocomplete', 'off');
+    weightEl.value = (seed.weight === undefined || seed.weight === null) ? '' : String(seed.weight);
+
+    var delEl = document.createElement('button');
+    delEl.type = 'button';
+    delEl.className = 'calc-row-del';
+    delEl.setAttribute('aria-label', 'Remove this category');
+    delEl.textContent = '\u00d7';
+
+    rowEl.appendChild(nameEl);
+    rowEl.appendChild(scoreEl);
+    rowEl.appendChild(weightEl);
+    rowEl.appendChild(delEl);
+    rowsEl.appendChild(rowEl);
+
+    var row = {rowEl: rowEl, scoreEl: scoreEl, weightEl: weightEl};
+    rows.push(row);
+
+    scoreEl.addEventListener('input', run);
+    scoreEl.addEventListener('change', run);
+    weightEl.addEventListener('input', run);
+    weightEl.addEventListener('change', run);
+    delEl.addEventListener('click', function () { dropRow(row); });
+    return row;
+  }
+
+  function dropRow(row) {
+    if (rows.length <= 1) {
+      row.scoreEl.value = '';
+      row.weightEl.value = '';
+      run();
+      return;
+    }
+    rowsEl.removeChild(row.rowEl);
+    rows.splice(rows.indexOf(row), 1);
+    run();
+  }
+
+  function run() {
+    var gradedWeight = 0;
+    var listedWeight = 0;
+    var points = 0;
+    for (var i = 0; i < rows.length; i += 1) {
+      var w = parseFloat(rows[i].weightEl.value);
+      var s = parseFloat(rows[i].scoreEl.value);
+      if (isNaN(w) || w <= 0) { continue; }
+      listedWeight += w;
+      if (!isNaN(s) && s >= 0) {
+        gradedWeight += w;
+        points += (s * w) / 100;
+      }
+    }
+
+    totalEl.textContent = listedWeight > 0
+      ? ('Weights listed ' + trim(listedWeight) + '% \u00b7 graded ' + trim(gradedWeight) + '%')
+      : 'No weights entered yet';
+
+    var remaining = 100 - gradedWeight;
+    var target = parseFloat(targetEl.value);
+    var hasTarget = !isNaN(target) && target > 0 && target <= 100;
+
+    if (gradedWeight <= 0) {
+      curEl.textContent = '\u2014';
+      curEl.className = 'calc-value';
+      gradedEl.textContent = '\u2014';
+      remainingEl.textContent = '\u2014';
+      neededEl.textContent = '\u2014';
+      neededEl.className = 'calc-stat-value';
+      msgEl.textContent = 'Enter a score and a weight for at least one graded category. A category with a weight but no score counts as not graded yet.';
+      return;
+    }
+
+    var current = (points / gradedWeight) * 100;
+    curEl.textContent = one(current) + '%';
+    curEl.className = 'calc-value calc-value-good';
+    gradedEl.textContent = one(gradedWeight) + '%';
+    remainingEl.textContent = remaining > 0 ? (one(remaining) + '%') : '0%';
+
+    var note = '';
+    if (listedWeight > 100.5) {
+      note = ' Your listed weights add up to ' + one(listedWeight) + '% — over 100%. Extra credit can do that; otherwise one weight is mistyped.';
+    }
+
+    if (remaining <= 0.05) {
+      neededEl.textContent = '\u2014';
+      neededEl.className = 'calc-stat-value';
+      msgEl.textContent = 'All 100% of the weight is graded, so ' + one(current) + '% is your final grade unless the syllabus adds something.' + note;
+      return;
+    }
+
+    if (!hasTarget) {
+      neededEl.textContent = '\u2014';
+      neededEl.className = 'calc-stat-value';
+      msgEl.textContent = 'Your current weighted average is ' + one(current) + '%. Add a target grade to see the score you need on the remaining ' + one(remaining) + '%.' + note;
+      return;
+    }
+
+    var needed = ((target - points) / remaining) * 100;
+    var floor = points;
+    var ceiling = points + remaining;
+
+    if (needed > 100) {
+      neededEl.textContent = one(needed) + '%';
+      neededEl.className = 'calc-stat-value is-warn';
+      msgEl.textContent = 'Above 100%: the target is out of reach on the work that is left. The highest you can still finish with is ' + one(ceiling) + '%.' + note;
+    } else if (needed <= 0) {
+      neededEl.textContent = '0%';
+      neededEl.className = 'calc-stat-value is-good';
+      msgEl.textContent = 'Already secured: even a zero on the rest leaves you at ' + one(floor) + '%, above your ' + one(target) + '% target.' + note;
+    } else {
+      neededEl.textContent = one(needed) + '%';
+      neededEl.className = 'calc-stat-value is-good';
+      msgEl.textContent = 'Score at least ' + one(needed) + '% on the remaining ' + one(remaining) + '% to finish the course at ' + one(target) + '%.' + note;
+    }
+  }
+
+  targetEl.addEventListener('input', run);
+  targetEl.addEventListener('change', run);
+  addBtn.addEventListener('click', function () {
+    var row = makeRow({});
+    if (row.scoreEl.focus) { row.scoreEl.focus(); }
+  });
+  form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
+
+  [
+    {name: 'Homework', score: 92, weight: 20},
+    {name: 'Quizzes', score: 85, weight: 30},
+    {name: 'Midterm', score: 78, weight: 20},
+    {name: 'Final exam', score: '', weight: 30}
+  ].forEach(makeRow);
+  run();
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+      <p>Plain, price-checked guides to AI and software for one-to-five truck home service shops.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../final-grade-calculator/">Final grade calculator</a>
+      <a href="../college-gpa-calculator/">College GPA calculator</a>
+      <a href="../weighted-grade-calculator/">Weighted grade calculator</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+      <a href="../privacy-policy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../disclaimer/">Disclaimer</a>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© 2026 TruckRoll AI. Independent publication — not affiliated with any vendor mentioned. Nothing on this site is legal, tax or trade advice. <a href="../disclaimer/">Read the full disclaimer</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
