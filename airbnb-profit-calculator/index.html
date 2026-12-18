@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Airbnb Profit Calculator — Net Profit, Break-Even Occupancy &amp; Schedule E | TruckRoll AI</title>
+  <meta name="description" content="Free calculator for Airbnb and VRBO hosts: enter your nightly rate, occupancy, cleaning and platform fees, mortgage and utilities to see monthly and annual net profit, break-even occupancy and an estimated Schedule E deduction.">
+  <link rel="canonical" href="https://dongudungu.github.io/truckrollai/airbnb-profit-calculator/">
+  <meta property="og:site_name" content="TruckRoll AI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Airbnb Profit Calculator — Net Profit, Break-Even Occupancy &amp; Schedule E">
+  <meta property="og:description" content="Free calculator for Airbnb and VRBO hosts: enter your nightly rate, occupancy, cleaning and platform fees, mortgage and utilities to see monthly and annual net profit, break-even occupancy and an estimated Schedule E deduction.">
+  <meta property="og:url" content="https://dongudungu.github.io/truckrollai/airbnb-profit-calculator/">
+  <meta property="og:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TruckRoll AI — plain, price-checked guides for home service shops">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta name="theme-color" content="#0f1c2a">
+  <meta name="color-scheme" content="light dark">
+  <meta name="google-site-verification" content="w_bFUxRUcsNczt0t7jTHujs8_uF7z_VXFFeXUVn1qmw">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2510N9W4TK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2510N9W4TK');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://dongudungu.github.io/truckrollai/airbnb-profit-calculator/#tool","name":"Airbnb & VRBO Profit Calculator — Net Profit, Break-Even & Schedule E","url":"https://dongudungu.github.io/truckrollai/airbnb-profit-calculator/","description":"Free calculator for Airbnb and VRBO hosts: enter your nightly rate, occupancy, cleaning and platform fees, mortgage and utilities to see monthly and annual net profit, break-even occupancy and an estimated Schedule E deduction.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"inLanguage":"en-US"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my Airbnb net profit?","acceptedAnswer":{"@type":"Answer","text":"Add up everything guests pay you — nightly rate × nights booked, plus cleaning fees — and subtract the platform's cut, cleaning and turnover costs, and your monthly mortgage or rent, property tax, insurance and utilities. What is left is net profit for the month. The calculator runs that arithmetic and shows each line, so you can see which cost is eating the margin."}},{"@type":"Question","name":"What is a good occupancy rate for an Airbnb?","acceptedAnswer":{"@type":"Answer","text":"There is no one number — market, season and pricing rule matter more. Published short-term rental averages usually sit somewhere between about 50% and 70%. For your own place the number that counts is your break-even occupancy: below it you lose money, above it most of each extra night's revenue is profit."}},{"@type":"Question","name":"Is the cleaning fee I charge guests taxed?","acceptedAnswer":{"@type":"Answer","text":"Yes. A cleaning fee is rental income (Schedule E line 3), and the platform charges its commission on it as well. What you pay the cleaner is a Schedule E line 7 (Cleaning and maintenance) deduction, so most hosts charge the fee on the booking and deduct the cost."}},{"@type":"Question","name":"How is depreciation calculated on a short-term rental?","acceptedAnswer":{"@type":"Answer","text":"Residential rental property is depreciated straight-line over 27.5 years: building and furniture value ÷ 27.5 per year, starting the year the property is placed in service. Land is not depreciable. Furniture and appliances bought later are usually 5-year property instead — the calculator keeps it simple and spreads the whole basis over 27.5 years."}},{"@type":"Question","name":"Can I deduct my whole mortgage payment?","acceptedAnswer":{"@type":"Answer","text":"No. Only the interest part of the payment is deductible (Schedule E line 12); the principal is not. That is why the Schedule E income on this page can be higher than your cash flow. The interest-share input lets you estimate — your lender's Form 1098 has the exact figure for the year."}},{"@type":"Question","name":"What if I also use the place myself?","acceptedAnswer":{"@type":"Answer","text":"Personal-use days change the answer. Divide the days it was rented at a fair rental price by the total days the unit was used (rented plus personal), and only that share of expenses goes on Schedule E. This calculator assumes the unit is not used personally."}},{"@type":"Question","name":"Does this calculator include income tax on the profit?","acceptedAnswer":{"@type":"Answer","text":"It estimates your Schedule E expenses and what they are worth at the marginal rate you enter. Whether you can use the whole deduction depends on your other income and the passive activity rules, so treat the tax figure as a rough estimate and let a CPA or tax software make the final call."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dongudungu.github.io/truckrollai/"},{"@type":"ListItem","position":2,"name":"Airbnb profit calculator","item":"https://dongudungu.github.io/truckrollai/airbnb-profit-calculator/"}]}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="TruckRoll AI — home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../#articles">Articles</a>
+      <a href="../#calculators">Free calculators</a>
+      <a href="../#tools">Web tools</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container page calc-page tool-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../">Home</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">Airbnb profit calculator</span>
+  </nav>
+  <header class="post-header page-header">
+    <p class="eyebrow">Free tool <span aria-hidden="true">·</span> no sign-up</p>
+    <h1>Airbnb &amp; VRBO profit calculator</h1>
+    <p class="dek">Enter your nightly rate, how full the calendar usually runs, and what the place costs you every month. You get net profit per month and per year, the occupancy you need to break even, the nightly rate that breaks even, and a Schedule E estimate of the year's expenses.</p>
+  </header>
+
+  <section class="calc-card" aria-labelledby="ab-heading">
+    <h2 class="calc-card-title" id="ab-heading">Short-term rental profit, break-even &amp; Schedule E</h2>
+    <form id="ab-form" novalidate>
+      <h3 class="ab-group">Booking &amp; revenue</h3>
+      <div class="calc-grid">
+<div class="calc-field">
+  <label for="ab-rate">Average nightly rate <span>($)</span></label>
+  <input id="ab-rate" name="rate" type="number" inputmode="decimal" min="0" step="1" value="185" autocomplete="off">
+  <p class="calc-help">What a night books for before cleaning and platform fees.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-occ">Occupancy <span>(% of nights booked)</span></label>
+  <input id="ab-occ" name="occ" type="number" inputmode="decimal" min="0" max="100" step="1" value="65" autocomplete="off">
+  <p class="calc-help">Nights booked ÷ nights available. 65% is about 19.8 nights a month.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-stay">Average nights per booking</label>
+  <input id="ab-stay" name="stay" type="number" inputmode="decimal" min="1" max="30" step="1" value="3" autocomplete="off">
+  <p class="calc-help">Total nights ÷ number of stays. Used to count turnovers.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-cleanfee">Cleaning fee charged to guest <span>($ per stay)</span></label>
+  <input id="ab-cleanfee" name="cleanfee" type="number" inputmode="decimal" min="0" step="1" value="60" autocomplete="off">
+  <p class="calc-help">Enter 0 if you do not charge one.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-platform">Platform fee <span>(% of gross revenue)</span></label>
+  <input id="ab-platform" name="platform" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="15.5" autocomplete="off">
+  <p class="calc-help">Airbnb host-only 15.5%, VRBO 8%, Booking.com 15%, direct 0%.</p>
+</div>
+      </div>
+
+      <h3 class="ab-group">Monthly costs</h3>
+      <div class="calc-grid">
+<div class="calc-field">
+  <label for="ab-turnover">Cleaning / turnover cost per stay <span>($)</span></label>
+  <input id="ab-turnover" name="turnover" type="number" inputmode="decimal" min="0" step="1" value="85" autocomplete="off">
+  <p class="calc-help">What the cleaner charges per turnover, including linen and restock.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-mgmt">Property management fee <span>(% of gross revenue)</span></label>
+  <input id="ab-mgmt" name="mgmt" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="0" autocomplete="off">
+  <p class="calc-help">0% if you manage it yourself; full-service managers often charge 10–25%.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-mortgage">Mortgage or rent <span>($ per month)</span></label>
+  <input id="ab-mortgage" name="mortgage" type="number" inputmode="decimal" min="0" step="1" value="1450" autocomplete="off">
+  <p class="calc-help">Principal and interest, or the rent you pay for the unit.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-tax">Property tax <span>($ per month)</span></label>
+  <input id="ab-tax" name="tax" type="number" inputmode="decimal" min="0" step="1" value="150" autocomplete="off">
+  <p class="calc-help">Annual property tax ÷ 12.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-insurance">Insurance <span>($ per month)</span></label>
+  <input id="ab-insurance" name="insurance" type="number" inputmode="decimal" min="0" step="1" value="60" autocomplete="off">
+  <p class="calc-help">Short-term rental or landlord policy ÷ 12.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-utilities">Utilities, internet &amp; supplies <span>($ per month)</span></label>
+  <input id="ab-utilities" name="utilities" type="number" inputmode="decimal" min="0" step="1" value="260" autocomplete="off">
+  <p class="calc-help">Power, water, gas, internet, streaming, consumables and restocks.</p>
+</div>
+      </div>
+
+      <h3 class="ab-group">Tax — Schedule E estimate</h3>
+      <div class="calc-grid">
+<div class="calc-field">
+  <label for="ab-interest">Share of mortgage payment that is interest <span>(%)</span></label>
+  <input id="ab-interest" name="interest" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="70" autocomplete="off">
+  <p class="calc-help">Form 1098 has the exact number at year end. Early years are interest-heavy; 70% is a rough middle.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-basis">Depreciable basis — building + furniture <span>($)</span></label>
+  <input id="ab-basis" name="basis" type="number" inputmode="decimal" min="0" step="100" value="" placeholder="e.g. 285000" autocomplete="off">
+  <p class="calc-help">Purchase price minus land value, plus furniture and appliances. Leave 0 to skip depreciation.</p>
+</div>
+<div class="calc-field">
+  <label for="ab-bracket">Marginal tax rate <span>(%)</span></label>
+  <input id="ab-bracket" name="bracket" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="22" autocomplete="off">
+  <p class="calc-help">The federal rate your last dollar of income is taxed at. 22% is a common middle bracket.</p>
+</div>
+      </div>
+    </form>
+
+    <div class="calc-result" role="status" aria-live="polite">
+      <p class="calc-result-label">Net profit per month</p>
+      <p class="calc-value" id="ab-net">—</p>
+      <p class="calc-message" id="ab-net-msg">Enter a nightly rate and an occupancy.</p>
+      <div class="calc-stats">
+        <div class="calc-stat"><p class="calc-stat-label">Net profit per year</p><p class="calc-stat-value" id="ab-annual">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Gross revenue / month</p><p class="calc-stat-value" id="ab-gross">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Total costs / month</p><p class="calc-stat-value" id="ab-costs">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Net margin</p><p class="calc-stat-value" id="ab-margin">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Break-even occupancy</p><p class="calc-stat-value" id="ab-breakeven">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Break-even nightly rate</p><p class="calc-stat-value" id="ab-be-rate">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Nights booked / month</p><p class="calc-stat-value" id="ab-nights">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Stays / month</p><p class="calc-stat-value" id="ab-bookings">—</p></div>
+      </div>
+      <p class="calc-message" id="ab-be-msg" style="margin-top:0.9rem"></p>
+      <p class="calc-range" id="ab-insight"></p>
+    </div>
+
+    <div class="ab-tables">
+      <div class="ab-table-card">
+        <h3 class="ab-subtitle">Where the money goes — per month</h3>
+        <table class="ab-table">
+          <tbody>
+            <tr class="ab-sec"><td colspan="2">Revenue</td></tr>
+            <tr><td>Nights booked</td><td id="ab-rev-nights">—</td></tr>
+            <tr><td>Cleaning fees collected</td><td id="ab-rev-clean">—</td></tr>
+            <tr class="ab-strong"><td>Gross revenue</td><td id="ab-rev-gross">—</td></tr>
+            <tr class="ab-sec"><td colspan="2">Costs</td></tr>
+            <tr><td>Platform fees</td><td id="ab-exp-platform">—</td></tr>
+            <tr><td>Property management fee</td><td id="ab-exp-mgmt">—</td></tr>
+            <tr><td>Cleaning &amp; turnover</td><td id="ab-exp-turnover">—</td></tr>
+            <tr><td>Mortgage or rent</td><td id="ab-exp-mortgage">—</td></tr>
+            <tr><td>Property tax</td><td id="ab-exp-tax">—</td></tr>
+            <tr><td>Insurance</td><td id="ab-exp-insurance">—</td></tr>
+            <tr><td>Utilities &amp; supplies</td><td id="ab-exp-utilities">—</td></tr>
+            <tr class="ab-strong"><td>Total costs</td><td id="ab-exp-total">—</td></tr>
+            <tr class="ab-strong ab-total"><td>Net profit per month</td><td id="ab-net-row">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="ab-table-card">
+        <h3 class="ab-subtitle">Schedule E estimate — per year</h3>
+        <table class="ab-table">
+          <tbody>
+            <tr class="ab-strong"><td>Line 3 · Rents received</td><td id="ab-sched-rents">—</td></tr>
+            <tr><td>Line 7 · Cleaning and maintenance</td><td id="ab-sched-7">—</td></tr>
+            <tr><td>Line 8 · Commissions</td><td id="ab-sched-8">—</td></tr>
+            <tr><td>Line 9 · Insurance</td><td id="ab-sched-9">—</td></tr>
+            <tr><td>Line 11 · Management fees</td><td id="ab-sched-11">—</td></tr>
+            <tr><td>Line 12 · Mortgage interest</td><td id="ab-sched-12">—</td></tr>
+            <tr><td>Lines 15 &amp; 17 · Supplies and utilities</td><td id="ab-sched-17">—</td></tr>
+            <tr><td>Line 16 · Taxes</td><td id="ab-sched-16">—</td></tr>
+            <tr><td>Line 18 · Depreciation</td><td id="ab-sched-18">—</td></tr>
+            <tr class="ab-strong"><td>Line 20 · Total expenses (est.)</td><td id="ab-sched-total">—</td></tr>
+            <tr class="ab-strong"><td>Line 21 · Income (loss)</td><td id="ab-sched-taxable">—</td></tr>
+            <tr class="ab-strong ab-total"><td>Tax reduction at <span id="ab-sched-rate">—</span></td><td id="ab-sched-taxsaved">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <div class="prose">
+    <p><strong>The short answer:</strong> at $185 a night, 65% occupancy and a 3-night average stay, this place books about 19.8 nights and 6.6 stays a month. Gross revenue is $4,053 a month; after the platform's 15.5%, $85 turnovers and $1,920 of monthly fixed costs, net profit is <strong>$945 a month — $11,336 a year</strong>. Break-even is <strong>43.6% occupancy</strong>, about 13.3 nights a month.</p>
+
+    <h2>How the calculator works</h2>
+    <p>Everything starts from nights booked and stays:</p>
+    <ul>
+      <li><strong>Nights booked</strong> = 365 ÷ 12 × occupancy. At 65% that is 30.42 × 0.65 = 19.77 nights a month.</li>
+      <li><strong>Stays</strong> = nights booked ÷ average nights per booking. 19.77 ÷ 3 = 6.59 turnovers.</li>
+      <li><strong>Gross revenue</strong> = nightly rate × nights booked + cleaning fee × stays. (185 × 19.77) + (60 × 6.59) = $3,658 + $395 = $4,053.</li>
+      <li><strong>Variable costs</strong> = platform fee % and management fee % of gross revenue, plus turnover cost × stays: $628 + $0 + $560 = $1,188.</li>
+      <li><strong>Fixed costs</strong> = mortgage or rent + property tax + insurance + utilities: $1,450 + $150 + $60 + $260 = $1,920.</li>
+      <li><strong>Net profit</strong> = gross revenue − variable costs − fixed costs = $4,053 − $1,188 − $1,920 = <strong>$945 a month</strong>.</li>
+    </ul>
+
+    <h2>Break-even occupancy, and the rate that breaks even</h2>
+    <p>Break-even occupancy is where gross revenue exactly covers every cost. Solve the formula for occupancy instead of profit:</p>
+    <p><strong>Break-even occupancy = fixed costs ÷ [30.42 × ((rate + cleaning fee ÷ stay) × (1 − platform% − management%) − turnover cost ÷ stay)]</strong></p>
+    <p>With the numbers above: 1,920 ÷ [30.42 × (205 × 0.845 − 28.33)] = 1,920 ÷ 4,407.5 = <strong>43.6%</strong> — about 13.3 nights a month. Anything above that is profit; at 65% you have 21.4 points of cushion. The second number, the <strong>break-even nightly rate</strong>, answers the opposite question: if occupancy stays where it is, what is the lowest rate that still covers costs? Here it is $128.46.</p>
+    <p>This is why occupancy matters more than people expect: once the fixed costs are covered, an extra night costs only the turnover and the platform fee. Every 10 points of occupancy moves annual profit by roughly <strong>$5,289</strong> at these inputs.</p>
+
+    <h2>What goes on Schedule E</h2>
+    <p>The right-hand table turns the same year into the lines a US host fills in on <strong>IRS Schedule E (Form 1040), Part I</strong>:</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Schedule E line</th><th scope="col">What goes there</th></tr></thead>
+      <tbody>
+        <tr><td>Line 3 — Rents received</td><td>Gross revenue: nights + cleaning fees collected. Platform fees are not subtracted here; they go on line 8.</td></tr>
+        <tr><td>Line 7 — Cleaning and maintenance</td><td>What you paid the cleaner for each turnover.</td></tr>
+        <tr><td>Line 8 — Commissions</td><td>Platform fees (Airbnb, VRBO, Booking.com).</td></tr>
+        <tr><td>Line 9 — Insurance</td><td>Short-term rental or landlord policy.</td></tr>
+        <tr><td>Line 11 — Management fees</td><td>Property management fee, if you use a manager.</td></tr>
+        <tr><td>Line 12 — Mortgage interest</td><td>The interest share of your mortgage payment — not the principal.</td></tr>
+        <tr><td>Lines 15 &amp; 17 — Supplies, utilities</td><td>Power, water, gas, internet, consumables and restocks.</td></tr>
+        <tr><td>Line 16 — Taxes</td><td>Property tax paid on the unit.</td></tr>
+        <tr><td>Line 18 — Depreciation</td><td>Building and furniture basis ÷ 27.5 years (straight line, residential rental). Land is never depreciated.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="table-hint" aria-hidden="true">Swipe the table sideways to see every column <span aria-hidden="true">→</span></p>
+    <p>In the default example total expenses come to about <strong>$32,081</strong> against $48,636 of rents — taxable rental income of about $16,556. At a 22% marginal rate the deductions are worth roughly <strong>$7,058</strong> in tax. Note that the taxable income is higher than the $11,336 cash profit: the principal part of the mortgage payment is cash out but not deductible.</p>
+
+    <h2>What the estimate leaves out</h2>
+    <ul>
+      <li><strong>Principal.</strong> Only mortgage interest is deductible. The interest-share box is a rough guess — use the figure on your Form 1098 for the real return.</li>
+      <li><strong>Personal-use days.</strong> If you or your family stay in the unit, expenses have to be split between rental and personal use. This calculator assumes the unit is not used personally.</li>
+      <li><strong>Lodging tax.</strong> Occupancy tax you collect and remit is not your income and is not an expense here — track it separately.</li>
+      <li><strong>Passive activity rules and your other income.</strong> Whether a rental loss is usable this year, and what a deduction is actually worth, depends on your whole return. Average stays under 7 days with material participation can change how the income is treated.</li>
+      <li><strong>Depreciation rules.</strong> Furniture and appliances bought later are usually 5-year property, and depreciation is recaptured when you sell. The calculator spreads the whole basis over 27.5 years to keep one number.</li>
+    </ul>
+
+    <h2>FAQ</h2>
+<details class="faq-item">
+<summary>How do I calculate my Airbnb net profit?</summary>
+<div class="faq-answer"><p>Add up everything guests pay you — nightly rate × nights booked, plus cleaning fees — and subtract the platform&#x27;s cut, cleaning and turnover costs, and your monthly mortgage or rent, property tax, insurance and utilities. What is left is net profit for the month. The calculator runs that arithmetic and shows each line, so you can see which cost is eating the margin.</p></div>
+</details>
+<details class="faq-item">
+<summary>What is a good occupancy rate for an Airbnb?</summary>
+<div class="faq-answer"><p>There is no one number — market, season and pricing rule matter more. Published short-term rental averages usually sit somewhere between about 50% and 70%. For your own place the number that counts is your break-even occupancy: below it you lose money, above it most of each extra night&#x27;s revenue is profit.</p></div>
+</details>
+<details class="faq-item">
+<summary>Is the cleaning fee I charge guests taxed?</summary>
+<div class="faq-answer"><p>Yes. A cleaning fee is rental income (Schedule E line 3), and the platform charges its commission on it as well. What you pay the cleaner is a Schedule E line 7 (Cleaning and maintenance) deduction, so most hosts charge the fee on the booking and deduct the cost.</p></div>
+</details>
+<details class="faq-item">
+<summary>How is depreciation calculated on a short-term rental?</summary>
+<div class="faq-answer"><p>Residential rental property is depreciated straight-line over 27.5 years: building and furniture value ÷ 27.5 per year, starting the year the property is placed in service. Land is not depreciable. Furniture and appliances bought later are usually 5-year property instead — the calculator keeps it simple and spreads the whole basis over 27.5 years.</p></div>
+</details>
+<details class="faq-item">
+<summary>Can I deduct my whole mortgage payment?</summary>
+<div class="faq-answer"><p>No. Only the interest part of the payment is deductible (Schedule E line 12); the principal is not. That is why the Schedule E income on this page can be higher than your cash flow. The interest-share input lets you estimate — your lender&#x27;s Form 1098 has the exact figure for the year.</p></div>
+</details>
+<details class="faq-item">
+<summary>What if I also use the place myself?</summary>
+<div class="faq-answer"><p>Personal-use days change the answer. Divide the days it was rented at a fair rental price by the total days the unit was used (rented plus personal), and only that share of expenses goes on Schedule E. This calculator assumes the unit is not used personally.</p></div>
+</details>
+<details class="faq-item">
+<summary>Does this calculator include income tax on the profit?</summary>
+<div class="faq-answer"><p>It estimates your Schedule E expenses and what they are worth at the marginal rate you enter. Whether you can use the whole deduction depends on your other income and the passive activity rules, so treat the tax figure as a rough estimate and let a CPA or tax software make the final call.</p></div>
+</details>
+
+    <aside class="cta-box calc-cta" aria-label="Short-Term Rental Host Finance Kit">
+      <p class="eyebrow">From the shop</p>
+      <h2>Doing this for the whole year, not one set of numbers?</h2>
+      <p>The <strong>Short-Term Rental Host Finance, Turnover &amp; Tax Kit</strong> ($19) keeps the arithmetic this page does for one snapshot: an 8-tab Excel / Google Sheets workbook, a filled sample with three properties and 24 bookings, an offline calculator app, and a 7-page quick-start with a printable turnover checklist. It checks expected payout vs what actually landed, flags same-day turnovers, and totals the 13 Schedule E lines per property.</p>
+      <p class="cta-actions"><a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/str-host-finance-kit?utm_source=truckrollai&amp;utm_medium=webtool&amp;utm_campaign=str_calc" target="_blank" rel="noopener">Get the STR Host Finance Kit on Gumroad — $19 <span aria-hidden="true">→</span></a></p>
+      <p class="product-small">One-time download · Excel + Google Sheets + offline app + PDF guide · Secure checkout on Gumroad</p>
+    </aside>
+
+    <p class="calc-foot">This calculator runs entirely in your browser — nothing you type is sent anywhere or saved. It is a planning estimate, <a href="../disclaimer/">not tax advice</a>: your CPA and the IRS instructions for Schedule E are the authority.</p>
+  </div>
+  <section class="related" aria-labelledby="related-heading">
+    <h2 id="related-heading">More free web tools</h2>
+    <div class="card-grid">
+<a class="card" href="../lut-previewer/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">LUT previewer</span>
+  <span class="card-desc">Drop in a photo or frame, compare 24 filmic .cube looks with a before/after wipe, and download two free LUTs.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../table-extractor/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Table to CSV &amp; JSON</span>
+  <span class="card-desc">Paste a table from any web page and get clean CSV, TSV or JSON. Merged cells and links handled.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+    </div>
+  </section>
+  <script>(function () {
+  'use strict';
+  var form = document.getElementById('ab-form');
+  if (!form) { return; }
+
+  var NIGHTS_PER_MONTH = 365 / 12;
+  var DEPRECIATION_YEARS = 27.5;
+
+  var el = {};
+  ['rate', 'occ', 'stay', 'cleanfee', 'platform', 'turnover', 'mgmt', 'mortgage', 'tax', 'insurance',
+   'utilities', 'interest', 'basis', 'bracket'].forEach(function (k) { el[k] = document.getElementById('ab-' + k); });
+
+  var out = {};
+  ['net', 'net-msg', 'annual', 'gross', 'costs', 'margin', 'breakeven', 'be-msg', 'nights', 'bookings',
+   'be-rate', 'insight', 'rev-nights', 'rev-clean', 'rev-gross', 'exp-platform', 'exp-mgmt', 'exp-turnover',
+   'exp-mortgage', 'exp-tax', 'exp-insurance', 'exp-utilities', 'exp-total', 'net-row',
+   'sched-rents', 'sched-7', 'sched-8', 'sched-9', 'sched-11', 'sched-12', 'sched-17', 'sched-16', 'sched-18',
+   'sched-total', 'sched-taxable', 'sched-rate', 'sched-taxsaved'].forEach(function (k) { out[k] = document.getElementById('ab-' + k); });
+
+  function num(input, fallback) {
+    if (!input) { return fallback; }
+    var v = parseFloat(input.value);
+    return isNaN(v) ? fallback : v;
+  }
+  function money(n) {
+    var r = Math.round(n);
+    var s = Math.abs(r).toLocaleString('en-US');
+    return (r < 0 ? '-$' : '$') + s;
+  }
+  function one(n) { return (Math.round(n * 10) / 10).toFixed(1); }
+  function pct(n) { return one(n) + '%'; }
+  function clamp(v, lo, hi) { return v < lo ? lo : (v > hi ? hi : v); }
+  function set(node, text) { if (node) { node.textContent = text; } }
+  function setClass(node, cls) { if (node) { node.className = cls; } }
+
+  function run() {
+    var rate = num(el.rate, NaN);
+    var occPct = num(el.occ, NaN);
+    if (isNaN(rate) || isNaN(occPct)) {
+      set(out.net, '\u2014');
+      setClass(out.net, 'calc-value');
+      set(out['net-msg'], 'Enter a nightly rate and an occupancy between 0 and 100 to see your numbers.');
+      return;
+    }
+
+    var occ = clamp(occPct, 0, 100) / 100;
+    var stay = Math.max(1, num(el.stay, 3));
+    var cleanFee = Math.max(0, num(el.cleanfee, 0));
+    var platformPct = clamp(num(el.platform, 0), 0, 100);
+    var turnover = Math.max(0, num(el.turnover, 0));
+    var mgmtPct = clamp(num(el.mgmt, 0), 0, 100);
+    var mortgage = Math.max(0, num(el.mortgage, 0));
+    var tax = Math.max(0, num(el.tax, 0));
+    var insurance = Math.max(0, num(el.insurance, 0));
+    var utilities = Math.max(0, num(el.utilities, 0));
+    var interestPct = clamp(num(el.interest, 0), 0, 100);
+    var basis = Math.max(0, num(el.basis, 0));
+    var bracketPct = clamp(num(el.bracket, 0), 0, 100);
+
+    // --- Monthly model -------------------------------------------------------
+    var nights = NIGHTS_PER_MONTH * occ;                 // nights booked per month
+    var bookings = nights / stay;                        // stays per month
+    var nightRevenue = rate * nights;
+    var cleanRevenue = cleanFee * bookings;
+    var gross = nightRevenue + cleanRevenue;
+    var platformFee = gross * platformPct / 100;
+    var mgmtFee = gross * mgmtPct / 100;
+    var turnoverCost = turnover * bookings;
+    var fixed = mortgage + tax + insurance + utilities;
+    var costs = platformFee + mgmtFee + turnoverCost + fixed;
+    var net = gross - costs;
+    var annualNet = net * 12;
+    var annualGross = gross * 12;
+    var annualCosts = costs * 12;
+    var margin = gross > 0 ? (net / gross) * 100 : 0;
+
+    // --- Break-even ----------------------------------------------------------
+    // Net = occ*N*(rate + cleanFee/stay)*(1 - platform - mgmt) - occ*N*turnover/stay - fixed
+    var keep = 1 - platformPct / 100 - mgmtPct / 100;
+    var contributionPerNight = (rate + cleanFee / stay) * keep - turnover / stay;
+    var beOcc = null;
+    if (contributionPerNight > 0) {
+      beOcc = fixed / (NIGHTS_PER_MONTH * contributionPerNight);   // fraction of the month
+    }
+
+    // Nightly rate that breaks even at the current occupancy.
+    var beRate = null;
+    if (nights > 0 && keep > 0) {
+      beRate = (fixed + turnoverCost) / (nights * keep) - cleanFee / stay;
+    }
+
+    // --- Schedule E (annual, US) ---------------------------------------------
+    var annual = 12;
+    var rents = gross * annual;
+    var line7 = turnoverCost * annual;          // cleaning & maintenance
+    var line8 = platformFee * annual;           // commissions (platform fees)
+    var line9 = insurance * annual;             // insurance
+    var line11 = mgmtFee * annual;              // management fees
+    var line12 = mortgage * (interestPct / 100) * annual;  // mortgage interest
+    var line15_17 = utilities * annual;         // supplies + utilities
+    var line16 = tax * annual;                  // taxes
+    var line18 = basis > 0 ? basis / DEPRECIATION_YEARS : 0;  // straight-line depreciation
+    var totalDeductions = line7 + line8 + line9 + line11 + line12 + line15_17 + line16 + line18;
+    var taxable = rents - totalDeductions;
+    var taxSaved = totalDeductions * bracketPct / 100;
+
+    // --- Write the page --------------------------------------------------------
+    set(out.net, money(net));
+    setClass(out.net, 'calc-value' + (net < 0 ? ' calc-value-warn' : (net > 0 ? ' calc-value-good' : '')));
+    set(out['net-msg'], net >= 0
+      ? 'After ' + money(costs) + ' a month in costs, ' + money(net) + ' is left. That is ' + money(annualNet) + ' a year.'
+      : 'Costs run ' + money(-net) + ' a month more than revenue at these numbers. That is ' + money(annualNet) + ' a year.');
+
+    set(out.annual, money(annualNet));
+    set(out.gross, money(gross));
+    set(out.costs, money(costs));
+    set(out.margin, pct(margin));
+    set(out.nights, one(nights) + ' nights');
+    set(out.bookings, one(bookings) + ' stays');
+
+    if (beOcc === null) {
+      set(out.breakeven, '\u2014');
+      set(out['be-msg'], 'At this nightly rate and turnover cost, every night booked loses money before your fixed costs. No occupancy level breaks even.');
+    } else if (beOcc > 1) {
+      set(out.breakeven, pct(beOcc * 100));
+      set(out['be-msg'], 'Break-even needs ' + pct(beOcc * 100) + ' occupancy, which is above 100%. Raise the nightly rate or cut monthly costs.');
+    } else {
+      set(out.breakeven, pct(beOcc * 100));
+      var beNights = NIGHTS_PER_MONTH * beOcc;
+      var gap = (occ - beOcc) * 100;
+      if (gap >= 0) {
+        set(out['be-msg'], 'Break-even is ' + pct(beOcc * 100) + ' occupancy — about ' + one(beNights) + ' nights a month. You are ' + one(gap) + ' points above it.');
+      } else {
+        set(out['be-msg'], 'Break-even is ' + pct(beOcc * 100) + ' occupancy — about ' + one(beNights) + ' nights a month. You are ' + one(-gap) + ' points below it.');
+      }
+    }
+
+    set(out['be-rate'], beRate === null ? '\u2014' : money(beRate));
+
+    var perTen = 0.10 * NIGHTS_PER_MONTH * 12 * contributionPerNight;
+    set(out.insight, 'Every 10 points of occupancy moves annual profit by about ' + money(perTen) + ' at your current rate and costs.');
+
+    set(out['rev-nights'], money(nightRevenue));
+    set(out['rev-clean'], money(cleanRevenue));
+    set(out['rev-gross'], money(gross));
+    set(out['exp-platform'], money(platformFee));
+    set(out['exp-mgmt'], money(mgmtFee));
+    set(out['exp-turnover'], money(turnoverCost));
+    set(out['exp-mortgage'], money(mortgage));
+    set(out['exp-tax'], money(tax));
+    set(out['exp-insurance'], money(insurance));
+    set(out['exp-utilities'], money(utilities));
+    set(out['exp-total'], money(costs));
+    set(out['net-row'], money(net));
+
+    set(out['sched-rents'], money(rents));
+    set(out['sched-7'], money(line7));
+    set(out['sched-8'], money(line8));
+    set(out['sched-9'], money(line9));
+    set(out['sched-11'], money(line11));
+    set(out['sched-12'], money(line12));
+    set(out['sched-17'], money(line15_17));
+    set(out['sched-16'], money(line16));
+    set(out['sched-18'], money(line18));
+    set(out['sched-total'], money(totalDeductions));
+    set(out['sched-taxable'], money(taxable));
+    set(out['sched-rate'], pct(bracketPct));
+    set(out['sched-taxsaved'], money(taxSaved));
+  }
+
+  var inputs = [];
+  for (var k in el) { if (el[k] && el[k].addEventListener) { inputs.push(el[k]); } }
+  inputs.forEach(function (input) {
+    input.addEventListener('input', run);
+    input.addEventListener('change', run);
+  });
+  form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
+  run();
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+      <p>Plain, price-checked guides to AI and software for one-to-five truck home service shops.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../final-grade-calculator/">Final grade calculator</a>
+      <a href="../college-gpa-calculator/">College GPA calculator</a>
+      <a href="../weighted-grade-calculator/">Weighted grade calculator</a>
+      <a href="../lut-previewer/">LUT previewer</a>
+      <a href="../table-extractor/">Table to CSV</a>
+      <a href="../airbnb-profit-calculator/">Airbnb profit calculator</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+      <a href="../privacy-policy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../disclaimer/">Disclaimer</a>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© 2026 TruckRoll AI. Independent publication — not affiliated with any vendor mentioned. Nothing on this site is legal, tax or trade advice. <a href="../disclaimer/">Read the full disclaimer</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

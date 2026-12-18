@@ -1,0 +1,1149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Table to CSV &amp; JSON Converter — Paste a Table, Get Clean Data | TruckRoll AI</title>
+  <meta name="description" content="Paste a table copied from any web page (or its HTML) and get CSV, TSV or JSON in one click. Merged cells, multi-row headers and link columns are handled. Runs in your browser.">
+  <link rel="canonical" href="https://dongudungu.github.io/truckrollai/table-extractor/">
+  <meta property="og:site_name" content="TruckRoll AI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Table to CSV &amp; JSON Converter — Paste a Table, Get Clean Data">
+  <meta property="og:description" content="Paste a table copied from any web page (or its HTML) and get CSV, TSV or JSON in one click. Merged cells, multi-row headers and link columns are handled. Runs in your browser.">
+  <meta property="og:url" content="https://dongudungu.github.io/truckrollai/table-extractor/">
+  <meta property="og:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TruckRoll AI — plain, price-checked guides for home service shops">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta name="theme-color" content="#0f1c2a">
+  <meta name="color-scheme" content="light dark">
+  <meta name="google-site-verification" content="w_bFUxRUcsNczt0t7jTHujs8_uF7z_VXFFeXUVn1qmw">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2510N9W4TK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2510N9W4TK');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://dongudungu.github.io/truckrollai/table-extractor/#tool","name":"Table to CSV & JSON Converter — TableSnap Lite","url":"https://dongudungu.github.io/truckrollai/table-extractor/","description":"Paste a table copied from any web page (or its HTML) and get CSV, TSV or JSON in one click. Merged cells, multi-row headers and link columns are handled. Runs in your browser.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"inLanguage":"en-US"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I copy a table from a web page?","acceptedAnswer":{"@type":"Answer","text":"Drag over the rows you want and press Ctrl+C (⌘C on Mac), click in the box above and press Ctrl+V. Your browser puts both the visible text and the page's HTML on the clipboard; this tool reads the HTML when there is a <table> in it, which is what makes merged cells and links come out right."}},{"@type":"Question","name":"Does it work with Google Sheets or Excel?","acceptedAnswer":{"@type":"Answer","text":"Yes. Copy the cells in a spreadsheet and paste them here: they arrive tab-separated and become CSV, TSV or JSON. Going the other way, use the TSV tab for a direct paste into Sheets or Excel, or download the CSV — it has a UTF-8 BOM so Excel opens accents and Korean text correctly."}},{"@type":"Question","name":"Why is there a (Link) column?","acceptedAnswer":{"@type":"Answer","text":"Links disappear when you copy visible text. If any cell in a column holds a link, the tool adds a second column with the URL so it survives the export. Untick the box above the tabs if you only want the visible text."}},{"@type":"Question","name":"Is there a row limit?","acceptedAnswer":{"@type":"Answer","text":"None in the conversion itself: the output and the download contain every row you pasted. The preview under the output shows the first 12 rows to keep the page fast."}},{"@type":"Question","name":"Does my data leave the browser?","acceptedAnswer":{"@type":"Answer","text":"No. The conversion runs in the script on this page. There is no request to a server and nothing is stored — reload the page and your table is gone."}},{"@type":"Question","name":"What about tables that paginate or load more rows on scroll?","acceptedAnswer":{"@type":"Answer","text":"The converter only sees the text you give it, so paste what you can copy. For a table spread over many pages, TableSnap Pro (the paid Chrome extension this page is a sample of) clicks through the pages in your browser and merges the rows into one file."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dongudungu.github.io/truckrollai/"},{"@type":"ListItem","position":2,"name":"Table to CSV converter","item":"https://dongudungu.github.io/truckrollai/table-extractor/"}]}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="TruckRoll AI — home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../#articles">Articles</a>
+      <a href="../#calculators">Free calculators</a>
+      <a href="../#tools">Web tools</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container page calc-page tool-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../">Home</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">Table to CSV converter</span>
+  </nav>
+  <header class="post-header page-header">
+    <p class="eyebrow">Free tool <span aria-hidden="true">·</span> no sign-up</p>
+    <h1>Table to CSV &amp; JSON converter</h1>
+    <p class="dek">Copy a table from a web page and paste it here — or paste the HTML. You get clean CSV, TSV or JSON back, with merged cells expanded and links pulled into their own column. Nothing is uploaded.</p>
+  </header>
+
+  <section class="calc-card te-card" aria-labelledby="te-heading">
+    <h2 class="calc-card-title" id="te-heading">Table to CSV / TSV / JSON</h2>
+
+    <div class="te-samples" role="group" aria-label="Sample tables">
+      <span class="te-label">Try a sample:</span>
+      <button type="button" class="calc-add te-sample-btn" id="te-sample-price" data-sample="price">Price table</button>
+      <button type="button" class="calc-add te-sample-btn" id="te-sample-finance" data-sample="finance">Financial statement</button>
+      <button type="button" class="calc-add te-sample-btn" id="te-sample-products" data-sample="products">Product catalog</button>
+    </div>
+
+    <label class="te-field-label" for="te-input">Paste a table — copied rows or HTML</label>
+    <textarea id="te-input" class="te-input" rows="7" spellcheck="false" autocomplete="off" placeholder="Copy a table from any web page and paste it here — or paste the HTML &lt;table&gt;…&lt;/table&gt; code."></textarea>
+
+    <div class="te-toolbar">
+      <button type="button" class="calc-add" id="te-paste">Paste from clipboard</button>
+      <button type="button" class="calc-add" id="te-clear">Clear</button>
+      <span class="calc-total" id="te-status" role="status" aria-live="polite"></span>
+    </div>
+
+    <div class="te-options">
+      <label class="te-check"><input type="checkbox" id="te-first-header" checked> First row is the header</label>
+      <label class="te-check"><input type="checkbox" id="te-link-cols" checked> Add a (Link) column for cells with links</label>
+      <label class="te-picker" id="te-table-picker-wrap" hidden>Table <select id="te-table-select"></select></label>
+    </div>
+
+    <div class="te-tabs" role="tablist" aria-label="Output format">
+      <button type="button" class="te-tab is-active" id="te-tab-csv" role="tab" aria-selected="true">CSV</button>
+      <button type="button" class="te-tab" id="te-tab-json" role="tab" aria-selected="false">JSON</button>
+      <button type="button" class="te-tab" id="te-tab-tsv" role="tab" aria-selected="false">TSV</button>
+    </div>
+
+    <div class="te-out-head">
+      <label class="te-field-label" for="te-output">Output</label>
+      <div class="te-actions">
+        <button type="button" class="te-btn" id="te-copy">Copy</button>
+        <button type="button" class="btn btn-primary te-btn-primary" id="te-download">Download <span id="te-download-label">.csv</span></button>
+      </div>
+    </div>
+    <textarea id="te-output" class="te-output" rows="9" readonly spellcheck="false" aria-live="polite"></textarea>
+
+    <h3 class="te-preview-title">Preview <span class="calc-total" id="te-count"></span></h3>
+    <div class="te-preview-wrap" id="te-preview"></div>
+  </section>
+
+  <div class="prose">
+    <p><strong>The short answer:</strong> paste the rows or the HTML into the box above. If the clipboard carries a real <code>&lt;table&gt;</code>, the converter reads that rather than the visible text, which is how a cell spanning two columns comes out as two filled cells, a two-row header becomes <code>Quarter / Q1</code>, and a link inside a cell becomes its own <code>(Link)</code> column. Then pick CSV, JSON or TSV and copy or download it.</p>
+
+    <h2>What it does with the messy parts</h2>
+    <ul>
+      <li><strong>Merged cells.</strong> <code>colspan</code> and <code>rowspan</code> are expanded so every row has the same number of cells. A category that spans three product rows is filled in on all three.</li>
+      <li><strong>Multi-row headers.</strong> A header spread over two rows is joined with a slash: <code>Quarter / Q1</code>, <code>Quarter / Q2</code>. A value repeated by a rowspan is only used once.</li>
+      <li><strong>Links.</strong> Copying visible text loses every URL. If any cell in a column holds a link, a second column with the full URL is added right after it. Untick the box to leave it out.</li>
+      <li><strong>Commas, quotes and line breaks.</strong> CSV output quotes any cell that contains a comma, a quote or a line break, and doubles the quotes — the format Excel and Sheets expect.</li>
+      <li><strong>Excel-ready download.</strong> The CSV download starts with a UTF-8 BOM and uses CRLF line endings, so accented and Korean text opens correctly in Excel instead of turning into symbols.</li>
+      <li><strong>Several tables in one paste.</strong> If the HTML holds more than one table, a picker appears so you can choose which one to convert.</li>
+      <li><strong>Spreadsheet cells.</strong> Cells copied from Excel or Google Sheets arrive tab-separated; the converter detects tabs, commas, semicolons or pipes and reads them the same way.</li>
+    </ul>
+
+    <h2>When the table is on more than one page</h2>
+    <p>This page only sees what you paste, so a fourteen-page supplier catalog means fourteen copies. <strong>TableSnap Pro</strong> is the $15 Chrome extension this converter takes its parsing from: click once on the page you are already looking at, tick the columns you want, add the link URLs, and let auto-pagination click through Next and merge the pages into one CSV, Excel-ready TSV or JSON. It runs locally in your browser too — no account, no monthly plan.</p>
+
+    <h2>FAQ</h2>
+<details class="faq-item">
+<summary>How do I copy a table from a web page?</summary>
+<div class="faq-answer"><p>Drag over the rows you want and press Ctrl+C (⌘C on Mac), click in the box above and press Ctrl+V. Your browser puts both the visible text and the page&#x27;s HTML on the clipboard; this tool reads the HTML when there is a &lt;table&gt; in it, which is what makes merged cells and links come out right.</p></div>
+</details>
+<details class="faq-item">
+<summary>Does it work with Google Sheets or Excel?</summary>
+<div class="faq-answer"><p>Yes. Copy the cells in a spreadsheet and paste them here: they arrive tab-separated and become CSV, TSV or JSON. Going the other way, use the TSV tab for a direct paste into Sheets or Excel, or download the CSV — it has a UTF-8 BOM so Excel opens accents and Korean text correctly.</p></div>
+</details>
+<details class="faq-item">
+<summary>Why is there a (Link) column?</summary>
+<div class="faq-answer"><p>Links disappear when you copy visible text. If any cell in a column holds a link, the tool adds a second column with the URL so it survives the export. Untick the box above the tabs if you only want the visible text.</p></div>
+</details>
+<details class="faq-item">
+<summary>Is there a row limit?</summary>
+<div class="faq-answer"><p>None in the conversion itself: the output and the download contain every row you pasted. The preview under the output shows the first 12 rows to keep the page fast.</p></div>
+</details>
+<details class="faq-item">
+<summary>Does my data leave the browser?</summary>
+<div class="faq-answer"><p>No. The conversion runs in the script on this page. There is no request to a server and nothing is stored — reload the page and your table is gone.</p></div>
+</details>
+<details class="faq-item">
+<summary>What about tables that paginate or load more rows on scroll?</summary>
+<div class="faq-answer"><p>The converter only sees the text you give it, so paste what you can copy. For a table spread over many pages, TableSnap Pro (the paid Chrome extension this page is a sample of) clicks through the pages in your browser and merges the rows into one file.</p></div>
+</details>
+
+    <aside class="cta-box calc-cta" aria-label="TableSnap Pro">
+      <p class="eyebrow">From the shop</p>
+      <h2>One click on the page, not copy-paste</h2>
+      <p><strong>TableSnap Pro</strong> ($15, one-time) is a Chrome extension (Manifest V3) that reads the table or card list on the page you are already on and exports CSV, Excel-ready TSV or JSON — with a column picker, link URLs, duplicate removal and auto-pagination across up to 50 pages. Load it unpacked in about a minute; it runs entirely in your browser.</p>
+      <p class="cta-actions"><a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/tablesnap-pro-chrome-extension?utm_source=truckrollai&amp;utm_medium=webtool&amp;utm_campaign=table_extractor" target="_blank" rel="noopener">Get TableSnap Pro on Gumroad — $15 <span aria-hidden="true">→</span></a></p>
+      <p class="product-small">Chrome extension + quick-start guide + demo playground · Secure checkout on Gumroad</p>
+    </aside>
+
+    <p class="calc-foot">The converter runs entirely in your browser — nothing you paste is sent anywhere or saved. <a href="../disclaimer/">General information, not professional advice</a>. TableSnap Lite, the parser behind this page, is open source under the MIT licence.</p>
+  </div>
+  <section class="related" aria-labelledby="related-heading">
+    <h2 id="related-heading">More free web tools</h2>
+    <div class="card-grid">
+<a class="card" href="../lut-previewer/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">LUT previewer</span>
+  <span class="card-desc">Drop in a photo or frame, compare 24 filmic .cube looks with a before/after wipe, and download two free LUTs.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../airbnb-profit-calculator/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Airbnb profit calculator</span>
+  <span class="card-desc">Net profit, break-even occupancy, the nightly rate you need and a Schedule E deduction estimate.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+    </div>
+  </section>
+  <script>/*! TableSnap Lite v1.0.0 — MIT License — https://github.com/dongudungu/tablesnap-lite
+ *
+ * Turns an HTML table (or tab/comma separated text) into CSV, TSV or JSON.
+ * No dependencies. Works in the browser, as a bookmarklet and in Node.
+ *
+ *   var T = TableSnapLite;
+ *   var table = T.extractTable(html, { firstRowIsHeader: true, linkColumns: true });
+ *   T.toCSV(table);  T.toTSV(table);  T.toJSON(table);
+ *
+ * In a browser, TableSnapLite.run() grabs the largest table on the current page and
+ * downloads it as CSV.
+ */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.TableSnapLite = factory();
+})(typeof globalThis !== 'undefined' ? globalThis : (typeof self !== 'undefined' ? self : this), function () {
+  'use strict';
+
+  var NAMED_ENTITIES = {
+    amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ensp: ' ', emsp: ' ', thinsp: ' ',
+    ndash: '\u2013', mdash: '\u2014', hellip: '\u2026', copy: '\u00a9', reg: '\u00ae', trade: '\u2122',
+    euro: '\u20ac', pound: '\u00a3', yen: '\u00a5', cent: '\u00a2', lsquo: '\u2018', rsquo: '\u2019',
+    ldquo: '\u201c', rdquo: '\u201d', bull: '\u2022', middot: '\u00b7', times: '\u00d7', divide: '\u00f7',
+    deg: '\u00b0', plusmn: '\u00b1', frac12: '\u00bd', frac14: '\u00bc', frac34: '\u00be',
+    laquo: '\u00ab', raquo: '\u00bb', sect: '\u00a7', para: '\u00b6', permil: '\u2030',
+    larr: '\u2190', rarr: '\u2192', uarr: '\u2191', darr: '\u2193', harr: '\u2194',
+    ne: '\u2260', le: '\u2264', ge: '\u2265', minus: '\u2212', zwj: '', zwnj: ''
+  };
+
+  function decodeEntities(s) {
+    return String(s).replace(/&(#x[0-9a-fA-F]+|#\d+|[a-zA-Z][a-zA-Z0-9]+);/g, function (m, code) {
+      if (code.charAt(0) === '#') {
+        var hex = code.charAt(1) === 'x' || code.charAt(1) === 'X';
+        var n = parseInt(hex ? code.slice(2) : code.slice(1), hex ? 16 : 10);
+        if (!isFinite(n) || n <= 0 || n > 0x10ffff) return m;
+        try { return String.fromCodePoint(n); } catch (e) { return m; }
+      }
+      var named = NAMED_ENTITIES[code];
+      if (named === undefined) named = NAMED_ENTITIES[code.toLowerCase()];
+      return named !== undefined ? named : m;
+    });
+  }
+
+  function cleanText(s) {
+    return String(s).replace(/[\s\u00a0\u2007\u202f]+/g, ' ').trim();
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  // -------------------------------------------------------------------------
+  // Attribute helpers (attributes string is what sits between the tag name and ">")
+  // -------------------------------------------------------------------------
+
+  function readIntAttr(attrs, name) {
+    var m = new RegExp('(?:^|\\s)' + name + '\\s*=\\s*(?:"([^"]*)"|\'([^\']*)\'|([^\\s"\'=<>`]+))', 'i').exec(attrs);
+    if (!m) return 1;
+    var raw = m[1] !== undefined ? m[1] : (m[2] !== undefined ? m[2] : m[3]);
+    var n = parseInt(raw, 10);
+    if (!isFinite(n) || n < 1) return 1;
+    return Math.min(n, 1000);
+  }
+
+  function readHref(attrs) {
+    var m = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+))/i.exec(attrs);
+    if (!m) return '';
+    var raw = m[1] !== undefined ? m[1] : (m[2] !== undefined ? m[2] : m[3]);
+    return decodeEntities(raw).trim();
+  }
+
+  // -------------------------------------------------------------------------
+  // Finding <table> elements in a string of HTML
+  // -------------------------------------------------------------------------
+
+  function findTables(html) {
+    var s = String(html || '');
+    var out = [];
+    var re = /<table\b[^>]*>|<\/table\s*>/gi;
+    var depth = 0;
+    var start = -1;
+    var m;
+    while ((m = re.exec(s))) {
+      if (m[0].charAt(1) === '/') {
+        if (depth > 0) {
+          depth--;
+          if (depth === 0 && start >= 0) {
+            out.push({ html: s.slice(start, re.lastIndex), start: start, end: re.lastIndex });
+            start = -1;
+          }
+        }
+      } else {
+        if (depth === 0) start = m.index;
+        depth++;
+      }
+    }
+    return out;
+  }
+
+  // -------------------------------------------------------------------------
+  // Tokenizer: <table> HTML -> rows of cells (handles colspan/rowspan attributes)
+  // -------------------------------------------------------------------------
+
+  var TAG_RE = /<!--[\s\S]*?-->|<(\/?)([a-zA-Z][a-zA-Z0-9:-]*)((?:"[^"]*"|'[^']*'|[^'">])*)>/g;
+  var SPACE_TAGS = { br: 1, p: 1, div: 1, li: 1, ul: 1, ol: 1, blockquote: 1, h1: 1, h2: 1, h3: 1, h4: 1, h5: 1, h6: 1, hr: 1, dd: 1, dt: 1, pre: 1 };
+
+  function stripOuterTable(html) {
+    var s = String(html || '');
+    // Use the balanced first table when there is one: a nested table's closing tag must
+    // not be mistaken for the outer table's end.
+    var found = findTables(s);
+    if (found.length) {
+      var balanced = found[0].html;
+      balanced = balanced.replace(/^<table\b[^>]*>/i, '');
+      balanced = balanced.replace(/<\/table\s*>$/i, '');
+      return balanced;
+    }
+    var open = /<table\b[^>]*>/i.exec(s);
+    if (!open) return s;
+    return s.slice(open.index + open[0].length);
+  }
+
+  function parseRows(tableHtml) {
+    var inner = stripOuterTable(tableHtml);
+    var rows = [];
+    var curRow = null;
+    var curCell = null;
+    var section = 'body';
+    var lastIndex = 0;
+    var m;
+
+    function closeCell() {
+      if (curCell) {
+        curCell.text = cleanText(decodeEntities(curCell.raw));
+        curCell.raw = '';
+        curCell = null;
+      }
+    }
+    function closeRow() {
+      closeCell();
+      if (curRow) {
+        rows.push(curRow);
+        curRow = null;
+      }
+    }
+
+    TAG_RE.lastIndex = 0;
+    while ((m = TAG_RE.exec(inner))) {
+      var chunk = inner.slice(lastIndex, m.index);
+      if (curCell && chunk) curCell.raw += chunk;
+      lastIndex = TAG_RE.lastIndex;
+
+      if (m[0].slice(0, 4) === '<!--') continue;
+      var closing = m[1] === '/';
+      var tag = m[2].toLowerCase();
+      var attrs = m[3] || '';
+
+      if (tag === 'table') {
+        // A nested table inside a cell: skip it entirely so its rows don't leak into this table.
+        if (!closing) {
+          var depth = 1;
+          var mm;
+          TAG_RE.lastIndex = lastIndex;
+          while ((mm = TAG_RE.exec(inner))) {
+            if (mm[2].toLowerCase() === 'table') {
+              if (mm[1] === '/') {
+                depth--;
+                if (depth === 0) { lastIndex = TAG_RE.lastIndex; break; }
+              } else {
+                depth++;
+              }
+            }
+          }
+          if (depth !== 0) break;   // unclosed nested table: stop rather than restart from 0
+        }
+        continue;
+      }
+
+      if (tag === 'thead' || tag === 'tbody' || tag === 'tfoot') {
+        if (closing) section = 'body';
+        else section = tag;
+        continue;
+      }
+
+      if (tag === 'tr') {
+        closeRow();
+        if (!closing) curRow = { cells: [], thead: section === 'thead' };
+        continue;
+      }
+
+      if (tag === 'td' || tag === 'th') {
+        if (closing) {
+          closeCell();
+          continue;
+        }
+        closeCell();
+        if (!curRow) curRow = { cells: [], thead: section === 'thead' };
+        curCell = {
+          header: tag === 'th',
+          colspan: readIntAttr(attrs, 'colspan'),
+          rowspan: readIntAttr(attrs, 'rowspan'),
+          raw: '',
+          link: ''
+        };
+        curRow.cells.push(curCell);
+        continue;
+      }
+
+      if (tag === 'a') {
+        if (!closing && curCell && !curCell.link) {
+          var href = readHref(attrs);
+          if (href && !/^javascript:/i.test(href)) curCell.link = href;
+        }
+        continue;
+      }
+
+      if (SPACE_TAGS[tag] && curCell) {
+        curCell.raw += ' ';
+        continue;
+      }
+    }
+
+    if (curCell) curCell.raw += inner.slice(lastIndex);
+    closeRow();
+    return rows;
+  }
+
+  // -------------------------------------------------------------------------
+  // Grid: apply colspan / rowspan so every row has the same number of cells
+  // -------------------------------------------------------------------------
+
+  function buildGrid(rows) {
+    var grid = [];
+    var r, i, dr, dc;
+
+    for (r = 0; r < rows.length; r++) {
+      if (!grid[r]) grid[r] = [];
+      var cells = rows[r].cells;
+      var c = 0;
+      for (i = 0; i < cells.length; i++) {
+        var cell = cells[i];
+        while (grid[r][c]) c++;
+        var colspan = Math.min(cell.colspan, 100);
+        var rowspan = Math.min(cell.rowspan, 500);
+        for (dr = 0; dr < rowspan; dr++) {
+          var rr = r + dr;
+          if (!grid[rr]) grid[rr] = [];
+          for (dc = 0; dc < colspan; dc++) {
+            grid[rr][c + dc] = {
+              text: cell.text,
+              link: cell.link || '',
+              header: cell.header,
+              spanOrigin: dr === 0 && dc === 0
+            };
+          }
+        }
+        c += colspan;
+      }
+    }
+
+    var width = 0;
+    for (r = 0; r < grid.length; r++) if (grid[r].length > width) width = grid[r].length;
+    for (r = 0; r < grid.length; r++) {
+      for (i = 0; i < width; i++) {
+        if (!grid[r][i]) grid[r][i] = { text: '', link: '', header: false, spanOrigin: false };
+      }
+      grid[r].length = width;
+    }
+    return { grid: grid, width: width, metas: rows };
+  }
+
+  function uniqueNames(names) {
+    var seen = {};
+    var out = [];
+    for (var i = 0; i < names.length; i++) {
+      var base = names[i] || ('Column ' + (i + 1));
+      var name = base;
+      var k = 2;
+      while (seen[name]) { name = base + ' (' + k + ')'; k++; }
+      seen[name] = true;
+      out.push(name);
+    }
+    return out;
+  }
+
+  // -------------------------------------------------------------------------
+  // extractTable: HTML (a fragment containing a <table>) -> { headers, rows }
+  // -------------------------------------------------------------------------
+
+  function extractTable(html, options) {
+    options = options || {};
+    var tables = findTables(html);
+    var index = typeof options.tableIndex === 'number' ? options.tableIndex : 0;
+    if (!tables.length) return null;
+    if (index < 0 || index >= tables.length) index = 0;
+
+    var rows = parseRows(tables[index].html);
+    if (!rows.length) return null;
+    var built = buildGrid(rows);
+    var grid = built.grid;
+    var width = built.width;
+    if (!width) return null;
+
+    // Leading rows made only of <th> (or sitting in <thead>) are headers.
+    var headerEnd = 0;
+    for (var r = 0; r < grid.length; r++) {
+      var cells = rows[r] ? rows[r].cells : [];
+      var allTh = cells.length > 0 && rows[r].cells.every(function (c) { return c.header; });
+      if (allTh || (rows[r] && rows[r].thead)) headerEnd = r + 1;
+      else break;
+    }
+    if (options.firstRowIsHeader === false) {
+      headerEnd = 0;               // every row is data; columns are named Column 1..N
+    } else {
+      if (headerEnd === 0 && grid.length > 1) headerEnd = 1;
+      if (headerEnd >= grid.length) headerEnd = Math.max(0, grid.length - 1) || 0;
+    }
+
+    // Header labels: join multi-row headers with " / ", skipping a value repeated by rowspan.
+    var rawHeaders = [];
+    for (var c = 0; c < width; c++) {
+      var parts = [];
+      for (var hr = 0; hr < headerEnd; hr++) {
+        var t = grid[hr][c].text;
+        if (t && parts[parts.length - 1] !== t) parts.push(t);
+      }
+      rawHeaders.push(parts.join(' / '));
+    }
+    var names = uniqueNames(rawHeaders);
+
+    var dataRows = grid.slice(headerEnd);
+    if (options.firstRowIsHeader === false) {
+      // Treat everything as data and name the columns.
+      names = uniqueNames(new Array(width).fill(''));
+    }
+
+    // Which columns carry a link somewhere in the data rows?
+    var hasLink = [];
+    for (c = 0; c < width; c++) hasLink.push(false);
+    if (options.linkColumns !== false) {
+      for (r = 0; r < dataRows.length; r++) {
+        for (c = 0; c < width; c++) if (dataRows[r][c].link) hasLink[c] = true;
+      }
+    }
+
+    var headers = [];
+    var columns = [];
+    for (c = 0; c < width; c++) {
+      headers.push(names[c]);
+      columns.push({ index: c, link: false });
+      if (hasLink[c]) {
+        headers.push(names[c] + ' (Link)');
+        columns.push({ index: c, link: true });
+      }
+    }
+
+    var out = [];
+    for (r = 0; r < dataRows.length; r++) {
+      var line = [];
+      for (var k = 0; k < columns.length; k++) {
+        var col = columns[k];
+        line.push(col.link ? dataRows[r][col.index].link : dataRows[r][col.index].text);
+      }
+      out.push(line);
+    }
+
+    // Drop trailing columns that are completely empty (layout tables often have them).
+    while (headers.length > 1) {
+      var last = headers.length - 1;
+      var any = headers[last] !== '' && !/^Column \d+$/.test(headers[last]);
+      if (!any) {
+        for (r = 0; r < out.length; r++) if (out[r][last] !== '') { any = true; break; }
+      }
+      if (any) break;
+      headers.pop();
+      for (r = 0; r < out.length; r++) out[r].pop();
+    }
+    headers = uniqueNames(headers);
+
+    return {
+      headers: headers,
+      rows: out,
+      rowCount: out.length,
+      colCount: headers.length,
+      headerRowCount: headerEnd,
+      source: 'html'
+    };
+  }
+
+  // -------------------------------------------------------------------------
+  // Delimited text (tab / comma / semicolon) -> { headers, rows }
+  // -------------------------------------------------------------------------
+
+  function detectDelimiter(text) {
+    var lines = String(text).replace(/\r\n?/g, '\n').split('\n').filter(function (l) { return l.trim(); }).slice(0, 30);
+    var best = '\t';
+    var bestScore = 0;
+    ['\t', ',', ';', '|'].forEach(function (d) {
+      var score = 0;
+      lines.forEach(function (l) {
+        var q = false;
+        for (var i = 0; i < l.length; i++) {
+          var ch = l.charAt(i);
+          if (ch === '"') { if (q && l.charAt(i + 1) === '"') i++; else q = !q; }
+          else if (ch === d && !q) score++;
+        }
+      });
+      if (score > bestScore) { bestScore = score; best = d; }
+    });
+    return bestScore > 0 ? best : '\t';
+  }
+
+  function parseDelimitedRows(text, delimiter) {
+    var s = String(text).replace(/^\ufeff/, '').replace(/\r\n?/g, '\n');
+    var records = [];
+    var row = [];
+    var field = '';
+    var inQuotes = false;
+    for (var i = 0; i < s.length; i++) {
+      var ch = s.charAt(i);
+      if (inQuotes) {
+        if (ch === '"') {
+          if (s.charAt(i + 1) === '"') { field += '"'; i++; }
+          else inQuotes = false;
+        } else {
+          field += ch;
+        }
+        continue;
+      }
+      if (ch === '"' && field === '') { inQuotes = true; continue; }
+      if (ch === delimiter) { row.push(field); field = ''; continue; }
+      if (ch === '\n') {
+        row.push(field); field = '';
+        records.push(row); row = [];
+        continue;
+      }
+      field += ch;
+    }
+    if (field !== '' || row.length) { row.push(field); records.push(row); }
+
+    // strip fully empty records
+    var out = [];
+    for (var r = 0; r < records.length; r++) {
+      var has = false;
+      for (var c = 0; c < records[r].length; c++) if (cleanText(records[r][c]) !== '') { has = true; break; }
+      if (has) out.push(records[r].map(function (x) { return String(x).trim(); }));
+    }
+    return out;
+  }
+
+  function fromDelimited(text, options) {
+    options = options || {};
+    var delimiter = options.delimiter || detectDelimiter(text);
+    var records = parseDelimitedRows(text, delimiter);
+    if (!records.length) return null;
+
+    var width = 0;
+    records.forEach(function (r) { if (r.length > width) width = r.length; });
+    records.forEach(function (r) { while (r.length < width) r.push(''); });
+
+    var useFirst = options.firstRowIsHeader !== false;
+    var headers;
+    var rows;
+    if (useFirst) {
+      headers = uniqueNames(records[0]);
+      rows = records.slice(1);
+    } else {
+      headers = [];
+      for (var c = 1; c <= width; c++) headers.push('Column ' + c);
+      rows = records.slice();
+    }
+    return {
+      headers: headers,
+      rows: rows,
+      rowCount: rows.length,
+      colCount: headers.length,
+      headerRowCount: useFirst ? 1 : 0,
+      delimiter: delimiter,
+      source: 'text'
+    };
+  }
+
+  // -------------------------------------------------------------------------
+  // Export formats
+  // -------------------------------------------------------------------------
+
+  function csvCell(value) {
+    var s = value === null || value === undefined ? '' : String(value);
+    if (/[",\r\n]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
+    return s;
+  }
+
+  function toCSV(table, options) {
+    options = options || {};
+    var eol = options.eol || '\r\n';
+    var lines = [];
+    if (options.header !== false) lines.push(table.headers.map(csvCell).join(','));
+    for (var r = 0; r < table.rows.length; r++) lines.push(table.rows[r].map(csvCell).join(','));
+    var body = lines.join(eol);
+    if (options.bom !== false) return '\ufeff' + body;   // BOM so Excel reads UTF-8
+    return body;
+  }
+
+  function toTSV(table) {
+    function cell(v) {
+      return String(v === null || v === undefined ? '' : v).replace(/[\t\r\n]+/g, ' ').trim();
+    }
+    var lines = [];
+    if (table.headers && table.headers.length) lines.push(table.headers.map(cell).join('\t'));
+    for (var r = 0; r < table.rows.length; r++) lines.push(table.rows[r].map(cell).join('\t'));
+    return lines.join('\n');
+  }
+
+  function toJSON(table, options) {
+    options = options || {};
+    var records = [];
+    for (var r = 0; r < table.rows.length; r++) {
+      var obj = {};
+      for (var c = 0; c < table.headers.length; c++) obj[table.headers[c]] = table.rows[r][c];
+      records.push(obj);
+    }
+    return options.pretty === false ? JSON.stringify(records) : JSON.stringify(records, null, 2);
+  }
+
+  // -------------------------------------------------------------------------
+  // Browser: grab the largest table on the current page and download it as CSV
+  // -------------------------------------------------------------------------
+
+  function run(options) {
+    options = options || {};
+    if (typeof document === 'undefined' || !document) {
+      throw new Error('TableSnapLite.run() needs a browser page');
+    }
+    var nodes = document.querySelectorAll('table');
+    var best = null;
+    var bestScore = 0;
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      // Skip tables nested inside another table (the outer one already contains them).
+      var p = el.parentNode;
+      var nested = false;
+      while (p && p.tagName) {
+        if (String(p.tagName).toLowerCase() === 'table') { nested = true; break; }
+        p = p.parentNode;
+      }
+      if (nested) continue;
+      var score = el.querySelectorAll('td,th').length;
+      if (score > bestScore) { bestScore = score; best = el; }
+    }
+    if (!best) {
+      if (typeof alert === 'function') alert('TableSnap Lite: no table found on this page.');
+      return null;
+    }
+    var table = extractTable(best.outerHTML, {
+      firstRowIsHeader: options.firstRowIsHeader !== false,
+      linkColumns: options.linkColumns !== false
+    });
+    if (!table) return null;
+    var csv = toCSV(table);
+    var name = (options.filename || 'tablesnap.csv');
+    var blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 500);
+    return table;
+  }
+
+  return {
+    version: '1.0.0',
+    findTables: findTables,
+    extractTable: extractTable,
+    fromDelimited: fromDelimited,
+    parseDelimited: function (text, delimiter) { return parseDelimitedRows(text, delimiter || detectDelimiter(text)); },
+    detectDelimiter: detectDelimiter,
+    toCSV: toCSV,
+    toTSV: toTSV,
+    toJSON: toJSON,
+    run: run,
+    _internals: { decodeEntities: decodeEntities, cleanText: cleanText, escapeHtml: escapeHtml, parseRows: parseRows, buildGrid: buildGrid }
+  };
+});
+</script>
+  <script>/* Sample tables for /table-extractor/ — plain HTML, the kind of markup a web page serves.
+   Fictional data, kept realistic so the output shows colspan, rowspan and link columns. */
+var TABLESNAP_SAMPLES = {
+  price: `<table>
+  <thead>
+    <tr><th>Item</th><th>SKU</th><th>Pack</th><th>Unit price</th><th>Case price (6 packs)</th><th>Spec sheet</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Ethiopia Yirgacheffe, washed</td><td>ETH-102</td><td>1 kg</td><td>$24.50</td><td>$139.65</td><td><a href="https://example.com/specs/eth-102">PDF</a></td></tr>
+    <tr><td>Colombia Huila, washed</td><td>COL-210</td><td>1 kg</td><td>$19.80</td><td>$112.86</td><td><a href="https://example.com/specs/col-210">PDF</a></td></tr>
+    <tr><td>Kenya AA, washed</td><td>KEN-311</td><td>1 kg</td><td>$27.25</td><td>$155.33</td><td><a href="https://example.com/specs/ken-311">PDF</a></td></tr>
+    <tr><td>Brazil Cerrado, natural</td><td>BRA-118</td><td>1 kg</td><td>$16.40</td><td>$93.48</td><td><a href="https://example.com/specs/bra-118">PDF</a></td></tr>
+    <tr><td>Guatemala Antigua, washed</td><td>GUA-204</td><td>1 kg</td><td>$21.90</td><td>$124.83</td><td><a href="https://example.com/specs/gua-204">PDF</a></td></tr>
+    <tr><td>Decaf Colombia, Swiss water</td><td>DEC-402</td><td>1 kg</td><td>$23.60</td><td>$134.52</td><td><a href="https://example.com/specs/dec-402">PDF</a></td></tr>
+    <tr><td>House blend, medium</td><td>HSE-001</td><td>1 kg</td><td>$17.90</td><td>$102.03</td><td><a href="https://example.com/specs/hse-001">PDF</a></td></tr>
+    <tr><td>Rwanda Nyungwe, washed</td><td>RWA-150</td><td>1 kg</td><td>$25.10</td><td>$143.07</td><td><a href="https://example.com/specs/rwa-150">PDF</a></td></tr>
+  </tbody>
+</table>`,
+
+  finance: `<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Line item</th>
+      <th colspan="4">Quarter</th>
+      <th rowspan="2">FY 2025</th>
+    </tr>
+    <tr><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Revenue</td><td>$128,400</td><td>$133,900</td><td>$137,600</td><td>$142,000</td><td>$541,900</td></tr>
+    <tr><td>Cost of goods sold</td><td>$76,900</td><td>$79,600</td><td>$81,200</td><td>$83,100</td><td>$320,800</td></tr>
+    <tr><td>Gross profit</td><td>$51,500</td><td>$54,300</td><td>$56,400</td><td>$58,900</td><td>$221,100</td></tr>
+    <tr><td>Operating expenses</td><td>$33,800</td><td>$34,700</td><td>$35,500</td><td>$36,200</td><td>$140,200</td></tr>
+    <tr><td>Operating income</td><td>$17,700</td><td>$19,600</td><td>$20,900</td><td>$22,700</td><td>$80,900</td></tr>
+    <tr><td>Interest expense</td><td>$1,500</td><td>$1,500</td><td>$1,500</td><td>$1,500</td><td>$6,000</td></tr>
+    <tr><td>Income before tax</td><td>$16,200</td><td>$18,100</td><td>$19,400</td><td>$21,200</td><td>$74,900</td></tr>
+    <tr><td>Income tax</td><td>$3,800</td><td>$4,300</td><td>$4,600</td><td>$5,000</td><td>$17,700</td></tr>
+    <tr><td>Net income</td><td>$12,400</td><td>$13,800</td><td>$14,800</td><td>$16,200</td><td>$57,200</td></tr>
+  </tbody>
+</table>`,
+
+  products: `<table>
+  <thead>
+    <tr><th>Category</th><th>Product</th><th>Price</th><th>Rating</th><th>In stock</th></tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="3">Outdoor</td><td><a href="https://example.com/p/trail-tent-2p">Trail Tent 2P</a></td><td>$219.00</td><td>4.6</td><td>18</td></tr>
+    <tr><td><a href="https://example.com/p/camp-lantern-400">Camp Lantern 400</a></td><td>$34.50</td><td>4.4</td><td>52</td></tr>
+    <tr><td><a href="https://example.com/p/dry-bag-20l">Dry Bag 20L</a></td><td>$27.00</td><td>4.7</td><td>31</td></tr>
+    <tr><td rowspan="3">Kitchen</td><td><a href="https://example.com/p/pour-over-kettle">Pour-Over Kettle</a></td><td>$48.00</td><td>4.5</td><td>24</td></tr>
+    <tr><td><a href="https://example.com/p/cast-pan-10">Cast Pan 10&quot;</a></td><td>$62.00</td><td>4.8</td><td>15</td></tr>
+    <tr><td><a href="https://example.com/p/insulated-mug">Insulated Mug</a></td><td>$22.00</td><td>4.3</td><td>64</td></tr>
+    <tr><td rowspan="2">Desk</td><td><a href="https://example.com/p/walnut-stand">Walnut Stand</a></td><td>$79.00</td><td>4.6</td><td>9</td></tr>
+    <tr><td><a href="https://example.com/p/cable-tray">Cable Tray</a></td><td>$18.50</td><td>4.2</td><td>40</td></tr>
+    <tr><td rowspan="2">Travel</td><td><a href="https://example.com/p/packing-cubes">Packing Cubes</a></td><td>$29.00</td><td>4.7</td><td>27</td></tr>
+    <tr><td><a href="https://example.com/p/neck-pillow">Neck Pillow</a></td><td>$24.00</td><td>4.1</td><td>33</td></tr>
+  </tbody>
+</table>`
+};
+</script>
+  <script>/* /table-extractor/ UI — wires the paste box, options, format tabs and preview
+   to the TableSnapLite library (tablesnap-lite.js). No network, no storage. */
+(function () {
+  'use strict';
+  if (typeof document === 'undefined' || typeof TableSnapLite === 'undefined') return;
+  var T = TableSnapLite;
+  var samples = (typeof TABLESNAP_SAMPLES !== 'undefined') ? TABLESNAP_SAMPLES : {};
+
+  function $(id) { return document.getElementById(id); }
+
+  var els = {};
+  var state = { format: 'csv', tableIndex: 0 };
+  var lastTable = null;
+  var timer = null;
+
+  function fmtCounts(t) {
+    var s = t.rowCount + ' row' + (t.rowCount === 1 ? '' : 's') + ' × ' +
+            t.colCount + ' column' + (t.colCount === 1 ? '' : 's');
+    if (t.source === 'html' && t.headerRowCount > 1) s += ' · ' + t.headerRowCount + ' header rows';
+    return s;
+  }
+
+  function outputText(table, format) {
+    if (format === 'json') return T.toJSON(table, { pretty: true });
+    if (format === 'tsv') return T.toTSV(table);
+    return T.toCSV(table, { bom: false }).replace(/\r\n/g, '\n');
+  }
+
+  function downloadPayload(table, format) {
+    if (format === 'json') return { text: T.toJSON(table, { pretty: true }), type: 'application/json', ext: 'json' };
+    if (format === 'tsv') return { text: T.toTSV(table), type: 'text/tab-separated-values', ext: 'tsv' };
+    return { text: T.toCSV(table, { bom: true }), type: 'text/csv', ext: 'csv' };
+  }
+
+  function clearChildren(node) {
+    while (node.firstChild) node.removeChild(node.firstChild);
+  }
+
+  function renderPreview(table) {
+    var wrap = els.preview;
+    if (!wrap) return;
+    clearChildren(wrap);
+    if (!table || !table.rows.length) {
+      var empty = document.createElement('p');
+      empty.className = 'te-preview-empty';
+      empty.textContent = table ? 'Header row only — no data rows to show.' : 'Paste a table or pick a sample to see the preview.';
+      wrap.appendChild(empty);
+      return;
+    }
+    var tableEl = document.createElement('table');
+    tableEl.className = 'te-table';
+    var thead = document.createElement('thead');
+    var headRow = document.createElement('tr');
+    for (var c = 0; c < table.headers.length; c++) {
+      var th = document.createElement('th');
+      th.setAttribute('scope', 'col');
+      th.textContent = table.headers[c];
+      headRow.appendChild(th);
+    }
+    thead.appendChild(headRow);
+    tableEl.appendChild(thead);
+
+    var tbody = document.createElement('tbody');
+    var max = Math.min(table.rows.length, 12);
+    for (var r = 0; r < max; r++) {
+      var tr = document.createElement('tr');
+      for (var c2 = 0; c2 < table.headers.length; c2++) {
+        var td = document.createElement('td');
+        td.textContent = table.rows[r][c2];
+        tr.appendChild(td);
+      }
+      tbody.appendChild(tr);
+    }
+    tableEl.appendChild(tbody);
+    wrap.appendChild(tableEl);
+
+    if (table.rows.length > max) {
+      var note = document.createElement('p');
+      note.className = 'te-preview-note';
+      note.textContent = 'Preview shows the first ' + max + ' of ' + table.rows.length +
+        ' rows. The output and the download include all of them.';
+      wrap.appendChild(note);
+    }
+  }
+
+  function populateTableSelect(text, tables) {
+    var sel = els.tableSelect;
+    var picker = els.tablePicker;
+    if (!sel || !picker) return;
+    if (tables.length <= 1) {
+      picker.hidden = true;
+      return;
+    }
+    picker.hidden = false;
+    clearChildren(sel);
+    for (var i = 0; i < tables.length; i++) {
+      var t = T.extractTable(text, {
+        tableIndex: i,
+        firstRowIsHeader: els.firstHeader.checked,
+        linkColumns: els.linkCols.checked
+      });
+      var opt = document.createElement('option');
+      opt.value = String(i);
+      opt.textContent = 'Table ' + (i + 1) + (t ? ' — ' + t.rowCount + ' rows × ' + t.colCount + ' columns' : '');
+      sel.appendChild(opt);
+    }
+    if (state.tableIndex >= tables.length) state.tableIndex = 0;
+    sel.value = String(state.tableIndex);
+  }
+
+  function showEmpty(message) {
+    lastTable = null;
+    els.output.value = '';
+    els.count.textContent = '';
+    els.status.textContent = message || '';
+    if (els.tablePicker) els.tablePicker.hidden = true;
+    renderPreview(null);
+  }
+
+  function convert() {
+    var text = els.input.value;
+    if (!text.trim()) { showEmpty(''); return; }
+
+    var tables = T.findTables(text);
+    var table = null;
+
+    if (tables.length) {
+      if (state.tableIndex >= tables.length) state.tableIndex = 0;
+      populateTableSelect(text, tables);
+      table = T.extractTable(text, {
+        tableIndex: state.tableIndex,
+        firstRowIsHeader: els.firstHeader.checked,
+        linkColumns: els.linkCols.checked
+      });
+      els.status.textContent = tables.length > 1
+        ? 'Found ' + tables.length + ' tables — showing table ' + (state.tableIndex + 1) + '.'
+        : 'Converted from HTML.';
+    } else {
+      if (els.tablePicker) els.tablePicker.hidden = true;
+      table = T.fromDelimited(text, { firstRowIsHeader: els.firstHeader.checked });
+      var d = table && table.delimiter;
+      var names = { '\t': 'tab-separated text', ',': 'comma-separated text', ';': 'semicolon-separated text', '|': 'pipe-separated text' };
+      els.status.textContent = 'Converted from ' + (names[d] || 'pasted text') + '.';
+    }
+
+    if (!table) { showEmpty('Could not read a table from that text.'); return; }
+
+    lastTable = table;
+    els.output.value = outputText(table, state.format);
+    els.count.textContent = fmtCounts(table);
+    renderPreview(table);
+  }
+
+  function setFormat(format) {
+    state.format = format;
+    var tabs = [els.tabCsv, els.tabJson, els.tabTsv];
+    var ids = ['csv', 'json', 'tsv'];
+    for (var i = 0; i < tabs.length; i++) {
+      if (!tabs[i]) continue;
+      var on = ids[i] === format;
+      if (on) tabs[i].classList.add('is-active'); else tabs[i].classList.remove('is-active');
+      tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
+    }
+    if (els.downloadLabel) els.downloadLabel.textContent = '.' + format;
+    if (lastTable) els.output.value = outputText(lastTable, format);
+  }
+
+  function setInput(text) {
+    els.input.value = text;
+    state.tableIndex = 0;
+    convert();
+  }
+
+  function download() {
+    if (!lastTable) return;
+    var p = downloadPayload(lastTable, state.format);
+    var blob = new Blob([p.text], { type: p.type + ';charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'tablesnap-table.' + p.ext;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () {
+      if (a.parentNode) a.parentNode.removeChild(a);
+      URL.revokeObjectURL(url);
+    }, 500);
+    els.status.textContent = 'Downloaded tablesnap-table.' + p.ext + ' (' + lastTable.rowCount + ' rows).';
+  }
+
+  function legacyCopy() {
+    els.output.focus();
+    els.output.select();
+    try {
+      document.execCommand('copy');
+      els.status.textContent = 'Copied to clipboard.';
+    } catch (e) {
+      els.status.textContent = 'Select the output and press Ctrl+C to copy.';
+    }
+  }
+
+  function copyOutput() {
+    if (!els.output.value) return;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(els.output.value).then(function () {
+        els.status.textContent = 'Copied to clipboard.';
+      }, legacyCopy);
+    } else {
+      legacyCopy();
+    }
+  }
+
+  function focusAndHint() {
+    els.input.focus();
+    els.status.textContent = 'Press Ctrl+V (⌘V on Mac) in the box to paste.';
+  }
+
+  function readClipboardItems(items) {
+    var i = 0;
+    function next() {
+      if (i >= items.length) return Promise.resolve(null);
+      var item = items[i++];
+      var tryType = function (type) {
+        return item.getType(type).then(function (blob) { return blob.text(); }, function () { return null; });
+      };
+      return tryType('text/html').then(function (html) {
+        if (html && /<table\b/i.test(html)) return html;
+        return tryType('text/plain').then(function (text) {
+          return text ? text : next();
+        });
+      });
+    }
+    return next();
+  }
+
+  function pasteFromClipboard() {
+    if (!navigator.clipboard || !navigator.clipboard.read) { focusAndHint(); return; }
+    navigator.clipboard.read().then(function (items) {
+      return readClipboardItems(items);
+    }).then(function (text) {
+      if (text) setInput(text); else focusAndHint();
+    }, focusAndHint);
+  }
+
+  function init() {
+    els.input = $('te-input');
+    els.output = $('te-output');
+    els.status = $('te-status');
+    els.count = $('te-count');
+    els.preview = $('te-preview');
+    els.firstHeader = $('te-first-header');
+    els.linkCols = $('te-link-cols');
+    els.tableSelect = $('te-table-select');
+    els.tablePicker = $('te-table-picker-wrap');
+    els.tabCsv = $('te-tab-csv');
+    els.tabJson = $('te-tab-json');
+    els.tabTsv = $('te-tab-tsv');
+    els.downloadLabel = $('te-download-label');
+    if (!els.input || !els.output) return;
+
+    els.tabCsv.addEventListener('click', function () { setFormat('csv'); });
+    els.tabJson.addEventListener('click', function () { setFormat('json'); });
+    els.tabTsv.addEventListener('click', function () { setFormat('tsv'); });
+    $('te-download').addEventListener('click', download);
+    $('te-copy').addEventListener('click', copyOutput);
+    $('te-paste').addEventListener('click', pasteFromClipboard);
+    $('te-clear').addEventListener('click', function () { setInput(''); els.input.focus(); });
+
+    els.firstHeader.addEventListener('change', convert);
+    els.linkCols.addEventListener('change', convert);
+    els.tableSelect.addEventListener('change', function () {
+      state.tableIndex = parseInt(els.tableSelect.value, 10) || 0;
+      convert();
+    });
+
+    els.input.addEventListener('input', function () {
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(function () { state.tableIndex = 0; convert(); }, 120);
+    });
+
+    els.input.addEventListener('paste', function (e) {
+      var cd = e.clipboardData || (typeof window !== 'undefined' && window.clipboardData);
+      if (!cd || !cd.getData) return;
+      var html = cd.getData('text/html');
+      if (html && /<table\b/i.test(html)) {
+        e.preventDefault();
+        setInput(html);
+      }
+    });
+
+    var sampleBtns = document.querySelectorAll('.te-sample-btn');
+    for (var i = 0; i < sampleBtns.length; i++) {
+      sampleBtns[i].addEventListener('click', function () {
+        var key = this.getAttribute('data-sample');
+        if (key && samples[key]) setInput(samples[key]);
+      });
+    }
+
+    setFormat('csv');
+    if (samples.price) setInput(samples.price);
+  }
+
+  if (document.readyState === 'loading' && document.addEventListener) {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+      <p>Plain, price-checked guides to AI and software for one-to-five truck home service shops.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../final-grade-calculator/">Final grade calculator</a>
+      <a href="../college-gpa-calculator/">College GPA calculator</a>
+      <a href="../weighted-grade-calculator/">Weighted grade calculator</a>
+      <a href="../lut-previewer/">LUT previewer</a>
+      <a href="../table-extractor/">Table to CSV</a>
+      <a href="../airbnb-profit-calculator/">Airbnb profit calculator</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+      <a href="../privacy-policy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../disclaimer/">Disclaimer</a>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© 2026 TruckRoll AI. Independent publication — not affiliated with any vendor mentioned. Nothing on this site is legal, tax or trade advice. <a href="../disclaimer/">Read the full disclaimer</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
