@@ -406,7 +406,11 @@
           reachable = false;
         }
       }
-      if (reachable) { recPrice = Math.max(0, up2(recGross - shipping)); }
+      if (reachable) {
+        recPrice = Math.max(0, up2(recGross - shipping));
+        // Use the rounded-up price everywhere so the table rows agree with each other.
+        recGross = recPrice + shipping;
+      }
     }
 
     function feesAt(grossAt) {
