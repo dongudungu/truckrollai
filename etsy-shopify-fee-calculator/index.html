@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Etsy &amp; Shopify Fee Calculator — Fees, Net Profit &amp; Reverse Pricing | TruckRoll AI</title>
+  <meta name="description" content="Free Etsy and Shopify fee calculator: see every fee on a sale, your net profit and margin, and the price you need to charge to hit a target margin after Etsy (US) and Shopify fees.">
+  <link rel="canonical" href="https://dongudungu.github.io/truckrollai/etsy-shopify-fee-calculator/">
+  <meta property="og:site_name" content="TruckRoll AI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Etsy &amp; Shopify Fee Calculator — Fees, Net Profit &amp; Reverse Pricing">
+  <meta property="og:description" content="Free Etsy and Shopify fee calculator: see every fee on a sale, your net profit and margin, and the price you need to charge to hit a target margin after Etsy (US) and Shopify fees.">
+  <meta property="og:url" content="https://dongudungu.github.io/truckrollai/etsy-shopify-fee-calculator/">
+  <meta property="og:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TruckRoll AI — plain, price-checked guides for home service shops">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta name="theme-color" content="#0f1c2a">
+  <meta name="color-scheme" content="light dark">
+  <meta name="google-site-verification" content="w_bFUxRUcsNczt0t7jTHujs8_uF7z_VXFFeXUVn1qmw">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2510N9W4TK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2510N9W4TK');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://dongudungu.github.io/truckrollai/etsy-shopify-fee-calculator/#tool","name":"Etsy & Shopify Fee Calculator — Fees, Net Profit & Reverse Pricing","url":"https://dongudungu.github.io/truckrollai/etsy-shopify-fee-calculator/","description":"Free Etsy and Shopify fee calculator: see every fee on a sale, your net profit and margin, and the price you need to charge to hit a target margin after Etsy (US) and Shopify fees.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"inLanguage":"en-US"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Etsy take from a sale in 2026?","acceptedAnswer":{"@type":"Answer","text":"An Etsy (US) sale pays three fees: a 6.5% transaction fee on the item price plus shipping, payment processing of 3% + $0.25, and a $0.20 listing fee. On a $38.00 item with no shipping charged that is $2.47 + $1.39 + $0.20 = $4.06, or 10.7% of revenue. If the order came from an Offsite Ad, Etsy takes another 15% of the order (12% for shops over $10,000 a year, capped at $100 per order): $5.70 more on the same sale."}},{"@type":"Question","name":"How do I price an item to hit a target margin after Etsy fees?","acceptedAnswer":{"@type":"Answer","text":"Use the reverse formula: item price = (COGS + packaging + shipping label + fixed fees) ÷ (1 − percentage fees − target margin) − shipping charged to the buyer. For a $9.87 unit cost on Etsy (9.5% percentage fees, $0.45 fixed) a 60% target margin gives $10.32 ÷ (1 − 0.095 − 0.60) = $33.84, and a 35% target gives $10.32 ÷ 0.555 = $18.60. With a 15% Offsite Ad fee the 60% price rises to $66.59."}},{"@type":"Question","name":"What are Shopify's card fees in 2026?","acceptedAnswer":{"@type":"Answer","text":"With Shopify Payments in the US, a standard online card costs 2.9% + $0.30 on the Basic plan and 2.5% + $0.30 on Advanced. The plans themselves are $39 and $399 a month ($29 and $359 paid yearly). Premium cards cost 3.5% (Basic) or 3.1% (Advanced), international cards add 1%, and using a third-party gateway instead adds Shopify's fee of 2% on Basic or 0.6% on Advanced on top of the provider's own rate."}},{"@type":"Question","name":"Is it cheaper to sell on Etsy or Shopify?","acceptedAnswer":{"@type":"Answer","text":"Per order, Shopify is cheaper: on a $38.00 sale Etsy keeps $4.06 and Shopify Basic keeps $1.40, a $2.66 difference. Shopify Basic also costs $39 a month ($29 yearly), so you need about 15 orders a month before the lower card rate covers the plan fee. Below that, Etsy's per-sale fees cost less. The calculator lets you switch the platform on the same numbers."}},{"@type":"Question","name":"Does Etsy charge fees on shipping?","acceptedAnswer":{"@type":"Answer","text":"Yes. The 6.5% transaction fee applies to the item price plus the shipping you charge, and Etsy Payments takes its 3% + $0.25 on the amount the buyer pays including shipping. That is why the calculator adds shipping to total revenue before taking fees — free shipping baked into the item price is charged fees like any other dollar."}},{"@type":"Question","name":"What is the Offsite Ads fee and is there a cap?","acceptedAnswer":{"@type":"Answer","text":"Offsite Ads is Etsy's advertising that runs on other sites. When one of those ads brings you an order, Etsy charges 15% of the order total, or 12% if your shop made $10,000 or more in the past 365 days. The fee is capped at $100 per order and applies to the item plus shipping. Shops under $10,000 a year can opt out of Offsite Ads."}},{"@type":"Question","name":"Why does my Etsy payout not match this calculator?","acceptedAnswer":{"@type":"Answer","text":"The calculator models one standard order. Real payouts also include Etsy Ads spend, refunds, chargebacks, sales tax Etsy collects (not your income, but its 3% processing fee is charged on it), shipping labels bought from your balance, currency conversion of 2.5% when your listing and payment currencies differ, and $0.20 listing renewals or multi-quantity charges for each extra item sold."}},{"@type":"Question","name":"Does the calculator include the Shopify monthly plan fee?","acceptedAnswer":{"@type":"Answer","text":"No. It works per order, and the Shopify plan fee ($39 a month on Basic, $399 on Advanced if billed monthly) is a fixed monthly cost. Subtract it from the monthly total separately. It also assumes you use Shopify Payments: a third-party gateway adds 2% on Basic or 0.6% on Advanced, and premium or international cards cost more than the standard rate."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dongudungu.github.io/truckrollai/"},{"@type":"ListItem","position":2,"name":"Etsy & Shopify fee calculator","item":"https://dongudungu.github.io/truckrollai/etsy-shopify-fee-calculator/"}]}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="TruckRoll AI — home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../#articles">Articles</a>
+      <a href="../#calculators">Free calculators</a>
+      <a href="../#tools">Web tools</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container page calc-page tool-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../">Home</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">Etsy &amp; Shopify fee calculator</span>
+  </nav>
+  <header class="post-header page-header">
+    <p class="eyebrow">Free tool <span aria-hidden="true">·</span> no sign-up</p>
+    <h1>Etsy &amp; Shopify fee calculator</h1>
+    <p class="dek">Enter a sale price, what the item costs you, and the margin you want to keep. You get every fee Etsy or Shopify deducts, the net profit and margin on that order, and the price you need to charge to hit your target margin after fees.</p>
+  </header>
+
+  <aside class="tool-cta" aria-label="Etsy &amp; Shopify Seller Profit, Fee &amp; Pricing Kit">
+    <div>
+      <p class="tool-cta-kicker">The full kit · $11 one-time</p>
+      <p class="tool-cta-text"><strong>Etsy &amp; Shopify Seller Profit, Fee &amp; Pricing Kit</strong> is the workbook behind this calculator: 8 linked tabs for unit cost and reverse-margin pricing, Orders &amp; Payouts reconciliation, Schedule C expenses and a monthly P&amp;L with a 24% tax set-aside — plus a filled 2026 sample shop, an offline pricing app and a 7-page guide.</p>
+    </div>
+    <a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/seller-profit-fee-kit?utm_source=truckrollai&amp;utm_medium=tool&amp;utm_campaign=etsy-shopify-fee-calculator" target="_blank" rel="noopener">Get the Seller Profit Kit — $11 <span aria-hidden="true">→</span></a>
+  </aside>
+
+  <section class="calc-card" aria-labelledby="ef-heading">
+    <h2 class="calc-card-title" id="ef-heading">Per-order fees, profit &amp; reverse price</h2>
+    <form id="ef-form" novalidate>
+      <h3 class="ab-group">Platform &amp; sale</h3>
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="ef-platform">Platform</label>
+          <select id="ef-platform" name="platform" class="ef-select">
+            <option value="etsy" selected>Etsy (US)</option>
+            <option value="shopify_basic">Shopify Basic</option>
+            <option value="shopify_advanced">Shopify Advanced</option>
+          </select>
+          <p class="calc-help">Rates: Etsy transaction 6.5%, processing 3% + $0.25, listing $0.20. Shopify Payments 2.9% + $0.30 (Basic) or 2.5% + $0.30 (Advanced).</p>
+        </div>
+<div class="calc-field">
+  <label for="ef-price">Sale price — item <span>($)</span></label>
+  <input id="ef-price" name="price" type="number" inputmode="decimal" min="0" step="0.01" value="38.00" autocomplete="off">
+  <p class="calc-help">The price you list before shipping and tax.</p>
+</div>
+<div class="calc-field">
+  <label for="ef-ship">Shipping charged to buyer <span>($)</span></label>
+  <input id="ef-ship" name="ship" type="number" inputmode="decimal" min="0" step="0.01" value="0.00" autocomplete="off">
+  <p class="calc-help">What the buyer pays for shipping. Etsy and Shopify take their percentage on it too.</p>
+</div>
+      </div>
+
+      <h3 class="ab-group">What the order costs you</h3>
+      <div class="calc-grid">
+<div class="calc-field">
+  <label for="ef-cogs">COGS — materials + labour <span>($)</span></label>
+  <input id="ef-cogs" name="cogs" type="number" inputmode="decimal" min="0" step="0.01" value="8.47" autocomplete="off">
+  <p class="calc-help">Per unit: batch materials and packaging plus your own time at your hourly rate.</p>
+</div>
+<div class="calc-field">
+  <label for="ef-packaging">Packaging <span>($)</span></label>
+  <input id="ef-packaging" name="packaging" type="number" inputmode="decimal" min="0" step="0.01" value="1.40" autocomplete="off">
+  <p class="calc-help">Box, tissue, tape, thank-you card — what goes in the parcel.</p>
+</div>
+<div class="calc-field">
+  <label for="ef-shiplabel">Shipping label / postage <span>($)</span></label>
+  <input id="ef-shiplabel" name="shiplabel" type="number" inputmode="decimal" min="0" step="0.01" value="0.00" autocomplete="off">
+  <p class="calc-help">What you pay the carrier. Enter 0 for local pickup or digital goods.</p>
+</div>
+      </div>
+
+      <h3 class="ab-group">Target margin &amp; advertising</h3>
+      <div class="calc-grid">
+<div class="calc-field">
+  <label for="ef-target">Target net margin <span>(%)</span></label>
+  <input id="ef-target" name="target" type="number" inputmode="decimal" min="0" max="95" step="1" value="60" autocomplete="off">
+  <p class="calc-help">The share of total revenue you want left as profit: 35, 50 or 60 are common for handmade goods.</p>
+</div>
+        <div class="calc-field ef-field-wide">
+          <label id="ef-ad-label">Offsite Ads / ad fee</label>
+          <div class="ef-seg" role="group" aria-labelledby="ef-ad-label">
+            <button type="button" class="ef-seg-btn is-active" id="ef-ad-none" aria-pressed="true">None</button>
+            <button type="button" class="ef-seg-btn" id="ef-ad-12" aria-pressed="false">Offsite Ads 12%</button>
+            <button type="button" class="ef-seg-btn" id="ef-ad-15" aria-pressed="false">Offsite Ads 15%</button>
+          </div>
+          <p class="calc-help">Etsy charges 15% on orders its ads bring in — 12% if your shop made $10,000+ in the past 365 days — capped at $100 per order. On Shopify, use it for any per-order ad cost.</p>
+        </div>
+      </div>
+    </form>
+
+    <div class="calc-result" role="status" aria-live="polite">
+      <p class="calc-result-label">Net profit per order</p>
+      <p class="calc-value" id="ef-net">—</p>
+      <p class="calc-message" id="ef-net-msg">Enter a sale price to see the fees on one order.</p>
+      <div class="calc-stats">
+        <div class="calc-stat"><p class="calc-stat-label">Net margin</p><p class="calc-stat-value" id="ef-margin">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Price for target margin</p><p class="calc-stat-value" id="ef-rec">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Profit at that price</p><p class="calc-stat-value" id="ef-rec-profit">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Break-even price</p><p class="calc-stat-value" id="ef-breakeven">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Total fees</p><p class="calc-stat-value" id="ef-fees">—</p></div>
+        <div class="calc-stat"><p class="calc-stat-label">Fees as % of revenue</p><p class="calc-stat-value" id="ef-fee-pct">—</p></div>
+      </div>
+    </div>
+
+    <div class="ab-tables">
+      <div class="ab-table-card">
+        <h3 class="ab-subtitle">Per order — where the money goes</h3>
+        <table class="ab-table">
+          <tbody>
+            <tr class="ab-sec"><td colspan="2">Revenue</td></tr>
+            <tr><td>Item price</td><td id="ef-rev-price">—</td></tr>
+            <tr><td>Shipping charged</td><td id="ef-rev-ship">—</td></tr>
+            <tr class="ab-strong"><td>Total revenue</td><td id="ef-rev-gross">—</td></tr>
+            <tr class="ab-sec"><td colspan="2">Fees</td></tr>
+            <tr><td id="ef-lbl-commission">Etsy transaction fee (6.5%)</td><td id="ef-fee-commission">—</td></tr>
+            <tr><td id="ef-lbl-processing">Payment processing (3% + $0.25)</td><td id="ef-fee-processing">—</td></tr>
+            <tr><td id="ef-lbl-listing">Etsy listing fee ($0.20)</td><td id="ef-fee-listing">—</td></tr>
+            <tr><td id="ef-lbl-ad">Offsite Ads fee (off)</td><td id="ef-fee-ad">—</td></tr>
+            <tr class="ab-strong"><td>Total fees</td><td id="ef-fee-total">—</td></tr>
+            <tr class="ab-sec"><td colspan="2">Costs</td></tr>
+            <tr><td>COGS — materials + labour</td><td id="ef-cost-cogs">—</td></tr>
+            <tr><td>Packaging</td><td id="ef-cost-packaging">—</td></tr>
+            <tr><td>Shipping label / postage</td><td id="ef-cost-shiplabel">—</td></tr>
+            <tr class="ab-strong"><td>Total costs</td><td id="ef-cost-total">—</td></tr>
+            <tr class="ab-strong ab-total"><td>Net profit per order</td><td id="ef-net-row">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="ab-table-card">
+        <h3 class="ab-subtitle">Reverse price for your target margin</h3>
+        <table class="ab-table">
+          <tbody>
+            <tr><td>Target net margin</td><td id="ef-target">—</td></tr>
+            <tr class="ab-strong"><td>Recommended item price</td><td id="ef-rec-price">—</td></tr>
+            <tr><td>Revenue at that price (item + shipping)</td><td id="ef-rec-gross">—</td></tr>
+            <tr><td>Fees at that price</td><td id="ef-rec-fees">—</td></tr>
+            <tr><td>Net profit at that price</td><td id="ef-rec-profit-row">—</td></tr>
+            <tr><td>Break-even item price (0% margin)</td><td id="ef-breakeven-row">—</td></tr>
+            <tr class="ab-strong ab-total"><td>Item price vs target</td><td id="ef-gap">—</td></tr>
+          </tbody>
+        </table>
+        <p class="calc-message" id="ef-rec-msg" style="margin-top:0.9rem"></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="prose">
+    <p><strong>The short answer:</strong> on Etsy (US) a $38.00 sale pays $2.47 in transaction fee, $1.39 in payment processing and $0.20 in listing fee — $4.06, or 10.7% of revenue. After $9.87 of materials, labour and packaging, <strong>$24.07 is left: a 63.3% net margin</strong>. To hold a 60% margin after fees the item has to be priced at <strong>$33.84</strong>; if the order comes through a 15% Offsite Ad, at <strong>$66.59</strong>.</p>
+
+    <h2>Why cost ÷ (1 − margin) gives the wrong price</h2>
+    <p>The usual markup — multiply cost by 2.5, or divide by 1 − margin — treats fees as if they did not exist, or as a cost you add on top. Marketplaces do not charge you on cost. Etsy's transaction fee is 6.5% of the item <em>and the shipping the buyer pays</em>; its payment fee is another 3% plus a flat $0.25; a listing costs $0.20 whether it sells or just renews. All of that comes out of the price the buyer pays, so the price has to be solved for, not guessed.</p>
+    <p><strong>Item price = (COGS + packaging + shipping label + fixed fees) ÷ (1 − percentage fees − target margin) − shipping charged to the buyer</strong></p>
+    <ul>
+      <li><strong>Percentage fees</strong> — Etsy transaction fee (6.5%) + payment processing (3%) + any Offsite Ads fee (15% or 12%). On Shopify it is just the payment rate: 2.9% on Basic, 2.5% on Advanced.</li>
+      <li><strong>Fixed fees</strong> — the flat part of payment processing ($0.25 on Etsy, $0.30 on Shopify) plus the $0.20 Etsy listing fee.</li>
+      <li><strong>Target margin</strong> — the share of total revenue you want to keep as profit, as a decimal (60% → 0.60).</li>
+    </ul>
+
+    <h2>Worked example — the lavender candle</h2>
+    <p>From the sample shop behind the kit: materials, labour and packaging come to $9.87 per candle, and it is listed at $38.00.</p>
+    <ul>
+      <li><strong>Etsy, no Offsite Ad.</strong> Fees = 9.5% × $38.00 + $0.45 = $4.06. Net = $38.00 − $4.06 − $9.87 = <strong>$24.07</strong> (63.3%).</li>
+      <li><strong>Price for a 60% margin.</strong> ($9.87 + $0.45) ÷ (1 − 0.095 − 0.60) = $10.32 ÷ 0.305 = <strong>$33.84</strong>.</li>
+      <li><strong>With a 15% Offsite Ad fee.</strong> Fees = 24.5% × $38.00 + $0.45 = $9.76, so net falls to $18.37 (48.3%). Holding 60% now takes $10.32 ÷ (1 − 0.245 − 0.60) = <strong>$66.59</strong> — $28.59 more than the list price.</li>
+      <li><strong>The same candle on Shopify Basic.</strong> Fees = 2.9% × $38.00 + $0.30 = $1.40; net = $26.73 (70.3%). The 60% target price is $27.42.</li>
+    </ul>
+    <p>That last pair is the decision this calculator is really for: per order Shopify takes $2.66 less than Etsy on a $38 sale, but the Basic plan is $39 a month ($29 paid yearly). You need about 15 orders a month before the lower card rate pays for the plan — below that, Etsy's per-sale fees cost less than Shopify's monthly fee.</p>
+
+    <h2>2026 US fees this calculator uses</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Charge</th><th scope="col">Etsy (US)</th><th scope="col">Shopify Basic</th><th scope="col">Shopify Advanced</th></tr></thead>
+      <tbody>
+        <tr><td>Marketplace commission</td><td>6.5% of item + shipping</td><td>None</td><td>None</td></tr>
+        <tr><td>Card processing</td><td>3% + $0.25 (Etsy Payments)</td><td>2.9% + $0.30 (Shopify Payments)</td><td>2.5% + $0.30 (Shopify Payments)</td></tr>
+        <tr><td>Listing fee</td><td>$0.20 per listing or renewal</td><td>—</td><td>—</td></tr>
+        <tr><td>Offsite Ads / ad fee</td><td>15%, or 12% above $10k a year; capped at $100 per order</td><td>Optional ad % (toggle above)</td><td>Optional ad % (toggle above)</td></tr>
+        <tr><td>Monthly plan</td><td>None</td><td>$39/mo ($29 yearly)</td><td>$399/mo ($359 yearly)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="table-hint" aria-hidden="true">Swipe the table sideways to see every column <span aria-hidden="true">→</span></p>
+    <p>Rates were read from Etsy's seller fee help pages and Shopify's US pricing page in December 2026. Both companies change rates without much notice — check your own fee statement before a big price move.</p>
+
+    <h2>What the calculator leaves out</h2>
+    <ul>
+      <li><strong>The Shopify plan fee.</strong> $39 a month on Basic, $399 on Advanced (yearly billing: $29 and $359). It is a fixed monthly cost, so subtract it from the month's total rather than from one order.</li>
+      <li><strong>Premium and international cards.</strong> Shopify Payments charges 3.5% (Basic) or 3.1% (Advanced) on premium cards, and international cards add 1%. Etsy's processing rate also varies by country — the figures here are the US rate.</li>
+      <li><strong>Third-party payment gateways.</strong> If you do not use Shopify Payments, Shopify adds 2% (Basic) or 0.6% (Advanced) on top of the gateway's own fee.</li>
+      <li><strong>Sales tax.</strong> Tax collected by the platform is not your revenue and not an expense here. Etsy does charge its 3% processing fee on the tax as well, so add roughly 3% of the tax you collect if you charge it.</li>
+      <li><strong>Everything else on the Etsy bill.</strong> Etsy Ads budget, 2.5% currency conversion when listing and payment currencies differ, VAT on fees, refunds and chargebacks, and the one-time shop set-up fee some new shops pay ($15).</li>
+    </ul>
+
+    <h2>Where the margin usually leaks</h2>
+    <ul>
+      <li><strong>Shipping is not fee-free.</strong> Etsy's 6.5% transaction fee and 3% processing both apply to the shipping the buyer pays. Charge exact postage and the fees still take a cut of it; put it in the shipping box above and the calculator accounts for the label.</li>
+      <li><strong>Listing renewals and extra quantities.</strong> Every listing costs $0.20 each time it renews (every four months, or immediately after a sale) and $0.20 for every extra item in a multi-quantity order.</li>
+      <li><strong>A discount lowers the price, not the fixed fee.</strong> At $30.40 (a 20% sale on $38) Etsy still takes 9.5% + $0.45; fees come to $3.34 and net drops from $24.07 to $17.19, a 56.6% margin. Check the sale price in the calculator before the promo goes live.</li>
+      <li><strong>The tax set-aside.</strong> $24.07 of profit is not $24.07 in your pocket — the kit holds 24% back for federal tax, self-employment tax and state tax.</li>
+    </ul>
+
+    <h2>FAQ</h2>
+<details class="faq-item">
+<summary>How much does Etsy take from a sale in 2026?</summary>
+<div class="faq-answer"><p>An Etsy (US) sale pays three fees: a 6.5% transaction fee on the item price plus shipping, payment processing of 3% + $0.25, and a $0.20 listing fee. On a $38.00 item with no shipping charged that is $2.47 + $1.39 + $0.20 = $4.06, or 10.7% of revenue. If the order came from an Offsite Ad, Etsy takes another 15% of the order (12% for shops over $10,000 a year, capped at $100 per order): $5.70 more on the same sale.</p></div>
+</details>
+<details class="faq-item">
+<summary>How do I price an item to hit a target margin after Etsy fees?</summary>
+<div class="faq-answer"><p>Use the reverse formula: item price = (COGS + packaging + shipping label + fixed fees) ÷ (1 − percentage fees − target margin) − shipping charged to the buyer. For a $9.87 unit cost on Etsy (9.5% percentage fees, $0.45 fixed) a 60% target margin gives $10.32 ÷ (1 − 0.095 − 0.60) = $33.84, and a 35% target gives $10.32 ÷ 0.555 = $18.60. With a 15% Offsite Ad fee the 60% price rises to $66.59.</p></div>
+</details>
+<details class="faq-item">
+<summary>What are Shopify&#x27;s card fees in 2026?</summary>
+<div class="faq-answer"><p>With Shopify Payments in the US, a standard online card costs 2.9% + $0.30 on the Basic plan and 2.5% + $0.30 on Advanced. The plans themselves are $39 and $399 a month ($29 and $359 paid yearly). Premium cards cost 3.5% (Basic) or 3.1% (Advanced), international cards add 1%, and using a third-party gateway instead adds Shopify&#x27;s fee of 2% on Basic or 0.6% on Advanced on top of the provider&#x27;s own rate.</p></div>
+</details>
+<details class="faq-item">
+<summary>Is it cheaper to sell on Etsy or Shopify?</summary>
+<div class="faq-answer"><p>Per order, Shopify is cheaper: on a $38.00 sale Etsy keeps $4.06 and Shopify Basic keeps $1.40, a $2.66 difference. Shopify Basic also costs $39 a month ($29 yearly), so you need about 15 orders a month before the lower card rate covers the plan fee. Below that, Etsy&#x27;s per-sale fees cost less. The calculator lets you switch the platform on the same numbers.</p></div>
+</details>
+<details class="faq-item">
+<summary>Does Etsy charge fees on shipping?</summary>
+<div class="faq-answer"><p>Yes. The 6.5% transaction fee applies to the item price plus the shipping you charge, and Etsy Payments takes its 3% + $0.25 on the amount the buyer pays including shipping. That is why the calculator adds shipping to total revenue before taking fees — free shipping baked into the item price is charged fees like any other dollar.</p></div>
+</details>
+<details class="faq-item">
+<summary>What is the Offsite Ads fee and is there a cap?</summary>
+<div class="faq-answer"><p>Offsite Ads is Etsy&#x27;s advertising that runs on other sites. When one of those ads brings you an order, Etsy charges 15% of the order total, or 12% if your shop made $10,000 or more in the past 365 days. The fee is capped at $100 per order and applies to the item plus shipping. Shops under $10,000 a year can opt out of Offsite Ads.</p></div>
+</details>
+<details class="faq-item">
+<summary>Why does my Etsy payout not match this calculator?</summary>
+<div class="faq-answer"><p>The calculator models one standard order. Real payouts also include Etsy Ads spend, refunds, chargebacks, sales tax Etsy collects (not your income, but its 3% processing fee is charged on it), shipping labels bought from your balance, currency conversion of 2.5% when your listing and payment currencies differ, and $0.20 listing renewals or multi-quantity charges for each extra item sold.</p></div>
+</details>
+<details class="faq-item">
+<summary>Does the calculator include the Shopify monthly plan fee?</summary>
+<div class="faq-answer"><p>No. It works per order, and the Shopify plan fee ($39 a month on Basic, $399 on Advanced if billed monthly) is a fixed monthly cost. Subtract it from the monthly total separately. It also assumes you use Shopify Payments: a third-party gateway adds 2% on Basic or 0.6% on Advanced, and premium or international cards cost more than the standard rate.</p></div>
+</details>
+
+    <aside class="cta-box calc-cta" aria-label="Etsy &amp; Shopify Seller Profit, Fee &amp; Pricing Kit">
+      <p class="eyebrow">From the shop</p>
+      <h2>Doing this for every SKU and every month?</h2>
+      <p>The <strong>Etsy &amp; Shopify Seller Profit, Fee &amp; Pricing Kit</strong> ($11, one-time) does the arithmetic this page does for one order across a whole shop: an 8-tab Excel / Google Sheets workbook (Settings, Products &amp; COGS, Pricing &amp; Margin Lab, Orders &amp; Payouts, Expenses, Monthly P&amp;L &amp; Tax, Dashboard) with every formula in place, a filled 2026 sample shop (12 SKUs, 29 orders), an offline HTML pricing app that saves in your browser, and a 7-page quick-start guide with a printable payout reconciliation sheet.</p>
+      <p class="cta-actions"><a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/seller-profit-fee-kit?utm_source=truckrollai&amp;utm_medium=tool&amp;utm_campaign=etsy-shopify-fee-calculator" target="_blank" rel="noopener">Get the Seller Profit Kit on Gumroad — $11 <span aria-hidden="true">→</span></a></p>
+      <p class="product-small">Instant download · Excel + Google Sheets + offline app + PDF guide · 14-day money-back guarantee · Secure checkout on Gumroad</p>
+    </aside>
+
+    <p class="calc-foot">This calculator runs entirely in your browser — nothing you type is sent anywhere or saved. It uses 2026 US list rates and is a planning estimate, <a href="../disclaimer/">not tax or financial advice</a>: your own fee statement and a CPA are the authority.</p>
+  </div>
+  <section class="related" aria-labelledby="related-heading">
+    <h2 id="related-heading">More free web tools</h2>
+    <div class="card-grid">
+<a class="card" href="../lut-previewer/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">LUT previewer</span>
+  <span class="card-desc">Drop in a photo or frame, compare 24 filmic .cube looks with a before/after wipe, and download two free LUTs.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../table-extractor/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Table to CSV &amp; JSON</span>
+  <span class="card-desc">Paste a table from any web page and get clean CSV, TSV or JSON. Merged cells and links handled.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../airbnb-profit-calculator/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Airbnb profit calculator</span>
+  <span class="card-desc">Net profit, break-even occupancy, the nightly rate you need and a Schedule E deduction estimate.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../email-dark-mode-previewer/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Email dark mode previewer</span>
+  <span class="card-desc">Paste HTML email source, test Dark · Gmail and Dark · Outlook at 640 or 375 px, and extract the plain-text twin.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+    </div>
+  </section>
+  <script>(function (root, factory) {
+  if (typeof module === 'object' && module.exports) { module.exports = factory(); }
+  else { root.EtsyFeeCalc = factory(); }
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+
+  // 2026 US rates. Etsy and Shopify both charge their percentage on the item price
+  // AND the shipping the buyer pays, which is why "price" alone is the wrong input.
+  var PLATFORMS = {
+    etsy: {
+      key: 'etsy', label: 'Etsy (US)',
+      commission: 0.065,      // transaction fee on item + shipping
+      processing: 0.03,       // Etsy Payments, US
+      fixed: 0.25,            // Etsy Payments fixed part
+      listing: 0.20,          // $0.20 per listing / renewal
+      adCap: 100,             // Offsite Ads fee is capped at $100 per order
+      commissionLabel: 'Etsy transaction fee',
+      processingLabel: 'Payment processing',
+      listingLabel: 'Etsy listing fee',
+      adLabel: 'Offsite Ads fee'
+    },
+    shopify_basic: {
+      key: 'shopify_basic', label: 'Shopify Basic',
+      commission: 0,          // no marketplace commission on your own store
+      processing: 0.029,      // Shopify Payments online card, Basic
+      fixed: 0.30,
+      listing: 0,
+      adCap: 0,
+      commissionLabel: 'Marketplace commission',
+      processingLabel: 'Shopify Payments',
+      listingLabel: 'Listing fee',
+      adLabel: 'Ad fee'
+    },
+    shopify_advanced: {
+      key: 'shopify_advanced', label: 'Shopify Advanced',
+      commission: 0,
+      processing: 0.025,      // Shopify Payments online card, Advanced
+      fixed: 0.30,
+      listing: 0,
+      adCap: 0,
+      commissionLabel: 'Marketplace commission',
+      processingLabel: 'Shopify Payments',
+      listingLabel: 'Listing fee',
+      adLabel: 'Ad fee'
+    }
+  };
+
+  function r2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+  function up2(x) { return Math.ceil(x * 100 - 1e-9) / 100; }
+  function clamp(v, lo, hi) { return v < lo ? lo : (v > hi ? hi : v); }
+  function num(v, fallback) {
+    if (v === '' || v === null || v === undefined) { return fallback; }
+    var n = parseFloat(v);
+    return isNaN(n) ? fallback : n;
+  }
+
+  // The whole calculator is one pure function so the page and the tests share it.
+  function compute(input) {
+    var src = input || {};
+    var p = PLATFORMS[src.platform] || PLATFORMS.etsy;
+    var price = Math.max(0, num(src.price, 0));
+    var shipping = Math.max(0, num(src.shipping, 0));
+    var cogs = Math.max(0, num(src.cogs, 0));
+    var packaging = Math.max(0, num(src.packaging, 0));
+    var shipLabel = Math.max(0, num(src.shipLabel, 0));
+    var adPct = clamp(num(src.adPct, 0), 0, 50);
+    var targetPct = clamp(num(src.targetPct, 0), 0, 95);
+
+    var gross = price + shipping;
+    var commission = gross * p.commission;
+    var processing = gross * p.processing + p.fixed;
+    var listing = p.listing;
+    var adUncapped = gross * adPct / 100;
+    var ad = p.adCap > 0 ? Math.min(adUncapped, p.adCap) : adUncapped;
+    var totalFees = commission + processing + listing + ad;
+    var totalCosts = cogs + packaging + shipLabel;
+    var net = gross - totalFees - totalCosts;
+    var margin = gross > 0 ? (net / gross) * 100 : 0;
+
+    var pctFees = p.commission + p.processing + adPct / 100;
+    var fixedFees = p.fixed + p.listing;
+
+    // Reverse price: gross * (1 - pctFees) - fixedFees - totalCosts = target * gross
+    // => gross = (totalCosts + fixedFees) / (1 - pctFees - target)
+    var denom = 1 - pctFees - targetPct / 100;
+    var reachable = denom > 0.0001;
+    var recGross = null;
+    var recPrice = null;
+    if (reachable) {
+      recGross = (totalCosts + fixedFees) / denom;
+      // Etsy caps the Offsite Ads fee at $100 per order. If the uncapped answer
+      // would cross the cap, solve again with the fee held at the cap.
+      if (p.adCap > 0 && adPct > 0 && recGross * adPct / 100 > p.adCap) {
+        var denomCapped = 1 - (p.commission + p.processing) - targetPct / 100;
+        if (denomCapped > 0.0001) {
+          recGross = (totalCosts + fixedFees + p.adCap) / denomCapped;
+        } else {
+          reachable = false;
+        }
+      }
+      if (reachable) { recPrice = Math.max(0, up2(recGross - shipping)); }
+    }
+
+    function feesAt(grossAt) {
+      var c = grossAt * p.commission;
+      var pr = grossAt * p.processing + p.fixed;
+      var adAt = grossAt * adPct / 100;
+      if (p.adCap > 0) { adAt = Math.min(adAt, p.adCap); }
+      return { commission: c, processing: pr, listing: p.listing, ad: adAt, total: c + pr + p.listing + adAt };
+    }
+
+    var recFees = recPrice === null ? null : feesAt(recPrice + shipping);
+    var recProfit = recPrice === null ? null : (recPrice + shipping) - recFees.total - totalCosts;
+
+    // Break-even price: the lowest item price that loses nothing (0% margin).
+    var beDenom = 1 - pctFees;
+    var breakeven = null;
+    if (beDenom > 0.0001) {
+      var beGross = (totalCosts + fixedFees) / beDenom;
+      if (p.adCap > 0 && adPct > 0 && beGross * adPct / 100 > p.adCap) {
+        var beDenomC = 1 - (p.commission + p.processing);
+        beGross = (totalCosts + fixedFees + p.adCap) / beDenomC;
+      }
+      breakeven = Math.max(0, up2(beGross - shipping));
+    }
+
+    return {
+      platform: p,
+      price: price, shipping: shipping, gross: gross,
+      cogs: cogs, packaging: packaging, shipLabel: shipLabel, totalCosts: totalCosts,
+      adPct: adPct, targetPct: targetPct,
+      commission: commission, processing: processing, listing: listing, ad: ad,
+      totalFees: totalFees,
+      net: net, margin: margin,
+      feePctOfGross: gross > 0 ? (totalFees / gross) * 100 : 0,
+      reachable: reachable,
+      recGross: reachable ? recGross : null,
+      recPrice: reachable ? recPrice : null,
+      recFees: recFees,
+      recProfit: recProfit,
+      breakeven: breakeven,
+      gap: (reachable && recPrice !== null) ? recPrice - price : null
+    };
+  }
+
+  // -------------------------------------------------------------------------
+  // Page wiring (skipped when this file is required from Node tests)
+  // -------------------------------------------------------------------------
+  function money2(n) {
+    var cents = Math.round((n + (n >= 0 ? 1 : -1) * Number.EPSILON) * 100);
+    var neg = cents < 0;
+    cents = Math.abs(cents);
+    var whole = Math.floor(cents / 100).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    var frac = ('0' + (cents % 100)).slice(-2);
+    return (neg ? '-$' : '$') + whole + '.' + frac;
+  }
+  function pct1(n) { return (Math.round(n * 10) / 10).toFixed(1) + '%'; }
+  function set(node, text) { if (node) { node.textContent = text; } }
+  function setClass(node, cls) { if (node) { node.className = cls; } }
+
+  function wire() {
+    if (typeof document === 'undefined') { return; }
+    var form = document.getElementById('ef-form');
+    if (!form) { return; }
+
+    var el = {};
+    ['platform', 'price', 'ship', 'cogs', 'packaging', 'shiplabel', 'target'].forEach(function (k) {
+      el[k] = document.getElementById('ef-' + k);
+    });
+    var out = {};
+    ['net', 'net-msg', 'margin', 'rec', 'rec-profit', 'breakeven', 'fees', 'fee-pct',
+     'lbl-commission', 'lbl-processing', 'lbl-listing', 'lbl-ad',
+     'rev-price', 'rev-ship', 'rev-gross', 'fee-commission', 'fee-processing', 'fee-listing', 'fee-ad',
+     'fee-total', 'cost-cogs', 'cost-packaging', 'cost-shiplabel', 'cost-total', 'net-row',
+     'target', 'rec-price', 'rec-gross', 'rec-fees', 'rec-profit-row', 'breakeven-row', 'gap', 'rec-msg'
+    ].forEach(function (k) { out[k] = document.getElementById('ef-' + k); });
+
+    var adButtons = [['ef-ad-none', 0], ['ef-ad-12', 12], ['ef-ad-15', 15]];
+    var adPct = 0;
+
+    function syncAdButtons() {
+      adButtons.forEach(function (pair) {
+        var b = document.getElementById(pair[0]);
+        if (!b) { return; }
+        var on = pair[1] === adPct;
+        b.className = 'ef-seg-btn' + (on ? ' is-active' : '');
+        if (typeof b.setAttribute === 'function') { b.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+      });
+    }
+
+    function run() {
+      var platformKey = (el.platform && el.platform.value) ? el.platform.value : 'etsy';
+      var rawPrice = el.price ? el.price.value : '';
+      var priceNum = parseFloat(rawPrice);
+      var input = {
+        platform: platformKey,
+        price: rawPrice,
+        shipping: el.ship ? el.ship.value : 0,
+        cogs: el.cogs ? el.cogs.value : 0,
+        packaging: el.packaging ? el.packaging.value : 0,
+        shipLabel: el.shiplabel ? el.shiplabel.value : 0,
+        adPct: adPct,
+        targetPct: el.target ? el.target.value : 0
+      };
+      var r = compute(input);
+      var p = r.platform;
+
+      set(out['lbl-commission'], p.commissionLabel + ' (' + pct1(p.commission * 100).replace('.0%', '%') + ')');
+      set(out['lbl-processing'], p.processingLabel + ' (' + pct1(p.processing * 100).replace('.0%', '%') + ' + ' + money2(p.fixed) + ')');
+      set(out['lbl-listing'], p.listingLabel + (p.listing > 0 ? ' ($' + p.listing.toFixed(2) + ')' : ''));
+      set(out['lbl-ad'], p.adLabel + (adPct > 0 ? ' (' + adPct + '%)' : ' (off)'));
+
+      if (isNaN(priceNum)) {
+        set(out.net, '\u2014');
+        setClass(out.net, 'calc-value');
+        set(out['net-msg'], 'Enter a sale price to see the fees on one order.');
+        return;
+      }
+
+      set(out.net, money2(r.net));
+      setClass(out.net, 'calc-value' + (r.net < 0 ? ' calc-value-warn' : (r.net > 0 ? ' calc-value-good' : '')));
+      set(out['net-msg'], r.net >= 0
+        ? 'After ' + money2(r.totalFees) + ' in fees and ' + money2(r.totalCosts) + ' in costs, you keep ' + money2(r.net) + ' on a ' + money2(r.gross) + ' order.'
+        : 'Fees and costs run ' + money2(-r.net) + ' more than the order brings in at this price.');
+
+      set(out.margin, pct1(r.margin));
+      setClass(out.margin, 'calc-stat-value' + (r.margin >= r.targetPct ? ' is-good' : ' is-warn'));
+      set(out.rec, r.reachable ? money2(r.recPrice) : 'Not reachable');
+      set(out['rec-profit'], r.reachable ? money2(r.recProfit) : '\u2014');
+      set(out.breakeven, r.breakeven !== null ? money2(r.breakeven) : '\u2014');
+      set(out.fees, money2(r.totalFees));
+      set(out['fee-pct'], pct1(r.feePctOfGross));
+
+      set(out['rev-price'], money2(r.price));
+      set(out['rev-ship'], money2(r.shipping));
+      set(out['rev-gross'], money2(r.gross));
+      set(out['fee-commission'], money2(r.commission));
+      set(out['fee-processing'], money2(r.processing));
+      set(out['fee-listing'], money2(r.listing));
+      set(out['fee-ad'], money2(r.ad));
+      set(out['fee-total'], money2(r.totalFees));
+      set(out['cost-cogs'], money2(r.cogs));
+      set(out['cost-packaging'], money2(r.packaging));
+      set(out['cost-shiplabel'], money2(r.shipLabel));
+      set(out['cost-total'], money2(r.totalCosts));
+      set(out['net-row'], money2(r.net));
+
+      set(out.target, pct1(r.targetPct));
+      set(out['rec-price'], r.reachable ? money2(r.recPrice) : '\u2014');
+      set(out['rec-gross'], r.reachable ? money2(r.recGross) : '\u2014');
+      set(out['rec-fees'], r.reachable ? money2(r.recFees.total) : '\u2014');
+      set(out['rec-profit-row'], r.reachable ? money2(r.recProfit) : '\u2014');
+      set(out['breakeven-row'], r.breakeven !== null ? money2(r.breakeven) : '\u2014');
+
+      if (!r.reachable) {
+        set(out.gap, 'Not reachable');
+        set(out['rec-msg'], 'A ' + pct1(r.targetPct) + ' margin is not reachable on ' + p.label +
+          ': the fees on this order already take ' + pct1(r.feePctOfGross) + ' of revenue, and ' +
+          pct1(r.targetPct) + ' would have to be left on top of that. Lower the target margin.');
+      } else if (r.gap > 0.004) {
+        set(out.gap, '+' + money2(r.gap));
+        set(out['rec-msg'], 'At ' + money2(r.price) + ' you keep ' + pct1(r.margin) + ', below your ' + pct1(r.targetPct) +
+          ' target. ' + money2(r.recPrice) + ' on ' + p.label + ' returns ' + money2(r.recProfit) + ' after fees and costs.');
+      } else {
+        set(out.gap, 'Above target');
+        set(out['rec-msg'], 'At ' + money2(r.price) + ' you keep ' + pct1(r.margin) + ', above your ' + pct1(r.targetPct) +
+          ' target. The exact price for the target is ' + money2(r.recPrice) + '; ' + money2(r.breakeven) +
+          ' is the price where this order loses nothing.');
+      }
+    }
+
+    adButtons.forEach(function (pair) {
+      var b = document.getElementById(pair[0]);
+      if (!b) { return; }
+      b.addEventListener('click', function () { adPct = pair[1]; syncAdButtons(); run(); });
+    });
+    form.addEventListener('input', run);
+    if (el.platform) { el.platform.addEventListener('change', run); }
+
+    syncAdButtons();
+    run();
+  }
+
+  wire();
+
+  return {
+    PLATFORMS: PLATFORMS,
+    compute: compute,
+    money2: money2,
+    r2: r2,
+    up2: up2,
+    clamp: clamp
+  };
+});
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+      <p>Plain, price-checked guides to AI and software for one-to-five truck home service shops.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../final-grade-calculator/">Final grade calculator</a>
+      <a href="../college-gpa-calculator/">College GPA calculator</a>
+      <a href="../weighted-grade-calculator/">Weighted grade calculator</a>
+      <a href="../lut-previewer/">LUT previewer</a>
+      <a href="../table-extractor/">Table to CSV</a>
+      <a href="../airbnb-profit-calculator/">Airbnb profit calculator</a>
+      <a href="../etsy-shopify-fee-calculator/">Etsy &amp; Shopify fee calculator</a>
+      <a href="../email-dark-mode-previewer/">Email dark mode previewer</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+      <a href="../privacy-policy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../disclaimer/">Disclaimer</a>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© 2026 TruckRoll AI. Independent publication — not affiliated with any vendor mentioned. Nothing on this site is legal, tax or trade advice. <a href="../disclaimer/">Read the full disclaimer</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

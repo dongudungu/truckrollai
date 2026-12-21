@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why HTML Emails Break in Outlook Dark Mode (And the Table + VML Fix) | TruckRoll AI</title>
+  <meta name="description" content="Three ways dark mode breaks HTML email — forced inversion, ignored media queries, Outlook.com&#x27;s data-ogsc — plus the table layout, dark CSS and VML button code that survives all of them.">
+  <link rel="canonical" href="https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/">
+  <meta property="og:site_name" content="TruckRoll AI">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Why HTML Emails Break in Outlook Dark Mode (And the Table + VML Fix)">
+  <meta property="og:description" content="Three ways dark mode breaks HTML email — forced inversion, ignored media queries, Outlook.com&#x27;s data-ogsc — plus the table layout, dark CSS and VML button code that survives all of them.">
+  <meta property="og:url" content="https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/">
+  <meta property="og:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TruckRoll AI — plain, price-checked guides for home service shops">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta name="theme-color" content="#0f1c2a">
+  <meta name="color-scheme" content="light dark">
+  <meta name="google-site-verification" content="w_bFUxRUcsNczt0t7jTHujs8_uF7z_VXFFeXUVn1qmw">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2510N9W4TK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2510N9W4TK');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Why HTML Emails Break in Outlook Dark Mode (And the Table + VML Fix)","description":"Three ways dark mode breaks HTML email — forced inversion, ignored media queries, Outlook.com's data-ogsc — plus the table layout, dark CSS and VML button code that survives all of them.","datePublished":"2026-12-21","dateModified":"2026-12-21","url":"https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/","mainEntityOfPage":{"@type":"WebPage","@id":"https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/"},"author":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"articleSection":"Email deliverability","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does my HTML email look different in Outlook dark mode?","acceptedAnswer":{"@type":"Answer","text":"Outlook.com and the Outlook app force-invert light colours unless the email declares dark rules with [data-ogsc] selectors. Outlook desktop on Windows does not read @media or invert at all, so a white email stays white. Apple Mail reads prefers-color-scheme. An email built for only one of them breaks in the other two."}},{"@type":"Question","name":"How do I make an HTML email dark mode friendly?","acceptedAnswer":{"@type":"Answer","text":"Use a 600 px table layout with inline light styles, add classes to the colours that should change, and override them in both a @media (prefers-color-scheme: dark) block and a [data-ogsc] block with !important. Add <meta name=\"color-scheme\" content=\"light dark\"> and test in the previewer before sending."}},{"@type":"Question","name":"What is the difference between prefers-color-scheme and [data-ogsc]?","acceptedAnswer":{"@type":"Answer","text":"prefers-color-scheme is a media query that Apple Mail and some apps evaluate. [data-ogsc] is an attribute Outlook.com and the Outlook app add to the document in dark mode so rules written against it apply. Outlook.com does not use the media query, so an email that wants to look right there needs both blocks."}},{"@type":"Question","name":"Why do buttons disappear in Outlook?","acceptedAnswer":{"@type":"Answer","text":"Outlook desktop's Word engine ignores padding and border-radius on links, so a button made from a padded <a> tag collapses. Wrap an Outlook-only <v:roundrect> in <!--[if mso]> and keep a table-cell button in the downlevel-revealed block for every other client."}},{"@type":"Question","name":"Why does Gmail clip my email?","acceptedAnswer":{"@type":"Answer","text":"Gmail clips messages over about 102 KB. Large base64 images and oversized style blocks are usually the cause; host the images and keep each email under about 20 KB."}},{"@type":"Question","name":"Do I need a plain-text version?","acceptedAnswer":{"@type":"Answer","text":"Yes. Spam filters treat HTML-only mail worse, and some recipients read text-only. Extract or write a matching text part with the same links, and send both as a multipart message."}},{"@type":"Question","name":"Is data-ogsb different from data-ogsc?","acceptedAnswer":{"@type":"Answer","text":"Both are added by Outlook.com in dark mode: data-ogsc is used for text colour rules, data-ogsb for background colour rules. Writing both text and background overrides with each prefix covers what Outlook applies automatically."}}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="TruckRoll AI — home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../../">Home</a>
+      <a href="../../#articles">Articles</a>
+      <a href="../../#calculators">Free calculators</a>
+      <a href="../../#tools">Web tools</a>
+      <a href="../../about/">About</a>
+      <a href="../../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <article class="post container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#articles">Articles</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">Why HTML Emails Break in Outlook Dark Mode (And the Table…</span>
+    </nav>
+    <header class="post-header">
+      <p class="eyebrow">Email deliverability</p>
+      <h1>Why HTML Emails Break in Outlook Dark Mode (And the Table + VML Fix)</h1>
+      <p class="dek">Three ways dark mode breaks HTML email — forced inversion, ignored media queries, Outlook.com&#x27;s data-ogsc — plus the table layout, dark CSS and VML button code that survives all of them.</p>
+      <p class="post-meta">By TruckRoll AI <span aria-hidden="true">·</span> <time datetime="2026-12-21">December 21, 2026</time> <span aria-hidden="true">·</span> 10 min read</p>
+    </header>
+    <nav class="toc" aria-labelledby="toc-heading">
+  <h2 id="toc-heading">In this guide</h2>
+  <ol>
+      <li><a href="#the-same-email-three-dark-modes">The same email, three dark modes</a></li>
+      <li><a href="#what-the-big-clients-do-in-2026">What the big clients do in 2026</a></li>
+      <li><a href="#the-fix-piece-by-piece">The fix, piece by piece</a></li>
+      <li><a href="#the-complete-skeleton">The complete skeleton</a></li>
+      <li><a href="#test-it-before-you-send-it">Test it before you send it</a></li>
+      <li><a href="#where-people-usually-get-stuck">Where people usually get stuck</a></li>
+      <li><a href="#faq">FAQ</a></li>
+  </ol>
+</nav>
+    <div class="prose">
+<p><strong>Quick answer:</strong> email clients disagree about dark mode, and each one breaks something different. Gmail's app and Outlook.com <strong>force-invert</strong> light backgrounds and dark text, so white cards go black and brand colours shift. Outlook desktop on Windows <strong>ignores</strong> your <code>@media</code> rules and leaves a white email white next to a black inbox. Outlook.com will follow your own dark rules — but only if they are written with <code>[data-ogsc]</code> selectors. The fix is a 600 px table layout with inline light styles, the same colours again behind classes in a <code>@media (prefers-color-scheme: dark)</code> block and a matching <code>[data-ogsc]</code> copy, and VML buttons where Outlook needs them.</p>
+<p>Here is what each client does, and the markup that survives all of them.</p>
+<h2 id="the-same-email-three-dark-modes">The same email, three dark modes</h2>
+<p>An email is not viewed in one place. Take a white card with dark text and an orange button:</p>
+<ul><li><strong>Light mode</strong> — everyone renders the inline styles as written. Fine.</li><li><strong>Forced inversion (Gmail app, Outlook.com without dark rules, Samsung Mail)</strong> — the client inverts light pixels and dark pixels, leaves images alone. The white card turns near-black, the black text turns white, the orange button turns blue, and a transparent PNG logo disappears into the background. You did not design this version; the client made it for you.</li><li><strong>Dark rules honoured (Apple Mail, Outlook.com with <code>[data-ogsc]</code> rules)</strong> — the client uses the dark colours the email declared. The card stays a card, your brand colour stays your brand colour.</li><li><strong>Ignore everything (Outlook desktop, Windows)</strong> — <code>@media</code> is not read, <code>prefers-color-scheme</code> is not read, nothing is inverted. A white email is a flashbang in a dark inbox.</li></ul>
+<h2 id="what-the-big-clients-do-in-2026">What the big clients do in 2026</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Client</th><th scope="col">Reads <code>prefers-color-scheme</code></th><th scope="col">Force-inverts</th><th scope="col">Follows <code>[data-ogsc]</code></th><th scope="col">Notes</th></tr></thead><tbody><tr><td>Apple Mail (iPhone, Mac)</td><td>Yes</td><td>No</td><td>No</td><td>The reference implementation of <code>prefers-color-scheme</code></td></tr><tr><td>Outlook.com, Outlook app</td><td>Partly</td><td>Yes, when no dark rules</td><td>Yes</td><td>Adds <code>data-ogsc</code> / <code>data-ogsb</code> attributes to the document</td></tr><tr><td>Outlook desktop (Windows)</td><td>No</td><td>No</td><td>No</td><td>Word rendering engine; no <code>@media</code>, no border-radius on links, no flexbox</td></tr><tr><td>Gmail web</td><td>No</td><td>No (light only)</td><td>No</td><td>Strips unsupported CSS; clips over ~102 KB</td></tr><tr><td>Gmail app (iOS, Android)</td><td>No</td><td>Yes, partial</td><td>No</td><td>Inverts colours, protects photos</td></tr><tr><td>Samsung Mail</td><td>No</td><td>Yes</td><td>No</td><td>Often darkens the whole message</td></tr><tr><td>Yahoo Mail</td><td>No</td><td>Yes</td><td>No</td><td>Inverts unless <code>color-scheme</code> says otherwise</td></tr></tbody></table></div>
+<p class="table-hint" aria-hidden="true">Swipe the table sideways to see every column <span aria-hidden="true">→</span></p>
+<p>The practical conclusion: an email has to look right <strong>with no dark rules</strong> (so inversion does not ruin it), <strong>with dark rules</strong> (for Apple Mail and Outlook.com), and <strong>with no CSS at all</strong> (for Outlook desktop). That means inline light colours plus two dark layers.</p>
+<h2 id="the-fix-piece-by-piece">The fix, piece by piece</h2>
+<h3 id="1-a-600-px-table-layout-with-inline-styles">1. A 600 px table layout with inline styles</h3>
+<p>Every visual property lives on the element, not in a stylesheet: Outlook desktop drops most of what is in <code>&lt;style&gt;</code>. Use <code>role="presentation"</code> tables, <code>cellpadding="0"</code> and <code>cellspacing="0"</code>, and a 600 px container that goes 100% wide under 620 px.</p>
+<pre><code>&lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"&gt;
+  &lt;tr&gt;&lt;td align="center" style="padding:24px 12px;"&gt;
+    &lt;table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;border-collapse:collapse;"&gt;</code></pre>
+<p>No flexbox, no CSS grid, no external <code>&lt;link&gt;</code> stylesheet, no web fonts. Those are the first things to collapse in Outlook.</p>
+<h3 id="2-class-hooks-for-the-colours-that-change">2. Class hooks for the colours that change</h3>
+<p>Inline styles cannot be overridden by a media query unless the media query wins — which is what <code>!important</code> is for. So tag the elements whose colours should flip in dark mode with a class:</p>
+<pre><code>&lt;td class="dm-card" style="background-color:#ffffff;border:1px solid #e2e8f0;border-radius:12px;"&gt;
+  &lt;p class="dm-text" style="color:#0f172a;font-family:Arial,Helvetica,sans-serif;"&gt;Your order is confirmed.&lt;/p&gt;
+&lt;/td&gt;</code></pre>
+<p>The inline style is the light version (what Outlook desktop always shows); the class is the handle the dark rules pull.</p>
+<h3 id="3-the-prefers-color-scheme-block-apple-mail-outlook-com-light-aware">3. The <code>prefers-color-scheme</code> block (Apple Mail, Outlook.com light-aware)</h3>
+<pre><code>&lt;meta name="color-scheme" content="light dark"&gt;
+&lt;meta name="supported-color-schemes" content="light dark"&gt;
+&lt;style&gt;
+  @media (prefers-color-scheme: dark) {
+    .dm-bg   { background-color:#0b1120 !important; }
+    .dm-card { background-color:#111827 !important; border-color:#1f2937 !important; }
+    .dm-text { color:#f1f5f9 !important; }
+    .dm-muted{ color:#94a3b8 !important; }
+    .dm-btn  { background-color:#93c5fd !important; }
+    .dm-btn-text { color:#0b1120 !important; }
+  }
+&lt;/style&gt;</code></pre>
+<p><code>color-scheme: light dark</code> tells the client both versions are deliberate, so it uses your dark rules instead of guessing with inversion.</p>
+<h3 id="4-the-outlook-com-copy-with-data-ogsc">4. The Outlook.com copy with <code>[data-ogsc]</code></h3>
+<p>Outlook.com and the Outlook app do not read <code>prefers-color-scheme</code>. In dark mode they add an attribute to the document — <code>data-ogsc</code> for text colour, <code>data-ogsb</code> for background colour — and apply any CSS rules written against it. Write the same overrides a second time:</p>
+<pre><code>[data-ogsc] .dm-bg   { background-color:#0b1120 !important; }
+[data-ogsc] .dm-card { background-color:#111827 !important; border-color:#1f2937 !important; }
+[data-ogsc] .dm-text { color:#f1f5f9 !important; }
+[data-ogsc] .dm-muted{ color:#94a3b8 !important; }
+[data-ogsc] .dm-btn  { background-color:#93c5fd !important; }
+[data-ogsc] .dm-btn-text { color:#0b1120 !important; }</code></pre>
+<p>You cannot add the attribute yourself — Outlook adds it. You only supply the rules. An email with a <code>prefers-color-scheme</code> block but no <code>[data-ogsc]</code> block will look right in Apple Mail and get inverted in Outlook.com.</p>
+<h3 id="5-a-vml-button-for-outlook-desktop-a-table-button-for-everyone-else">5. A VML button for Outlook desktop, a table button for everyone else</h3>
+<p>Outlook desktop ignores <code>padding</code> and <code>border-radius</code> on <code>&lt;a&gt;</code> tags, so a padded link collapses into plain text. Use a VML roundrect inside a conditional comment for Outlook, and a table-cell button for everyone else:</p>
+<pre><code>
+
+&lt;table role="presentation" cellpadding="0" cellspacing="0" border="0"&gt;&lt;tr&gt;
+  &lt;td class="dm-btn" align="center" bgcolor="#1d4ed8" style="border-radius:8px;background-color:#1d4ed8;"&gt;
+    &lt;a class="dm-btn-text" href="https://example.com/orders/123"
+       style="display:inline-block;padding:12px 24px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:20px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:8px;"&gt;View your order&lt;/a&gt;
+  &lt;/td&gt;
+&lt;/tr&gt;&lt;/table&gt;
+</code></pre>
+<p>The two buttons are never shown together: Outlook sees only the VML, every other client sees only the table button. Keep the text, link and colours identical in both.</p>
+<h3 id="6-preheader-and-the-102-kb-limit">6. Preheader and the 102 KB limit</h3>
+<p>Add the preview line next to the subject as hidden text with <code>mso-hide:all</code> so Outlook hides it too:</p>
+<pre><code>&lt;div class="preheader" style="display:none!important;font-size:1px;line-height:1px;color:#f1f5f9;max-height:0;max-width:0;overflow:hidden;mso-hide:all;"&gt;Your order is confirmed. Arrives Dec 24–26.&lt;/div&gt;</code></pre>
+<p>Gmail clips a message over about <strong>102 KB</strong> and replaces the bottom with a "View entire message" link. Most oversized emails get there through embedded base64 images, so host images on a CDN and keep each file under about 20 KB — a 600 px table email with a handful of colours has no reason to be bigger.</p>
+<h3 id="7-plain-text-twin">7. Plain-text twin</h3>
+<p>Every HTML email should ship with a text-only part that carries the same message, the same links and the same footer. Spam filters treat HTML-only mail worse, and some people read in text-only clients. Write it from the same source so the two do not drift — the extraction you need is mechanical: headings, paragraphs, list items and link URLs, wrapped around 72 characters.</p>
+<h2 id="the-complete-skeleton">The complete skeleton</h2>
+<pre><code>&lt;!doctype html&gt;
+&lt;html lang="en" xmlns:v="urn:schemas-microsoft-com:vml"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
+&lt;meta name="color-scheme" content="light dark"&gt;
+&lt;meta name="supported-color-schemes" content="light dark"&gt;
+&lt;style&gt;
+  @media (prefers-color-scheme: dark) {
+    .dm-bg   { background-color:#0b1120 !important; }
+    .dm-card { background-color:#111827 !important; border-color:#1f2937 !important; }
+    .dm-text { color:#f1f5f9 !important; }
+  }
+  [data-ogsc] .dm-bg   { background-color:#0b1120 !important; }
+  [data-ogsc] .dm-card { background-color:#111827 !important; border-color:#1f2937 !important; }
+  [data-ogsc] .dm-text { color:#f1f5f9 !important; }
+  @media (max-width:620px) {
+    .container { width:100% !important; }
+    .px { padding-left:20px !important; padding-right:20px !important; }
+  }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class="dm-bg" style="margin:0;padding:0;background-color:#f1f5f9;"&gt;
+  &lt;div class="preheader" style="display:none!important;font-size:1px;line-height:1px;color:#f1f5f9;max-height:0;max-width:0;overflow:hidden;mso-hide:all;"&gt;Your order is confirmed.&lt;/div&gt;
+  &lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" style="background-color:#f1f5f9;"&gt;
+    &lt;tr&gt;&lt;td align="center" style="padding:24px 12px;"&gt;
+      &lt;table role="presentation" class="container dm-card" width="600" cellpadding="0" cellspacing="0" border="0"
+             style="width:600px;max-width:600px;background-color:#ffffff;border:1px solid #e2e8f0;border-radius:12px;"&gt;
+        &lt;tr&gt;&lt;td class="px dm-text" style="padding:28px 32px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#0f172a;"&gt;
+          Your order is confirmed.
+        &lt;/td&gt;&lt;/tr&gt;
+      &lt;/table&gt;
+    &lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<h2 id="test-it-before-you-send-it">Test it before you send it</h2>
+<p>The <a href="../../email-dark-mode-previewer/">free HTML email dark mode previewer</a> runs this exact check in your browser: paste the HTML (or start from its Receipt, Onboarding and Launch samples), switch Desktop 640 px / Mobile 375 px, and flip between <strong>Light</strong>, <strong>Dark · Gmail</strong> (forced inversion) and <strong>Dark · Outlook</strong> (your dark rules switched on). The Plain text tab extracts the text-only draft from the same HTML, link URLs included. Nothing is uploaded.</p>
+<p>Run this checklist before a campaign:</p>
+<ol><li><strong>Dark · Outlook</strong> — no white card left glowing? If it stays white, the <code>[data-ogsc]</code> rules are missing.</li><li><strong>Dark · Gmail</strong> — forced inversion: is the logo still visible, is the button still readable?</li><li><strong>Mobile 375</strong> — does the 600 px container collapse to one column without sideways scroll?</li><li><strong>Light + images blocked</strong> — does every <code>&lt;img&gt;</code> have <code>alt</code> text and explicit <code>width</code> / <code>height</code>?</li><li><strong>Plain text</strong> — does the text part contain the same links and an unsubscribe line?</li><li><strong>Size</strong> — is the HTML under 20 KB (and safely under Gmail's 102 KB clip)?</li><li><strong>Real clients</strong> — one test to an Outlook.com account and one to the Gmail app.</li></ol>
+<h2 id="where-people-usually-get-stuck">Where people usually get stuck</h2>
+<p><strong>A dark-mode-safe email that still blends into the background.</strong> A transparent PNG logo on white disappears on a dark card. Put logos on a small solid plate or leave them off the dark areas.</p>
+<p><strong><code>border-radius</code> and padding on links.</strong> Outlook desktop drops both. That is the whole reason for VML.</p>
+<p><strong>CSS background images.</strong> Outlook desktop ignores <code>background-image</code> on a <code>&lt;div&gt;</code>. Use an <code>&lt;img&gt;</code> with <code>alt</code> text, or a VML <code>&lt;v:rect&gt;</code> background for a hero band.</p>
+<p><strong>Buttons built from <code>&lt;div&gt;</code>.</strong> Divs do not take <code>href</code>. Use the VML + table button pair above.</p>
+<p><strong><code>@media</code> only.</strong> If the whole dark design sits inside <code>@media (prefers-color-scheme: dark)</code>, Outlook.com users stay on the light card. Duplicate the rules with <code>[data-ogsc]</code>.</p>
+<h2 id="faq">FAQ</h2>
+<p><strong>Why does my HTML email look different in Outlook dark mode?</strong> Outlook.com and the Outlook app force-invert light colours unless the email declares dark rules with <code>[data-ogsc]</code> selectors. Outlook desktop on Windows does not read <code>@media</code> or invert at all, so a white email stays white. Apple Mail reads <code>prefers-color-scheme</code>. An email built for only one of them breaks in the other two.</p>
+<p><strong>How do I make an HTML email dark mode friendly?</strong> Use a 600 px table layout with inline light styles, add classes to the colours that should change, and override them in both a <code>@media (prefers-color-scheme: dark)</code> block and a <code>[data-ogsc]</code> block with <code>!important</code>. Add <code>&lt;meta name="color-scheme" content="light dark"&gt;</code> and test in the previewer before sending.</p>
+<p><strong>What is the difference between <code>prefers-color-scheme</code> and <code>[data-ogsc]</code>?</strong> <code>prefers-color-scheme</code> is a media query that Apple Mail and some apps evaluate. <code>[data-ogsc]</code> is an attribute Outlook.com and the Outlook app add to the document in dark mode so rules written against it apply. Outlook.com does not use the media query, so an email that wants to look right there needs both blocks.</p>
+<p><strong>Why do buttons disappear in Outlook?</strong> Outlook desktop's Word engine ignores padding and border-radius on links, so a button made from a padded <code>&lt;a&gt;</code> tag collapses. Wrap an Outlook-only <code>&lt;v:roundrect&gt;</code> in <code>&lt;!--[if mso]&gt;</code> and keep a table-cell button in the downlevel-revealed block for every other client.</p>
+<p><strong>Why does Gmail clip my email?</strong> Gmail clips messages over about 102 KB. Large base64 images and oversized style blocks are usually the cause; host the images and keep each email under about 20 KB.</p>
+<p><strong>Do I need a plain-text version?</strong> Yes. Spam filters treat HTML-only mail worse, and some recipients read text-only. Extract or write a matching text part with the same links, and send both as a multipart message.</p>
+<p><strong>Is <code>data-ogsb</code> different from <code>data-ogsc</code>?</strong> Both are added by Outlook.com in dark mode: <code>data-ogsc</code> is used for text colour rules, <code>data-ogsb</code> for background colour rules. Writing both text and background overrides with each prefix covers what Outlook applies automatically.</p>
+<hr>
+<aside class="cta-box" aria-label="InboxSafe 18 — HTML Email Kit">
+<p><strong>If you would rather start from 18 emails that already pass this checklist</strong> — <a href="https://truckrollai.gumroad.com/l/inboxsafe-18-html-email-kit?utm_source=truckrollai&amp;utm_medium=article&amp;utm_campaign=html-email-outlook-dark-mode-guide" target="_blank" rel="noopener">InboxSafe 18</a> is $9.99 one-time: 18 responsive HTML emails (6 transactional, 6 SaaS, 6 marketing) with matching plain-text twins, Outlook VML buttons, dark-mode rules for Apple Mail and Outlook.com, every file under 20 KB, a tokens file, a 6-page setup guide for Resend / Postmark / SendGrid / Mailchimp and an offline previewer for all 18 templates.</p>
+<p class="cta-actions"><a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/inboxsafe-18-html-email-kit?utm_source=truckrollai&amp;utm_medium=article&amp;utm_campaign=html-email-outlook-dark-mode-guide" target="_blank" rel="noopener">Get InboxSafe 18 on Gumroad — $9.99 <span aria-hidden="true">→</span></a></p>
+</aside>
+<p><em>This is general information about email client behaviour; clients update their rendering engines, so send a test before relying on any single preview.</em></p>
+    </div>
+    <p class="back-top"><a href="#top"><span aria-hidden="true">↑</span> Back to top</a></p>
+  </article>
+  <section class="container related" aria-labelledby="related-heading">
+    <h2 id="related-heading">Related guides</h2>
+    <div class="card-grid">
+<a class="card" href="../ai-receptionist-cost-for-home-service-contractors/">
+  <span class="card-tag">AI front desk</span>
+  <span class="card-title">AI Receptionist for Home Service Contractors: What It Really Costs in 2026</span>
+  <span class="card-desc">Published prices for 10 AI answering services for HVAC, plumbing and electrical shops, checked December 2026 — plus the break-even math and the six questions to ask before you buy.</span>
+  <span class="card-foot"><span class="card-more">Read the guide <span aria-hidden="true">→</span></span><span class="card-meta">10 min read</span></span>
+</a>
+<a class="card" href="../google-reviews-for-hvac-plumbing/">
+  <span class="card-tag">Reviews and reputation</span>
+  <span class="card-title">How to Get More Google Reviews for Your HVAC or Plumbing Business (Without Breaking Google&#x27;s Rules)</span>
+  <span class="card-desc">The exact 3-message review request sequence that works for home service shops, what Google banned in 2026, and copy-paste prompts for replying to reviews — including the 1-star ones.</span>
+  <span class="card-foot"><span class="card-more">Read the guide <span aria-hidden="true">→</span></span><span class="card-meta">9 min read</span></span>
+</a>
+<a class="card" href="../chatgpt-estimates-and-follow-ups/">
+  <span class="card-tag">Estimates and quoting</span>
+  <span class="card-title">How to Use ChatGPT for HVAC and Plumbing Estimates (6 Prompts That Actually Get Used)</span>
+  <span class="card-desc">Six copy-paste prompts for estimate cover notes, good-better-best options, quiet-estimate follow-ups and price objections — plus the three things you must never let AI decide.</span>
+  <span class="card-foot"><span class="card-more">Read the guide <span aria-hidden="true">→</span></span><span class="card-meta">9 min read</span></span>
+</a>
+<a class="card" href="../etsy-shopify-pricing-after-fees/">
+  <span class="card-tag">Seller pricing</span>
+  <span class="card-title">How to Price Etsy and Shopify Products After 2026 Fees (Reverse Margin Formula)</span>
+  <span class="card-desc">What Etsy and Shopify actually charge US sellers in 2026, the reverse-margin formula that prices for the profit you want, and worked numbers on a $38 product — including the 15% Offsite Ads fee.</span>
+  <span class="card-foot"><span class="card-more">Read the guide <span aria-hidden="true">→</span></span><span class="card-meta">9 min read</span></span>
+</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="../../"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+      <p>Plain, price-checked guides to AI and software for one-to-five truck home service shops.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../../final-grade-calculator/">Final grade calculator</a>
+      <a href="../../college-gpa-calculator/">College GPA calculator</a>
+      <a href="../../weighted-grade-calculator/">Weighted grade calculator</a>
+      <a href="../../lut-previewer/">LUT previewer</a>
+      <a href="../../table-extractor/">Table to CSV</a>
+      <a href="../../airbnb-profit-calculator/">Airbnb profit calculator</a>
+      <a href="../../etsy-shopify-fee-calculator/">Etsy &amp; Shopify fee calculator</a>
+      <a href="../../email-dark-mode-previewer/">Email dark mode previewer</a>
+      <a href="../../about/">About</a>
+      <a href="../../contact/">Contact</a>
+      <a href="../../privacy-policy/">Privacy Policy</a>
+      <a href="../../terms/">Terms of Use</a>
+      <a href="../../disclaimer/">Disclaimer</a>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© 2026 TruckRoll AI. Independent publication — not affiliated with any vendor mentioned. Nothing on this site is legal, tax or trade advice. <a href="../../disclaimer/">Read the full disclaimer</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

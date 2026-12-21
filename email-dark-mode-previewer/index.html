@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML Email Dark Mode Previewer — Test Outlook, Gmail &amp; Plain Text | TruckRoll AI</title>
+  <meta name="description" content="Free browser tool: paste HTML email source or pick a sample, switch Desktop/Mobile width, Light / Dark (Gmail forced-invert and Outlook dark rules) and see the auto-extracted plain-text version. Nothing is uploaded.">
+  <link rel="canonical" href="https://dongudungu.github.io/truckrollai/email-dark-mode-previewer/">
+  <meta property="og:site_name" content="TruckRoll AI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HTML Email Dark Mode Previewer — Test Outlook, Gmail &amp; Plain Text">
+  <meta property="og:description" content="Free browser tool: paste HTML email source or pick a sample, switch Desktop/Mobile width, Light / Dark (Gmail forced-invert and Outlook dark rules) and see the auto-extracted plain-text version. Nothing is uploaded.">
+  <meta property="og:url" content="https://dongudungu.github.io/truckrollai/email-dark-mode-previewer/">
+  <meta property="og:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TruckRoll AI — plain, price-checked guides for home service shops">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta name="theme-color" content="#0f1c2a">
+  <meta name="color-scheme" content="light dark">
+  <meta name="google-site-verification" content="w_bFUxRUcsNczt0t7jTHujs8_uF7z_VXFFeXUVn1qmw">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2510N9W4TK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2510N9W4TK');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://dongudungu.github.io/truckrollai/email-dark-mode-previewer/#tool","name":"HTML Email Dark Mode Previewer","url":"https://dongudungu.github.io/truckrollai/email-dark-mode-previewer/","description":"Free browser tool: paste HTML email source or pick a sample, switch Desktop/Mobile width, Light / Dark (Gmail forced-invert and Outlook dark rules) and see the auto-extracted plain-text version. Nothing is uploaded.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"inLanguage":"en-US"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does my HTML email look different in dark mode?","acceptedAnswer":{"@type":"Answer","text":"Email clients handle dark mode in three different ways. Some force-invert colours: white cards go near-black, dark text goes white and brand colours shift, while images stay as they are. Outlook desktop on Windows ignores media queries, so a white email stays white. Clients that follow your own dark rules — Apple Mail with prefers-color-scheme, Outlook.com with [data-ogsc] rules — use the dark colours you declared, if you declared any. An email that only looks right in light mode breaks in at least one of the three."}},{"@type":"Question","name":"How do I make an HTML email dark mode friendly?","acceptedAnswer":{"@type":"Answer","text":"Build the light version with table layout and inline styles, put every colour you want to change behind a class, then override those classes in two places: an @media (prefers-color-scheme: dark) block with !important, and the same overrides prefixed with [data-ogsc] for Outlook.com. Add <meta name=\"color-scheme\" content=\"light dark\"> so clients know both are deliberate, and test with the previewer above before sending."}},{"@type":"Question","name":"What are [data-ogsc] and [data-ogsb] in email HTML?","acceptedAnswer":{"@type":"Answer","text":"They are attributes Outlook.com and the Outlook app add to the document when they render in dark mode — ogsc for text colour and ogsb for background colour. You cannot add them yourself; you write CSS rules such as [data-ogsc] .dm-text { color:#f1f5f9 !important; } and Outlook applies them once it adds the attribute. Without those rules Outlook falls back to inverting your light colours."}},{"@type":"Question","name":"Does Gmail support prefers-color-scheme in email?","acceptedAnswer":{"@type":"Answer","text":"Not in the way Apple Mail does. Gmail's web client and apps mostly rely on their own dark-theme handling — partial colour inversion and lightening — rather than reading your media query. That is why dark-mode-safe emails still declare light colours inline and use classes for the dark version, so the light email survives inversion reasonably well."}},{"@type":"Question","name":"Why do buttons disappear or lose their shape in Outlook?","acceptedAnswer":{"@type":"Answer","text":"Outlook desktop on Windows uses Microsoft Word's rendering engine, which ignores padding on links and border-radius. A button built from a padded <a> tag collapses to plain text. The fix is a VML <v:roundrect> inside <!--[if mso]> for Outlook, with a table-cell button inside a downlevel-revealed block for Gmail, Apple Mail and the rest."}},{"@type":"Question","name":"Why does Gmail clip my email at the bottom?","acceptedAnswer":{"@type":"Answer","text":"Gmail clips messages larger than about 102 KB and shows a \"View entire message\" link. Long data-URI images and big embedded stylesheets are the usual cause. Keep each email under about 20 KB by using hosted images, short class names and one compact <style> block."}},{"@type":"Question","name":"Do I need a plain-text version of my email?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every HTML email should ship with a matching plain-text part: spam filters treat HTML-only mail worse, and some people read mail in text-only clients or with HTML turned off. The Plain text tab builds a first draft from your HTML — headings, paragraphs, list items and link URLs included, wrapped at 72 characters — so you can copy it and tidy it before sending."}},{"@type":"Question","name":"Is this previewer private?","acceptedAnswer":{"@type":"Answer","text":"Yes. The HTML you paste stays in this browser tab: the preview is rendered in a sandboxed iframe, no script inside your email runs, and nothing is uploaded or saved. Reloading the page clears it."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dongudungu.github.io/truckrollai/"},{"@type":"ListItem","position":2,"name":"Email dark mode previewer","item":"https://dongudungu.github.io/truckrollai/email-dark-mode-previewer/"}]}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="TruckRoll AI — home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../#articles">Articles</a>
+      <a href="../#calculators">Free calculators</a>
+      <a href="../#tools">Web tools</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container page calc-page tool-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../">Home</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">Email dark mode previewer</span>
+  </nav>
+  <header class="post-header page-header">
+    <p class="eyebrow">Free tool <span aria-hidden="true">·</span> no sign-up</p>
+    <h1>HTML email dark mode previewer</h1>
+    <p class="dek">Paste HTML email source or pick one of the three sample emails. Switch between Desktop (640 px) and Mobile (375 px), Light, Dark · Gmail and Dark · Outlook, and check the plain-text version that gets extracted from the same HTML — all in your browser.</p>
+  </header>
+
+  <aside class="tool-cta" aria-label="InboxSafe 18 — HTML Email Kit">
+    <div>
+      <p class="tool-cta-kicker">The full kit · $9.99 one-time</p>
+      <p class="tool-cta-text"><strong>InboxSafe 18</strong> is 18 responsive HTML emails — 6 transactional, 6 SaaS, 6 marketing — each with a plain-text twin, Outlook VML buttons, dark-mode rules for both Apple Mail and Outlook.com, a 6-page setup guide and an offline previewer with all 18 templates.</p>
+    </div>
+    <a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/inboxsafe-18-html-email-kit?utm_source=truckrollai&amp;utm_medium=tool&amp;utm_campaign=email-dark-mode-previewer" target="_blank" rel="noopener">Get InboxSafe 18 — $9.99 <span aria-hidden="true">→</span></a>
+  </aside>
+
+  <section class="calc-card ep-card" aria-labelledby="ep-heading">
+    <h2 class="calc-card-title" id="ep-heading">Preview, dark mode test &amp; plain-text extractor</h2>
+
+    <div class="te-samples" role="group" aria-label="Sample emails">
+      <span class="te-label">Try a sample:</span>
+      <button type="button" class="calc-add te-sample-btn ep-preset-btn is-active" id="ep-preset-receipt">Receipt</button>
+      <button type="button" class="calc-add te-sample-btn ep-preset-btn" id="ep-preset-onboarding">Onboarding</button>
+      <button type="button" class="calc-add te-sample-btn ep-preset-btn" id="ep-preset-launch">Launch</button>
+    </div>
+    <p class="ep-note" id="ep-preset-note">Dark-mode ready: prefers-color-scheme block and [data-ogsc] rules are both in the &lt;style&gt; tag.</p>
+
+    <label class="te-field-label" for="ep-source">Email HTML source — paste your own or edit the sample</label>
+    <textarea id="ep-source" class="te-input ep-source" rows="6" spellcheck="false" autocomplete="off" placeholder="Paste the full HTML of an email here…"></textarea>
+
+    <div class="ep-controls">
+      <div class="ep-control">
+        <span class="ep-control-label">Width</span>
+        <div class="ep-seg" role="group" aria-label="Preview width">
+          <button type="button" class="ep-seg-btn is-active" id="ep-width-desktop" aria-pressed="true">Desktop 640</button>
+          <button type="button" class="ep-seg-btn" id="ep-width-mobile" aria-pressed="false">Mobile 375</button>
+        </div>
+      </div>
+      <div class="ep-control">
+        <span class="ep-control-label">Mode</span>
+        <div class="ep-seg" role="group" aria-label="Color mode">
+          <button type="button" class="ep-seg-btn is-active" id="ep-mode-light" aria-pressed="true">Light</button>
+          <button type="button" class="ep-seg-btn" id="ep-mode-gmail" aria-pressed="false">Dark · Gmail</button>
+          <button type="button" class="ep-seg-btn" id="ep-mode-outlook" aria-pressed="false">Dark · Outlook</button>
+        </div>
+      </div>
+      <div class="ep-control">
+        <span class="ep-control-label">View</span>
+        <div class="ep-seg" role="group" aria-label="Preview view">
+          <button type="button" class="ep-seg-btn is-active" id="ep-tab-html" aria-pressed="true">Email preview</button>
+          <button type="button" class="ep-seg-btn" id="ep-tab-text" aria-pressed="false">Plain text</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="calc-total" id="ep-status" role="status" aria-live="polite"></p>
+    <p class="calc-total ep-support" id="ep-support"></p>
+
+    <div class="ep-stage" id="ep-stage">
+      <div class="ep-frame-wrap" id="ep-frame-wrap">
+        <iframe id="ep-frame" title="Email preview" sandbox="" referrerpolicy="no-referrer"></iframe>
+      </div>
+    </div>
+
+    <div class="ep-text-wrap" id="ep-text-wrap" hidden>
+      <div class="te-out-head">
+        <span class="te-field-label">Plain-text twin — auto-extracted, wrapped at 72 characters</span>
+        <div class="te-actions"><button type="button" class="te-btn" id="ep-copy">Copy plain text</button></div>
+      </div>
+      <pre class="ep-text" id="ep-text" tabindex="0"></pre>
+      <p class="te-preview-note" id="ep-text-meta"></p>
+    </div>
+  </section>
+
+  <div class="prose">
+    <p><strong>The short answer:</strong> paste the HTML of an email — or start from the Receipt, Onboarding or Launch sample — and flip between Light, Dark · Gmail and Dark · Outlook at 640 px or 375 px before you send. The Plain text tab rebuilds the text-only version from the same HTML. Everything runs in your browser; nothing is uploaded or saved.</p>
+
+    <h2>Three ways dark mode breaks an email</h2>
+    <p>Email clients disagree about what dark mode means, and each habit breaks a different kind of HTML:</p>
+    <ul>
+      <li><strong>Forced inversion — Gmail app, Outlook.com, Samsung Mail.</strong> The client inverts light backgrounds and dark text and leaves photos alone. A white card turns near-black, brand orange turns blue, and a transparent PNG logo vanishes into the background. <em>Dark · Gmail</em> above approximates this with a CSS invert + hue-rotate filter and counter-inverts images.</li>
+      <li><strong>Ignoring your CSS — Outlook desktop on Windows.</strong> The Word rendering engine does not read <code>@media</code> rules or <code>prefers-color-scheme</code>, and does not invert. A white email stays a white card next to a black inbox: the flashbang. Switch to the Launch sample and then <em>Dark · Outlook</em> — the white card stays white because the email ships no dark rules.</li>
+      <li><strong>Following your dark rules — Apple Mail, Outlook.com with [data-ogsc].</strong> When an email declares dark colours, the client uses them instead of inverting. Outlook.com looks for <code>[data-ogsc]</code> and <code>[data-ogsb]</code> rules; Apple Mail reads <code>@media (prefers-color-scheme: dark)</code>. <em>Dark · Outlook</em> switches both on: the Receipt sample turns dark and stays readable, the Onboarding sample (media query only) also goes dark, and the Launch sample (no dark CSS) stays bright.</li>
+    </ul>
+
+    <h2>What the previewer simulates — and what it does not</h2>
+    <ul>
+      <li><strong>Dark · Gmail</strong> is an approximation of Gmail's forced inversion. Real Gmail decides element by element, so exact colours will differ slightly.</li>
+      <li><strong>Dark · Outlook</strong> turns on the email's own <code>prefers-color-scheme</code> block and any <code>[data-ogsc]</code> rules and puts them on a dark canvas, which is what Outlook.com does. An email with neither stays white in this mode — that is the finding, not a bug.</li>
+      <li><strong>It is not a screenshot service.</strong> No real Outlook or Gmail is rendering here; it is a fast local check of your HTML and CSS. Send a test to a real Outlook.com account and a real Gmail app before a campaign.</li>
+      <li><strong>Scripts are stripped.</strong> Email clients do not run JavaScript, and neither does the preview: the iframe is sandboxed with no script permission.</li>
+    </ul>
+
+    <h2>The five fixes that make an email survive both</h2>
+    <ol>
+      <li><strong>Table layout, inline styles.</strong> <code>role="presentation"</code>, a 600 px container, and every cell and link carrying its own style. No flexbox, no grid, no external stylesheet.</li>
+      <li><strong>Class hooks plus a dark block.</strong> Put the colours you want to change behind classes (<code>.dm-bg</code>, <code>.dm-text</code>) and override them with <code>!important</code> inside <code>@media (prefers-color-scheme: dark)</code>.</li>
+      <li><strong>Outlook.com's rules too.</strong> Repeat the same overrides with <code>[data-ogsc]</code> in front, for clients that add that attribute instead of reading the media query.</li>
+      <li><strong>A VML button for Outlook, a table button for everyone else.</strong> A rounded <code>&lt;v:roundrect&gt;</code> inside <code>&lt;!--[if mso]&gt;</code>, and a table-cell button in the downlevel-revealed block.</li>
+      <li><strong>A plain-text twin.</strong> Ship a matching text part with every HTML email. The Plain text tab extracts a first draft from your HTML — headings, list items, link URLs and all — wrapped at 72 characters.</li>
+    </ol>
+    <pre><code>&lt;meta name="color-scheme" content="light dark"&gt;
+&lt;style&gt;
+  @media (prefers-color-scheme: dark) {
+    .dm-bg   { background-color:#0b1120 !important; }
+    .dm-card { background-color:#111827 !important; border-color:#1f2937 !important; }
+    .dm-text { color:#f1f5f9 !important; }
+  }
+  [data-ogsc] .dm-bg   { background-color:#0b1120 !important; }
+  [data-ogsc] .dm-card { background-color:#111827 !important; border-color:#1f2937 !important; }
+  [data-ogsc] .dm-text { color:#f1f5f9 !important; }
+&lt;/style&gt;
+
+&lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg"&gt;
+  &lt;tr&gt;&lt;td align="center" style="padding:24px 12px;"&gt;
+    &lt;table role="presentation" width="600" class="dm-card" style="width:600px;max-width:600px;background-color:#ffffff;border:1px solid #e2e8f0;border-radius:12px;"&gt;
+      &lt;tr&gt;&lt;td class="dm-text" style="padding:28px 32px;font-family:Arial,sans-serif;color:#0f172a;"&gt;
+        Your order is confirmed.
+      &lt;/td&gt;&lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+
+    <h2>FAQ</h2>
+<details class="faq-item">
+<summary>Why does my HTML email look different in dark mode?</summary>
+<div class="faq-answer"><p>Email clients handle dark mode in three different ways. Some force-invert colours: white cards go near-black, dark text goes white and brand colours shift, while images stay as they are. Outlook desktop on Windows ignores media queries, so a white email stays white. Clients that follow your own dark rules — Apple Mail with prefers-color-scheme, Outlook.com with [data-ogsc] rules — use the dark colours you declared, if you declared any. An email that only looks right in light mode breaks in at least one of the three.</p></div>
+</details>
+<details class="faq-item">
+<summary>How do I make an HTML email dark mode friendly?</summary>
+<div class="faq-answer"><p>Build the light version with table layout and inline styles, put every colour you want to change behind a class, then override those classes in two places: an @media (prefers-color-scheme: dark) block with !important, and the same overrides prefixed with [data-ogsc] for Outlook.com. Add &lt;meta name=&quot;color-scheme&quot; content=&quot;light dark&quot;&gt; so clients know both are deliberate, and test with the previewer above before sending.</p></div>
+</details>
+<details class="faq-item">
+<summary>What are [data-ogsc] and [data-ogsb] in email HTML?</summary>
+<div class="faq-answer"><p>They are attributes Outlook.com and the Outlook app add to the document when they render in dark mode — ogsc for text colour and ogsb for background colour. You cannot add them yourself; you write CSS rules such as [data-ogsc] .dm-text { color:#f1f5f9 !important; } and Outlook applies them once it adds the attribute. Without those rules Outlook falls back to inverting your light colours.</p></div>
+</details>
+<details class="faq-item">
+<summary>Does Gmail support prefers-color-scheme in email?</summary>
+<div class="faq-answer"><p>Not in the way Apple Mail does. Gmail&#x27;s web client and apps mostly rely on their own dark-theme handling — partial colour inversion and lightening — rather than reading your media query. That is why dark-mode-safe emails still declare light colours inline and use classes for the dark version, so the light email survives inversion reasonably well.</p></div>
+</details>
+<details class="faq-item">
+<summary>Why do buttons disappear or lose their shape in Outlook?</summary>
+<div class="faq-answer"><p>Outlook desktop on Windows uses Microsoft Word&#x27;s rendering engine, which ignores padding on links and border-radius. A button built from a padded &lt;a&gt; tag collapses to plain text. The fix is a VML &lt;v:roundrect&gt; inside &lt;!--[if mso]&gt; for Outlook, with a table-cell button inside a downlevel-revealed block for Gmail, Apple Mail and the rest.</p></div>
+</details>
+<details class="faq-item">
+<summary>Why does Gmail clip my email at the bottom?</summary>
+<div class="faq-answer"><p>Gmail clips messages larger than about 102 KB and shows a &quot;View entire message&quot; link. Long data-URI images and big embedded stylesheets are the usual cause. Keep each email under about 20 KB by using hosted images, short class names and one compact &lt;style&gt; block.</p></div>
+</details>
+<details class="faq-item">
+<summary>Do I need a plain-text version of my email?</summary>
+<div class="faq-answer"><p>Yes. Every HTML email should ship with a matching plain-text part: spam filters treat HTML-only mail worse, and some people read mail in text-only clients or with HTML turned off. The Plain text tab builds a first draft from your HTML — headings, paragraphs, list items and link URLs included, wrapped at 72 characters — so you can copy it and tidy it before sending.</p></div>
+</details>
+<details class="faq-item">
+<summary>Is this previewer private?</summary>
+<div class="faq-answer"><p>Yes. The HTML you paste stays in this browser tab: the preview is rendered in a sandboxed iframe, no script inside your email runs, and nothing is uploaded or saved. Reloading the page clears it.</p></div>
+</details>
+
+    <aside class="cta-box calc-cta" aria-label="InboxSafe 18 — HTML Email Kit">
+      <p class="eyebrow">From the shop</p>
+      <h2>Skip the next 18 emails' worth of Outlook fixes</h2>
+      <p><strong>InboxSafe 18</strong> ($9.99, one-time) is 18 responsive HTML emails — 6 transactional (welcome, verify, password reset, receipt, shipping, payment failed), 6 SaaS and 6 marketing — each with a matching plain-text twin. Every table is <code>role="presentation"</code>, buttons are Outlook VML roundrects with a table fallback, dark mode ships inline light styles plus a <code>prefers-color-scheme</code> block and <code>[data-ogsc]</code> rules, and every file is under 20 KB (far below Gmail's 102 KB clipping limit). Comes with a tokens file, a 6-page setup guide for Resend / Postmark / SendGrid / Mailchimp and an offline previewer for all 18 templates.</p>
+      <p class="cta-actions"><a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/inboxsafe-18-html-email-kit?utm_source=truckrollai&amp;utm_medium=tool&amp;utm_campaign=email-dark-mode-previewer" target="_blank" rel="noopener">Get InboxSafe 18 on Gumroad — $9.99 <span aria-hidden="true">→</span></a></p>
+      <p class="product-small">39 files · HTML + plain-text twins · Commercial license · 14-day money-back guarantee · Secure checkout on Gumroad</p>
+    </aside>
+
+    <p class="calc-foot">This previewer runs entirely in your browser — your HTML is rendered in a sandboxed iframe with scripts stripped, and nothing you paste is uploaded or saved. Dark-mode previews are approximations; <a href="../disclaimer/">send a real test before sending to customers</a>.</p>
+  </div>
+  <section class="related" aria-labelledby="related-heading">
+    <h2 id="related-heading">More free web tools</h2>
+    <div class="card-grid">
+<a class="card" href="../lut-previewer/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">LUT previewer</span>
+  <span class="card-desc">Drop in a photo or frame, compare 24 filmic .cube looks with a before/after wipe, and download two free LUTs.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../table-extractor/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Table to CSV &amp; JSON</span>
+  <span class="card-desc">Paste a table from any web page and get clean CSV, TSV or JSON. Merged cells and links handled.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../airbnb-profit-calculator/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Airbnb profit calculator</span>
+  <span class="card-desc">Net profit, break-even occupancy, the nightly rate you need and a Schedule E deduction estimate.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../etsy-shopify-fee-calculator/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Etsy &amp; Shopify fee calculator</span>
+  <span class="card-desc">Every Etsy or Shopify fee on one order, your net margin, and the price you need for a target margin.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+    </div>
+  </section>
+  <script>/* Email Dark Mode Previewer — pure helpers (no DOM).
+ *
+ * Shared by the page (tools/email-previewer/ui.js) and the Node tests
+ * (tests/newtools_test.mjs). Does three things:
+ *   1. splitDarkCss()   pull the @media (prefers-color-scheme: dark) block out of an email
+ *   2. buildPreviewDoc() build the srcdoc the iframe shows for light / Gmail / Outlook
+ *   3. extractPlainText() turn the HTML into the plain-text twin a filter expects
+ */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) { module.exports = factory(); }
+  else { root.EmailPreviewCore = factory(); }
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+
+  var NAMED = {
+    amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+    mdash: '\u2014', ndash: '\u2013', hellip: '\u2026', copy: '\u00a9', reg: '\u00ae', trade: '\u2122',
+    rsquo: '\u2019', lsquo: '\u2018', rdquo: '\u201d', ldquo: '\u201c',
+    times: '\u00d7', middot: '\u00b7', bull: '\u2022', deg: '\u00b0',
+    euro: '\u20ac', pound: '\u00a3', yen: '\u00a5', cent: '\u00a2'
+  };
+
+  function decodeEntities(s) {
+    return String(s).replace(/&(#x?[0-9a-fA-F]+|[a-zA-Z][a-zA-Z0-9]*);/g, function (m, ent) {
+      if (ent.charAt(0) === '#') {
+        var hex = ent.charAt(1).toLowerCase() === 'x';
+        var code = hex ? parseInt(ent.slice(2), 16) : parseInt(ent.slice(1), 10);
+        if (isFinite(code) && code > 0 && code <= 0x10ffff) {
+          try { return String.fromCodePoint(code); } catch (e) { return m; }
+        }
+        return m;
+      }
+      var v = NAMED[ent] || NAMED[ent.toLowerCase()];
+      return v !== undefined ? v : m;
+    });
+  }
+
+  // Remove every @media (prefers-color-scheme: dark) { ... } block.
+  // The inner rules are returned so the preview can switch them on for Outlook.
+  function splitDarkCss(html) {
+    var src = String(html || '');
+    var dark = [];
+    var marker = /@media\s*\(\s*prefers-color-scheme\s*:\s*dark\s*\)\s*\{/gi;
+    var out = '';
+    var last = 0;
+    var m;
+    while ((m = marker.exec(src))) {
+      var j = m.index + m[0].length; // just after the opening brace
+      var depth = 1;
+      var k = j;
+      for (; k < src.length; k++) {
+        var ch = src.charAt(k);
+        if (ch === '{') { depth++; }
+        else if (ch === '}') { depth--; if (depth === 0) { break; } }
+      }
+      if (depth !== 0) { continue; }
+      dark.push(src.slice(j, k).trim());
+      out += src.slice(last, m.index);
+      last = k + 1;
+      marker.lastIndex = last;
+    }
+    out += src.slice(last);
+    return { html: out, darkCss: dark.join('\n') };
+  }
+
+  // Strip anything an email client would never run.
+  function stripActive(html) {
+    return String(html || '')
+      .replace(/<script\b[\s\S]*?<\/script>/gi, '')
+      .replace(/<noscript\b[\s\S]*?<\/noscript>/gi, '')
+      .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '');
+  }
+
+  function injectStyle(html, css, id) {
+    var tag = '<style id="' + (id || 'preview-mode') + '">' + css + '</style>';
+    if (/<\/head>/i.test(html)) { return html.replace(/<\/head>/i, tag + '</head>'); }
+    if (/<body\b/i.test(html)) { return html.replace(/<body\b/i, tag + '<body'); }
+    if (/<html\b/i.test(html)) { return html.replace(/<html\b([^>]*)>/i, '<html$1><head>' + tag + '</head>'); }
+    return '<!doctype html><html><head><meta charset="utf-8">' + tag + '</head>' + html + '</html>';
+  }
+
+  function addOgsc(html) {
+    var out = html;
+    if (/<html\b/i.test(out)) {
+      out = out.replace(/<html\b([^>]*)>/i, function (m, a) {
+        return /\bdata-ogsc\b/i.test(a) ? m : '<html' + a + ' data-ogsc="">';
+      });
+    }
+    if (/<body\b/i.test(out)) {
+      out = out.replace(/<body\b([^>]*)>/i, function (m, a) {
+        return /\bdata-ogsc\b/i.test(a) ? m : '<body' + a + ' data-ogsc="">';
+      });
+    }
+    return out;
+  }
+
+  /* mode:
+   *   'light'   — the email as sent, with dark media queries switched off
+   *   'gmail'   — Gmail app style forced inversion (ignores the email's dark CSS)
+   *   'outlook' — Outlook-style dark: the email's own prefers-color-scheme block
+   *               and [data-ogsc] rules switched on, on a dark canvas
+   */
+  function buildPreviewDoc(html, opts) {
+    var mode = (opts && opts.mode) || 'light';
+    var src = stripActive(html);
+    var parts = splitDarkCss(src);
+    var out = parts.html;
+
+    if (mode === 'outlook') {
+      if (parts.darkCss) { out = injectStyle(out, parts.darkCss, 'preview-dark'); }
+      out = addOgsc(out);
+      out = injectStyle(out, 'html{background-color:#0f172a !important;}body{background-color:#0f172a !important;color-scheme:dark;}', 'preview-canvas');
+      return out;
+    }
+    if (mode === 'gmail') {
+      // Forced inversion: invert the whole message, then invert images back so
+      // photos and logos keep their real colours (that is what Gmail does).
+      out = injectStyle(out,
+        'html{background-color:#ffffff !important;filter:invert(1) hue-rotate(180deg) !important;}' +
+        'img,video,picture{filter:invert(1) hue-rotate(180deg) !important;}', 'preview-canvas');
+      return out;
+    }
+    // light
+    out = injectStyle(out, 'html{background-color:#ffffff !important;color-scheme:light;}', 'preview-canvas');
+    return out;
+  }
+
+  // -------------------------------------------------------------------------
+  // HTML -> plain text
+  // -------------------------------------------------------------------------
+
+  function wrapLines(text, width) {
+    if (!width || width < 20) { return text; }
+    return text.split('\n').map(function (line) {
+      if (line.length <= width) { return line; }
+      var words = line.split(' ');
+      var out = [];
+      var cur = '';
+      for (var i = 0; i < words.length; i++) {
+        var w = words[i];
+        if (!cur) { cur = w; }
+        else if (cur.length + 1 + w.length <= width) { cur += ' ' + w; }
+        else { out.push(cur); cur = w; }
+      }
+      if (cur) { out.push(cur); }
+      return out.join('\n');
+    }).join('\n');
+  }
+
+  function extractPlainText(html, opts) {
+    var wrap = opts && typeof opts.wrap === 'number' ? opts.wrap : 0;
+    var s = String(html || '');
+    s = s.replace(/<!--[\s\S]*?-->/g, '');
+    s = s.replace(/<head\b[\s\S]*?<\/head>/gi, '');
+    s = s.replace(/<(style|script|title|noscript)\b[\s\S]*?<\/\1>/gi, '');
+    // Source newlines in an HTML email are layout whitespace, not text. Collapse
+    // them first so table cells on separate source lines stay on one row.
+    s = s.replace(/\s+/g, ' ');
+
+    // Links: keep the label and put the URL in parentheses, like a real text part.
+    s = s.replace(/<a\b[^>]*\bhref\s*=\s*(["'])(.*?)\1[^>]*>([\s\S]*?)<\/a>/gi, function (m, q, href, label) {
+      var text = label.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+      var url = decodeEntities(String(href)).trim();
+      if (!text) { text = url; }
+      if (!url || url.charAt(0) === '#' || url === text) { return text; }
+      if (/^mailto:/i.test(url) && url.slice(7).toLowerCase() === text.toLowerCase()) { return text; }
+      return text + ' (' + url + ')';
+    });
+
+    // Images do not exist in a text part. Roll back explicit <br> to newlines.
+    s = s.replace(/<img\b[^>]*>/gi, '');
+    s = s.replace(/<br\s*\/?>/gi, '\n');
+    s = s.replace(/<hr\b[^>]*>/gi, '\n\n---\n\n');
+
+    // Lists
+    s = s.replace(/<li\b[^>]*>/gi, '\n- ');
+    s = s.replace(/<\/li>/gi, '');
+
+    // Table rows: one line per row, cells separated by a space.
+    s = s.replace(/<\/(td|th)>/gi, ' ');
+    s = s.replace(/<\/tr>/gi, '\n');
+
+    // Block-level tags start a new paragraph.
+    s = s.replace(/<(?:p|div|h[1-6]|table|ul|ol|blockquote|section|header|footer|article)\b[^>]*>/gi, '\n');
+    s = s.replace(/<\/(?:p|div|h[1-6]|table|ul|ol|blockquote|section|header|footer|article)>/gi, '\n\n');
+
+    // Everything else is markup.
+    s = s.replace(/<[^>]+>/g, '');
+    s = decodeEntities(s);
+
+    s = s.replace(/\r\n?/g, '\n');
+    s = s.replace(/[\t\f\v\u00a0 ]+/g, ' ');
+    s = s.split('\n').map(function (l) { return l.replace(/^ +| +$/g, ''); }).join('\n');
+    s = s.replace(/\n{3,}/g, '\n\n');
+    s = s.replace(/^\n+|\n+$/g, '');
+    if (wrap) { s = wrapLines(s, wrap); }
+    return s;
+  }
+
+  function plainTextStats(text) {
+    var s = String(text || '');
+    var words = s.trim() ? s.trim().split(/\s+/).length : 0;
+    var lines = s ? s.split('\n') : [];
+    var longest = 0;
+    for (var i = 0; i < lines.length; i++) { if (lines[i].length > longest) { longest = lines[i].length; } }
+    return { chars: s.length, words: words, lines: lines.length, longest: longest };
+  }
+
+  // Does the email carry any dark-mode handling at all? Used for the status line.
+  function darkSupport(html) {
+    var src = String(html || '');
+    var parts = splitDarkCss(src);
+    return {
+      prefersColorScheme: !!parts.darkCss,
+      ogsc: /\[data-ogsc\]/i.test(src) || /\[data-ogsb\]/i.test(src),
+      colorSchemeMeta: /name\s*=\s*["']color-scheme["']/i.test(src) || /supported-color-schemes/i.test(src)
+    };
+  }
+
+  return {
+    decodeEntities: decodeEntities,
+    splitDarkCss: splitDarkCss,
+    buildPreviewDoc: buildPreviewDoc,
+    extractPlainText: extractPlainText,
+    plainTextStats: plainTextStats,
+    wrapLines: wrapLines,
+    darkSupport: darkSupport
+  };
+});
+</script>
+  <script>/* Built-in sample emails for the free Email Dark Mode Previewer.
+ * Three layouts a real sender ships, with three different levels of dark-mode care:
+ *   receipt    — prefers-color-scheme + [data-ogsc] rules (the job done properly)
+ *   onboarding — prefers-color-scheme only (Outlook.com ignores it in the wild)
+ *   launch     — no dark rules at all (the white flashbang in dark clients)
+ */
+var EMAIL_PRESETS = [
+  {
+    id: "receipt",
+    label: "Receipt",
+    title: "Receipt · Northwind Supply",
+    note: "Dark-mode ready: prefers-color-scheme block and [data-ogsc] rules are both in the <style> tag.",
+    html: `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Your Northwind Supply receipt</title>
+<style>
+  body{margin:0;padding:0;background-color:#f1f5f9;}
+  table{border-collapse:collapse;}
+  img{border:0;display:block;}
+  .preheader{display:none!important;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;}
+  @media (max-width:620px){
+    .container{width:100%!important;}
+    .px{padding-left:20px!important;padding-right:20px!important;}
+    .total-label{text-align:left!important;}
+  }
+  @media (prefers-color-scheme: dark){
+    .dm-bg{background-color:#0b1120!important;}
+    .dm-card{background-color:#111827!important;border-color:#1f2937!important;}
+    .dm-text{color:#f1f5f9!important;}
+    .dm-muted{color:#94a3b8!important;}
+    .dm-border{border-color:#1f2937!important;}
+    .dm-soft{background-color:#1f2937!important;}
+    .dm-tint{background-color:#172554!important;border-color:#1e3a8a!important;}
+    .dm-accent{color:#93c5fd!important;}
+    .dm-btn{background-color:#93c5fd!important;}
+    .dm-btn-text{color:#0b1120!important;}
+  }
+  [data-ogsc] .dm-bg{background-color:#0b1120!important;}
+  [data-ogsc] .dm-card{background-color:#111827!important;border-color:#1f2937!important;}
+  [data-ogsc] .dm-text{color:#f1f5f9!important;}
+  [data-ogsc] .dm-muted{color:#94a3b8!important;}
+  [data-ogsc] .dm-border{border-color:#1f2937!important;}
+  [data-ogsc] .dm-soft{background-color:#1f2937!important;}
+  [data-ogsc] .dm-tint{background-color:#172554!important;border-color:#1e3a8a!important;}
+  [data-ogsc] .dm-accent{color:#93c5fd!important;}
+  [data-ogsc] .dm-btn{background-color:#93c5fd!important;}
+  [data-ogsc] .dm-btn-text{color:#0b1120!important;}
+</style>
+</head>
+<body class="dm-bg" style="margin:0;padding:0;background-color:#f1f5f9;">
+<div class="preheader">Order NS-24817 is confirmed. Your linen apron and two stoneware mugs are on the way.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-bg" style="background-color:#f1f5f9;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" class="container dm-card" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;border:1px solid #e2e8f0;border-radius:12px;">
+        <tr>
+          <td class="px dm-card" style="padding:28px 32px 8px;background-color:#ffffff;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="dm-text" style="font-family:Arial,Helvetica,sans-serif;font-size:20px;line-height:26px;font-weight:bold;color:#0f172a;">Northwind Supply</td>
+                <td align="right" class="dm-muted" style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:18px;color:#64748b;">Order NS-24817</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:8px 32px 0;">
+            <h1 class="dm-text" style="margin:0 0 6px;font-family:Arial,Helvetica,sans-serif;font-size:24px;line-height:30px;color:#0f172a;">Thanks, Maya — your order is confirmed</h1>
+            <p class="dm-muted" style="margin:0 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;color:#64748b;">Placed December 21, 2026 · Shipping to Portland, OR · Arrives Dec 24–26</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:18px 32px 0;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dm-soft" style="background-color:#f8fafc;border-radius:8px;">
+              <tr>
+                <td class="dm-muted" style="padding:12px 16px 6px;font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:16px;letter-spacing:0.08em;text-transform:uppercase;color:#64748b;">Item</td>
+                <td align="center" class="dm-muted" style="padding:12px 8px 6px;font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:16px;letter-spacing:0.08em;text-transform:uppercase;color:#64748b;">Qty</td>
+                <td align="right" class="dm-muted" style="padding:12px 16px 6px;font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:16px;letter-spacing:0.08em;text-transform:uppercase;color:#64748b;">Price</td>
+              </tr>
+              <tr>
+                <td class="dm-text dm-border" style="padding:10px 16px;border-top:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#0f172a;">Linen apron — Sable</td>
+                <td align="center" class="dm-text dm-border" style="padding:10px 8px;border-top:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#0f172a;">1</td>
+                <td align="right" class="dm-text dm-border" style="padding:10px 16px;border-top:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#0f172a;">$48.00</td>
+              </tr>
+              <tr>
+                <td class="dm-text dm-border" style="padding:10px 16px;border-top:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#0f172a;">Stoneware mug — Sand</td>
+                <td align="center" class="dm-text dm-border" style="padding:10px 8px;border-top:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#0f172a;">2</td>
+                <td align="right" class="dm-text dm-border" style="padding:10px 16px;border-top:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#0f172a;">$36.00</td>
+              </tr>
+              <tr>
+                <td colspan="2" class="dm-muted" style="padding:10px 16px 4px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#64748b;">Subtotal</td>
+                <td align="right" class="dm-text" style="padding:10px 16px 4px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#0f172a;">$84.00</td>
+              </tr>
+              <tr>
+                <td colspan="2" class="dm-muted" style="padding:4px 16px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#64748b;">Shipping</td>
+                <td align="right" class="dm-text" style="padding:4px 16px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#0f172a;">$7.95</td>
+              </tr>
+              <tr>
+                <td colspan="2" class="dm-text dm-border" style="padding:10px 16px 14px;border-top:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:22px;font-weight:bold;color:#0f172a;">Total paid</td>
+                <td align="right" class="dm-text dm-border" style="padding:10px 16px 14px;border-top:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:22px;font-weight:bold;color:#0f172a;">$91.95</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="left" style="padding:22px 32px 6px;">
+            <!--[if mso]>
+            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://northwindsupply.example/orders/NS-24817" style="height:44px;v-text-anchor:middle;width:190px;" arcsize="18%" stroke="f" fillcolor="#1d4ed8">
+              <w:anchorlock/>
+              <center style="color:#ffffff;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;">View your order</center>
+            </v:roundrect>
+            <![endif]-->
+            <!--[if !mso]><!-->
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="dm-btn" align="center" bgcolor="#1d4ed8" style="border-radius:8px;background-color:#1d4ed8;">
+                  <a class="dm-btn-text" href="https://northwindsupply.example/orders/NS-24817" style="display:inline-block;padding:12px 24px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:20px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:8px;">View your order</a>
+                </td>
+              </tr>
+            </table>
+            <!--<![endif]-->
+          </td>
+        </tr>
+        <tr>
+          <td class="px dm-muted dm-border" style="padding:18px 32px 26px;border-top:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#64748b;">
+            <p style="margin:0 0 8px;">Questions about this order? Reply to this email or write to <a class="dm-accent" href="mailto:support@northwindsupply.example" style="color:#1d4ed8;text-decoration:underline;">support@northwindsupply.example</a>.</p>
+            <p style="margin:0;">Northwind Supply · 214 Alder Street, Portland, OR 97204 · <a class="dm-accent" href="https://northwindsupply.example/preferences" style="color:#1d4ed8;text-decoration:underline;">Email preferences</a></p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>`
+  },
+  {
+    id: "onboarding",
+    label: "Onboarding",
+    title: "Onboarding · Almanac",
+    note: "Half done: a prefers-color-scheme block is present, but there are no [data-ogsc] rules for Outlook.com.",
+    html: `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Welcome to Almanac</title>
+<style>
+  body{margin:0;padding:0;background-color:#eceff4;}
+  table{border-collapse:collapse;}
+  .preheader{display:none!important;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;}
+  @media (max-width:620px){
+    .container{width:100%!important;}
+    .px{padding-left:20px!important;padding-right:20px!important;}
+    .step-num{display:none!important;}
+  }
+  @media (prefers-color-scheme: dark){
+    .dk-bg{background-color:#0f1115!important;}
+    .dk-card{background-color:#181b21!important;border-color:#2a2f3a!important;}
+    .dk-text{color:#f3f4f6!important;}
+    .dk-muted{color:#9ca3af!important;}
+    .dk-border{border-color:#2a2f3a!important;}
+    .dk-soft{background-color:#22262f!important;}
+    .dk-btn{background-color:#34d399!important;}
+    .dk-btn-text{color:#062e22!important;}
+  }
+</style>
+</head>
+<body class="dk-bg" style="margin:0;padding:0;background-color:#eceff4;">
+<div class="preheader">Three short steps and your first Almanac report is ready to send.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dk-bg" style="background-color:#eceff4;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" class="container dk-card" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;border:1px solid #dde1e8;border-radius:12px;">
+        <tr>
+          <td class="px dk-text" style="padding:26px 32px 4px;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:24px;font-weight:bold;color:#111827;">Almanac</td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:6px 32px 0;">
+            <h1 class="dk-text" style="margin:0 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:24px;line-height:30px;color:#111827;">Welcome aboard, Sam</h1>
+            <p class="dk-muted" style="margin:0 0 18px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#6b7280;">You are two minutes from your first weekly report. Here is the short version of what to do next.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:0 32px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="dk-soft" style="background-color:#f6f7f9;border-radius:8px;">
+              <tr>
+                <td class="dk-muted dk-border" width="44" valign="top" style="padding:14px 0 12px 16px;border-top:1px solid #e5e7eb;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;font-weight:bold;color:#6b7280;">1</td>
+                <td class="dk-border" style="padding:14px 16px 12px 0;border-top:1px solid #e5e7eb;font-family:Arial,Helvetica,sans-serif;">
+                  <p class="dk-text" style="margin:0 0 2px;font-size:15px;line-height:22px;font-weight:bold;color:#111827;">Connect one data source</p>
+                  <p class="dk-muted" style="margin:0;font-size:14px;line-height:20px;color:#6b7280;">Stripe, Shopify or a CSV. One is enough to start.</p>
+                </td>
+              </tr>
+              <tr>
+                <td class="dk-muted dk-border" width="44" valign="top" style="padding:12px 0 12px 16px;border-top:1px solid #e5e7eb;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;font-weight:bold;color:#6b7280;">2</td>
+                <td class="dk-border" style="padding:12px 16px 12px 0;border-top:1px solid #e5e7eb;font-family:Arial,Helvetica,sans-serif;">
+                  <p class="dk-text" style="margin:0 0 2px;font-size:15px;line-height:22px;font-weight:bold;color:#111827;">Pick the three numbers you check weekly</p>
+                  <p class="dk-muted" style="margin:0;font-size:14px;line-height:20px;color:#6b7280;">Revenue, gross margin and refunds is the usual first report.</p>
+                </td>
+              </tr>
+              <tr>
+                <td class="dk-muted dk-border" width="44" valign="top" style="padding:12px 0 14px 16px;border-top:1px solid #e5e7eb;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;font-weight:bold;color:#6b7280;">3</td>
+                <td class="dk-border" style="padding:12px 16px 14px 0;border-top:1px solid #e5e7eb;font-family:Arial,Helvetica,sans-serif;">
+                  <p class="dk-text" style="margin:0 0 2px;font-size:15px;line-height:22px;font-weight:bold;color:#111827;">Send it to your inbox every Monday</p>
+                  <p class="dk-muted" style="margin:0;font-size:14px;line-height:20px;color:#6b7280;">You can change the day or pause it at any time.</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="left" style="padding:22px 32px 8px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="dk-btn" align="center" bgcolor="#059669" style="border-radius:8px;background-color:#059669;">
+                  <a class="dk-btn-text" href="https://almanac.example/setup" style="display:inline-block;padding:12px 24px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:20px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:8px;">Finish setup</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px dk-muted dk-border" style="padding:18px 32px 26px;border-top:1px solid #e5e7eb;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#6b7280;">
+            <p style="margin:0 0 8px;">You are getting this because you created an Almanac account on December 21, 2026.</p>
+            <p style="margin:0;">Almanac · 900 Market Street, San Francisco, CA 94102 · <a class="dk-text" href="https://almanac.example/unsubscribe" style="color:#111827;text-decoration:underline;">Unsubscribe</a></p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>`
+  },
+  {
+    id: "launch",
+    label: "Launch",
+    title: "Launch announcement · Batch Export 2.0",
+    note: "No dark-mode styles at all. Switch to Dark · Outlook: the white card stays bright (the flashbang).",
+    html: `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Batch Export 2.0 is here</title>
+<style>
+  body{margin:0;padding:0;background-color:#f4f4f5;}
+  table{border-collapse:collapse;}
+  .preheader{display:none!important;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;}
+  @media (max-width:620px){
+    .container{width:100%!important;}
+    .px{padding-left:20px!important;padding-right:20px!important;}
+    .hero-title{font-size:24px!important;line-height:30px!important;}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f4f5;">
+<div class="preheader">Batch Export 2.0 ships December 28 — scheduled exports, column presets and a saved filters list.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f4f5;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;border:1px solid #e4e4e7;border-radius:12px;">
+        <tr>
+          <td bgcolor="#f97316" class="px" style="padding:30px 32px;background-color:#f97316;border-radius:12px 12px 0 0;">
+            <p style="margin:0 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:16px;letter-spacing:0.1em;text-transform:uppercase;color:#ffedd5;">Product update · December 2026</p>
+            <h1 class="hero-title" style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:28px;line-height:34px;color:#ffffff;">Batch Export 2.0 is here</h1>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:26px 32px 0;">
+            <p style="margin:0 0 14px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:#18181b;">Hi Jordan — the thing you asked for in the feedback box in October is shipping next week. Batch Export 2.0 turns any saved view into a recurring CSV, XLSX or JSON file in your inbox.</p>
+            <p style="margin:0 0 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:#18181b;">What is new:</p>
+            <ul style="margin:0 0 16px;padding-left:20px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:#18181b;">
+              <li style="margin-bottom:6px;"><strong>Scheduled exports</strong> — daily, weekly or on the 1st of the month, delivered at 7am your time.</li>
+              <li style="margin-bottom:6px;"><strong>Column presets</strong> — save the columns you always delete, and never delete them again.</li>
+              <li style="margin-bottom:6px;"><strong>Shared filter lists</strong> — pin a filter to a workspace so everyone exports the same rows.</li>
+            </ul>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#fffbeb;border:1px solid #fde68a;border-radius:8px;">
+              <tr>
+                <td style="padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#78350f;">Batch Export 2.0 is included in every paid plan. Nothing to install, nothing to pay extra for — just open the Exports tab on December 28.</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="left" style="padding:22px 32px 8px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" bgcolor="#18181b" style="border-radius:8px;background-color:#18181b;">
+                  <a href="https://gridline.example/whats-new/batch-export-2" style="display:inline-block;padding:12px 24px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:20px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:8px;">See what is new</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:18px 32px 26px;border-top:1px solid #e4e4e7;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#71717a;">
+            <p style="margin:0 0 8px;">Gridline · 41 Bridge Road, Austin, TX 78701</p>
+            <p style="margin:0;">You are getting product news because you are on the Gridline team plan. <a href="https://gridline.example/preferences" style="color:#18181b;text-decoration:underline;">Email preferences</a> · <a href="https://gridline.example/unsubscribe" style="color:#18181b;text-decoration:underline;">Unsubscribe</a></p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>`
+  }
+];
+</script>
+  <script>(function () {
+  'use strict';
+  var core = (typeof window !== 'undefined' ? window.EmailPreviewCore : null);
+  if (!core || typeof document === 'undefined') { return; }
+  var frame = document.getElementById('ep-frame');
+  if (!frame) { return; }
+  var presets = (typeof EMAIL_PRESETS !== 'undefined') ? EMAIL_PRESETS : [];
+
+  var state = { preset: presets.length ? presets[0].id : '', width: 'desktop', mode: 'light', view: 'html' };
+  var el = {
+    source: document.getElementById('ep-source'),
+    frame: frame,
+    wrap: document.getElementById('ep-frame-wrap'),
+    stage: document.getElementById('ep-stage'),
+    textWrap: document.getElementById('ep-text-wrap'),
+    text: document.getElementById('ep-text'),
+    textMeta: document.getElementById('ep-text-meta'),
+    status: document.getElementById('ep-status'),
+    support: document.getElementById('ep-support'),
+    copy: document.getElementById('ep-copy'),
+    note: document.getElementById('ep-preset-note')
+  };
+
+  function byId(id) { for (var i = 0; i < presets.length; i++) { if (presets[i].id === id) { return presets[i]; } } return null; }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  function setPressed(id, on) {
+    var b = document.getElementById(id);
+    if (!b) { return; }
+    b.className = 'ep-seg-btn' + (on ? ' is-active' : '');
+    if (typeof b.setAttribute === 'function') { b.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+  }
+
+  function syncButtons() {
+    setPressed('ep-width-desktop', state.width === 'desktop');
+    setPressed('ep-width-mobile', state.width === 'mobile');
+    setPressed('ep-mode-light', state.mode === 'light');
+    setPressed('ep-mode-gmail', state.mode === 'gmail');
+    setPressed('ep-mode-outlook', state.mode === 'outlook');
+    setPressed('ep-tab-html', state.view === 'html');
+    setPressed('ep-tab-text', state.view === 'text');
+    var presets1 = ['receipt', 'onboarding', 'launch'];
+    for (var i = 0; i < presets1.length; i++) {
+      setPressed('ep-preset-' + presets1[i], state.preset === presets1[i]);
+    }
+  }
+
+  function modeLabel() {
+    if (state.mode === 'gmail') { return 'Dark \u00b7 Gmail (forced invert)'; }
+    if (state.mode === 'outlook') { return 'Dark \u00b7 Outlook (dark rules on)'; }
+    return 'Light';
+  }
+
+  function supportText(html) {
+    var d = core.darkSupport(html);
+    return 'Email dark-mode code found: ' +
+      'prefers-color-scheme ' + (d.prefersColorScheme ? '\u2713' : '\u2717') + ' \u00b7 ' +
+      '[data-ogsc] rules ' + (d.ogsc ? '\u2713' : '\u2717') + ' \u00b7 ' +
+      'color-scheme meta ' + (d.colorSchemeMeta ? '\u2713' : '\u2717');
+  }
+
+  function render() {
+    var src = el.source ? el.source.value : '';
+    var p = byId(state.preset);
+    syncButtons();
+
+    if (el.wrap) {
+      el.wrap.className = 'ep-frame-wrap' + (state.width === 'mobile' ? ' is-mobile' : '');
+    }
+    if (el.stage) {
+      el.stage.className = 'ep-stage' + (state.mode === 'light' ? '' : ' is-dark');
+    }
+
+    if (state.view === 'text') {
+      var text = core.extractPlainText(src, { wrap: 72 });
+      var st = core.plainTextStats(text);
+      if (el.text) { el.text.textContent = text || '(nothing to extract yet \u2014 paste an email HTML source)'; }
+      if (el.textMeta) {
+        el.textMeta.textContent = st.chars.toLocaleString('en-US') + ' chars \u00b7 ' + st.words.toLocaleString('en-US') +
+          ' words \u00b7 ' + st.lines + ' lines \u00b7 longest line ' + st.longest;
+      }
+      if (el.stage) { el.stage.hidden = true; }
+      if (el.textWrap) { el.textWrap.hidden = false; }
+      if (el.status) {
+        el.status.textContent = (p ? p.title : 'Custom HTML') + ' \u00b7 Plain text (wrapped at 72 chars) \u00b7 ' +
+          st.chars.toLocaleString('en-US') + ' chars';
+      }
+    } else {
+      if (el.stage) { el.stage.hidden = false; }
+      if (el.textWrap) { el.textWrap.hidden = true; }
+      el.frame.srcdoc = core.buildPreviewDoc(src, { mode: state.mode });
+      var width = state.width === 'mobile' ? 375 : 640;
+      if (el.status) {
+        el.status.textContent = (p ? p.title : 'Custom HTML') + ' \u00b7 ' + width + ' px \u00b7 ' + modeLabel() +
+          ' \u00b7 ' + src.length.toLocaleString('en-US') + ' chars';
+      }
+    }
+    if (el.support) { el.support.textContent = supportText(src); }
+  }
+
+  // Preset buttons
+  ['receipt', 'onboarding', 'launch'].forEach(function (id) {
+    var b = document.getElementById('ep-preset-' + id);
+    if (!b) { return; }
+    b.addEventListener('click', function () {
+      var p = byId(id);
+      if (!p) { return; }
+      state.preset = id;
+      if (el.source) { el.source.value = p.html; }
+      if (el.note) { el.note.textContent = p.note; }
+      render();
+    });
+  });
+
+  // Width / mode / view toggles
+  var widths = [['ep-width-desktop', 'desktop'], ['ep-width-mobile', 'mobile']];
+  widths.forEach(function (pair) {
+    var b = document.getElementById(pair[0]);
+    if (b) { b.addEventListener('click', function () { state.width = pair[1]; render(); }); }
+  });
+  var modes = [['ep-mode-light', 'light'], ['ep-mode-gmail', 'gmail'], ['ep-mode-outlook', 'outlook']];
+  modes.forEach(function (pair) {
+    var b = document.getElementById(pair[0]);
+    if (b) { b.addEventListener('click', function () { state.mode = pair[1]; render(); }); }
+  });
+  var views = [['ep-tab-html', 'html'], ['ep-tab-text', 'text']];
+  views.forEach(function (pair) {
+    var b = document.getElementById(pair[0]);
+    if (b) { b.addEventListener('click', function () { state.view = pair[1]; render(); }); }
+  });
+
+  if (el.source) {
+    el.source.addEventListener('input', function () { state.preset = ''; render(); });
+  }
+
+  if (el.copy) {
+    el.copy.addEventListener('click', function () {
+      var text = el.text ? el.text.textContent : '';
+      if (navigator && navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          if (el.status) { el.status.textContent = 'Plain text copied \u2014 ' + text.length.toLocaleString('en-US') + ' chars'; }
+        }, function () {});
+      }
+    });
+  }
+
+  // Initial state
+  if (!el.source || !el.source.value) {
+    var first = presets[0];
+    if (first && el.source) { el.source.value = first.html; }
+    if (first && el.note) { el.note.textContent = first.note; }
+    state.preset = first ? first.id : '';
+  }
+  render();
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+      <p>Plain, price-checked guides to AI and software for one-to-five truck home service shops.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../final-grade-calculator/">Final grade calculator</a>
+      <a href="../college-gpa-calculator/">College GPA calculator</a>
+      <a href="../weighted-grade-calculator/">Weighted grade calculator</a>
+      <a href="../lut-previewer/">LUT previewer</a>
+      <a href="../table-extractor/">Table to CSV</a>
+      <a href="../airbnb-profit-calculator/">Airbnb profit calculator</a>
+      <a href="../etsy-shopify-fee-calculator/">Etsy &amp; Shopify fee calculator</a>
+      <a href="../email-dark-mode-previewer/">Email dark mode previewer</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+      <a href="../privacy-policy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../disclaimer/">Disclaimer</a>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© 2026 TruckRoll AI. Independent publication — not affiliated with any vendor mentioned. Nothing on this site is legal, tax or trade advice. <a href="../disclaimer/">Read the full disclaimer</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
