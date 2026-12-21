@@ -166,7 +166,7 @@
         <h3 class="ab-subtitle">Reverse price for your target margin</h3>
         <table class="ab-table">
           <tbody>
-            <tr><td>Target net margin</td><td id="ef-target">—</td></tr>
+            <tr><td>Target net margin</td><td id="ef-target-row">—</td></tr>
             <tr class="ab-strong"><td>Recommended item price</td><td id="ef-rec-price">—</td></tr>
             <tr><td>Revenue at that price (item + shipping)</td><td id="ef-rec-gross">—</td></tr>
             <tr><td>Fees at that price</td><td id="ef-rec-fees">—</td></tr>
@@ -480,7 +480,7 @@
      'lbl-commission', 'lbl-processing', 'lbl-listing', 'lbl-ad',
      'rev-price', 'rev-ship', 'rev-gross', 'fee-commission', 'fee-processing', 'fee-listing', 'fee-ad',
      'fee-total', 'cost-cogs', 'cost-packaging', 'cost-shiplabel', 'cost-total', 'net-row',
-     'target', 'rec-price', 'rec-gross', 'rec-fees', 'rec-profit-row', 'breakeven-row', 'gap', 'rec-msg'
+     'target-row', 'rec-price', 'rec-gross', 'rec-fees', 'rec-profit-row', 'breakeven-row', 'gap', 'rec-msg'
     ].forEach(function (k) { out[k] = document.getElementById('ef-' + k); });
 
     var adButtons = [['ef-ad-none', 0], ['ef-ad-12', 12], ['ef-ad-15', 15]];
@@ -553,7 +553,7 @@
       set(out['cost-total'], money2(r.totalCosts));
       set(out['net-row'], money2(r.net));
 
-      set(out.target, pct1(r.targetPct));
+      set(out['target-row'], pct1(r.targetPct));
       set(out['rec-price'], r.reachable ? money2(r.recPrice) : '\u2014');
       set(out['rec-gross'], r.reachable ? money2(r.recGross) : '\u2014');
       set(out['rec-fees'], r.reachable ? money2(r.recFees.total) : '\u2014');
