@@ -113,15 +113,22 @@
 <p>You cannot add the attribute yourself — Outlook adds it. You only supply the rules. An email with a <code>prefers-color-scheme</code> block but no <code>[data-ogsc]</code> block will look right in Apple Mail and get inverted in Outlook.com.</p>
 <h3 id="5-a-vml-button-for-outlook-desktop-a-table-button-for-everyone-else">5. A VML button for Outlook desktop, a table button for everyone else</h3>
 <p>Outlook desktop ignores <code>padding</code> and <code>border-radius</code> on <code>&lt;a&gt;</code> tags, so a padded link collapses into plain text. Use a VML roundrect inside a conditional comment for Outlook, and a table-cell button for everyone else:</p>
-<pre><code>
-
+<pre><code>&lt;!--[if mso]&gt;
+&lt;v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word"
+  href="https://example.com/orders/123" style="height:44px;v-text-anchor:middle;width:190px;"
+  arcsize="18%" stroke="f" fillcolor="#1d4ed8"&gt;
+  &lt;w:anchorlock/&gt;
+  &lt;center style="color:#ffffff;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;"&gt;View your order&lt;/center&gt;
+&lt;/v:roundrect&gt;
+&lt;![endif]--&gt;
+&lt;!--[if !mso]&gt;&lt;!--&gt;
 &lt;table role="presentation" cellpadding="0" cellspacing="0" border="0"&gt;&lt;tr&gt;
   &lt;td class="dm-btn" align="center" bgcolor="#1d4ed8" style="border-radius:8px;background-color:#1d4ed8;"&gt;
     &lt;a class="dm-btn-text" href="https://example.com/orders/123"
        style="display:inline-block;padding:12px 24px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:20px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:8px;"&gt;View your order&lt;/a&gt;
   &lt;/td&gt;
 &lt;/tr&gt;&lt;/table&gt;
-</code></pre>
+&lt;!--&lt;![endif]--&gt;</code></pre>
 <p>The two buttons are never shown together: Outlook sees only the VML, every other client sees only the table button. Keep the text, link and colours identical in both.</p>
 <h3 id="6-preheader-and-the-102-kb-limit">6. Preheader and the 102 KB limit</h3>
 <p>Add the preview line next to the subject as hidden text with <code>mso-hide:all</code> so Outlook hides it too:</p>
