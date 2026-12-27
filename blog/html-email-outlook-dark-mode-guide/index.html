@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Why HTML Emails Break in Outlook Dark Mode (And the Table + VML Fix) | TruckRoll AI</title>
-  <meta name="description" content="Three ways dark mode breaks HTML email — forced inversion, ignored media queries, Outlook.com&#x27;s data-ogsc — plus the table layout, dark CSS and VML button code that survives all of them.">
+  <title>Outlook Dark Mode: Why HTML Email Breaks + Fix | TruckRoll AI</title>
+  <meta name="description" content="Why HTML email breaks in Outlook dark mode: forced inversion, ignored media queries, data-ogsc — plus table layout, dark CSS and VML button code that fixes it.">
   <link rel="canonical" href="https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/">
   <meta property="og:site_name" content="TruckRoll AI">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Why HTML Emails Break in Outlook Dark Mode (And the Table + VML Fix)">
-  <meta property="og:description" content="Three ways dark mode breaks HTML email — forced inversion, ignored media queries, Outlook.com&#x27;s data-ogsc — plus the table layout, dark CSS and VML button code that survives all of them.">
+  <meta property="og:title" content="Outlook Dark Mode: Why HTML Email Breaks + Fix">
+  <meta property="og:description" content="Why HTML email breaks in Outlook dark mode: forced inversion, ignored media queries, data-ogsc — plus table layout, dark CSS and VML button code that fixes it.">
   <meta property="og:url" content="https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/">
   <meta property="og:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
   <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="../../assets/style.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2510N9W4TK"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2510N9W4TK');</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Why HTML Emails Break in Outlook Dark Mode (And the Table + VML Fix)","description":"Three ways dark mode breaks HTML email — forced inversion, ignored media queries, Outlook.com's data-ogsc — plus the table layout, dark CSS and VML button code that survives all of them.","datePublished":"2026-12-21","dateModified":"2026-12-21","url":"https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/","mainEntityOfPage":{"@type":"WebPage","@id":"https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/"},"author":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"articleSection":"Email deliverability","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Outlook Dark Mode: Why HTML Email Breaks + Fix","description":"Why HTML email breaks in Outlook dark mode: forced inversion, ignored media queries, data-ogsc — plus table layout, dark CSS and VML button code that fixes it.","datePublished":"2026-12-21","dateModified":"2026-12-27","url":"https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/","mainEntityOfPage":{"@type":"WebPage","@id":"https://dongudungu.github.io/truckrollai/blog/html-email-outlook-dark-mode-guide/"},"author":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"articleSection":"Email deliverability","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does my HTML email look different in Outlook dark mode?","acceptedAnswer":{"@type":"Answer","text":"Outlook.com and the Outlook app force-invert light colours unless the email declares dark rules with [data-ogsc] selectors. Outlook desktop on Windows does not read @media or invert at all, so a white email stays white. Apple Mail reads prefers-color-scheme. An email built for only one of them breaks in the other two."}},{"@type":"Question","name":"How do I make an HTML email dark mode friendly?","acceptedAnswer":{"@type":"Answer","text":"Use a 600 px table layout with inline light styles, add classes to the colours that should change, and override them in both a @media (prefers-color-scheme: dark) block and a [data-ogsc] block with !important. Add <meta name=\"color-scheme\" content=\"light dark\"> and test in the previewer before sending."}},{"@type":"Question","name":"What is the difference between prefers-color-scheme and [data-ogsc]?","acceptedAnswer":{"@type":"Answer","text":"prefers-color-scheme is a media query that Apple Mail and some apps evaluate. [data-ogsc] is an attribute Outlook.com and the Outlook app add to the document in dark mode so rules written against it apply. Outlook.com does not use the media query, so an email that wants to look right there needs both blocks."}},{"@type":"Question","name":"Why do buttons disappear in Outlook?","acceptedAnswer":{"@type":"Answer","text":"Outlook desktop's Word engine ignores padding and border-radius on links, so a button made from a padded <a> tag collapses. Wrap an Outlook-only <v:roundrect> in <!--[if mso]> and keep a table-cell button in the downlevel-revealed block for every other client."}},{"@type":"Question","name":"Why does Gmail clip my email?","acceptedAnswer":{"@type":"Answer","text":"Gmail clips messages over about 102 KB. Large base64 images and oversized style blocks are usually the cause; host the images and keep each email under about 20 KB."}},{"@type":"Question","name":"Do I need a plain-text version?","acceptedAnswer":{"@type":"Answer","text":"Yes. Spam filters treat HTML-only mail worse, and some recipients read text-only. Extract or write a matching text part with the same links, and send both as a multipart message."}},{"@type":"Question","name":"Is data-ogsb different from data-ogsc?","acceptedAnswer":{"@type":"Answer","text":"Both are added by Outlook.com in dark mode: data-ogsc is used for text colour rules, data-ogsb for background colour rules. Writing both text and background overrides with each prefix covers what Outlook applies automatically."}}]}</script>
 </head>
 <body id="top">
@@ -45,13 +45,13 @@
 <main id="main">
   <article class="post container">
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#articles">Articles</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">Why HTML Emails Break in Outlook Dark Mode (And the Table…</span>
+      <a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#articles">Articles</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">Outlook Dark Mode: Why HTML Email Breaks + Fix</span>
     </nav>
     <header class="post-header">
       <p class="eyebrow">Email deliverability</p>
-      <h1>Why HTML Emails Break in Outlook Dark Mode (And the Table + VML Fix)</h1>
-      <p class="dek">Three ways dark mode breaks HTML email — forced inversion, ignored media queries, Outlook.com&#x27;s data-ogsc — plus the table layout, dark CSS and VML button code that survives all of them.</p>
-      <p class="post-meta">By TruckRoll AI <span aria-hidden="true">·</span> <time datetime="2026-12-21">December 21, 2026</time> <span aria-hidden="true">·</span> 10 min read</p>
+      <h1>Outlook Dark Mode: Why HTML Email Breaks + Fix</h1>
+      <p class="dek">Why HTML email breaks in Outlook dark mode: forced inversion, ignored media queries, data-ogsc — plus table layout, dark CSS and VML button code that fixes it.</p>
+      <p class="post-meta">By TruckRoll AI <span aria-hidden="true">·</span> <time datetime="2026-12-21">December 21, 2026</time> <span aria-hidden="true">·</span> Updated <time datetime="2026-12-27">December 27, 2026</time> <span aria-hidden="true">·</span> 10 min read</p>
     </header>
     <nav class="toc" aria-labelledby="toc-heading">
   <h2 id="toc-heading">In this guide</h2>
