@@ -1237,3 +1237,21 @@ a:hover { color: var(--accent-strong); }
 .ep-support { margin: 0.15rem 0 0; }
 .ep-text-wrap .te-out-head { align-items: center; }
 .ep-text-wrap .te-field-label { margin: 0; }
+
+/* HVAC & plumbing loaded hourly rate calculator */
+.hv-full { grid-column: 1 / -1; }
+.hv-table-3 td:nth-child(2) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  white-space: nowrap;
+  padding-left: 0.75rem;
+}
+.hv-table-3 td:first-child { padding-right: 0.5rem; }
+.hv-kit-line {
+  margin: 0.9rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
