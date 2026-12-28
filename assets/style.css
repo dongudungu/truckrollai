@@ -1255,3 +1255,41 @@ a:hover { color: var(--accent-strong); }
   font-size: 0.94rem;
   line-height: 1.5;
 }
+
+/* Booth rent vs commission calculator */
+.ab-table .ab-sec td[colspan] { white-space: normal; text-align: left; }
+.br-full { grid-column: 1 / -1; }
+.br-table td:not(:first-child) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  padding-left: 0.6rem;
+}
+.br-table td:first-child { text-align: left; padding-left: 0; }
+.br-table .ab-sec td { white-space: normal; }
+.br-table .ab-sec td:not(:first-child) { text-align: right; }
+.br-table .ab-sec td:first-child { text-align: left; }
+.br-compact { font-size: 0.8rem; }
+.br-compact td:not(:first-child) { padding-left: 0.4rem; }
+.br-better { font-weight: 800; }
+.br-better.is-booth { color: #15803d; }
+.br-better.is-comm { color: #b45309; }
+@media (prefers-color-scheme: dark) {
+  .br-better.is-booth { color: #4ade80; }
+  .br-better.is-comm { color: #fbbf24; }
+}
+.br-kit-line {
+  margin: 0.9rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+@media (max-width: 560px) {
+  .br-scen .br-opt { display: none; }
+  .br-scen { font-size: 0.72rem; }
+  .br-scen td:not(:first-child) { white-space: normal; padding-left: 0.3rem; }
+  .br-compact { font-size: 0.68rem; }
+  .br-compact td:not(:first-child) { padding-left: 0.3rem; }
+  .br-compact td:not(:first-child) { white-space: normal; }
+}
