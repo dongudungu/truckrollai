@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://dongudungu.github.io/truckrollai/sitemap.xml
+Sitemap: https://dongudungu.github.io/truckrollai/sitemap-v2.xml
