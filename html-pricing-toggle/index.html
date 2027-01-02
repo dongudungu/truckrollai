@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Pricing Toggle Widget — Live Demo &amp; Copyable HTML | TruckRoll AI</title>
+  <meta name="description" content="Live demo of the EmbedKit 01 pricing toggle: switch monthly and yearly billing, change the accent colour, copy the HTML snippet or download it. No sign-up.">
+  <link rel="canonical" href="https://dongudungu.github.io/truckrollai/html-pricing-toggle/">
+  <meta property="og:site_name" content="TruckRoll AI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Pricing Toggle Widget — Live Demo &amp; Copyable HTML">
+  <meta property="og:description" content="Live demo of the EmbedKit 01 pricing toggle: switch monthly and yearly billing, change the accent colour, copy the HTML snippet or download it. No sign-up.">
+  <meta property="og:url" content="https://dongudungu.github.io/truckrollai/html-pricing-toggle/">
+  <meta property="og:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TruckRoll AI — plain, price-checked guides for home service shops">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dongudungu.github.io/truckrollai/assets/og-default.png">
+  <meta name="theme-color" content="#0f1c2a">
+  <meta name="color-scheme" content="light dark">
+  <meta name="google-site-verification" content="w_bFUxRUcsNczt0t7jTHujs8_uF7z_VXFFeXUVn1qmw">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2510N9W4TK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2510N9W4TK');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://dongudungu.github.io/truckrollai/html-pricing-toggle/#tool","name":"Pricing Toggle Widget — EmbedKit 12 free sample","url":"https://dongudungu.github.io/truckrollai/html-pricing-toggle/","description":"Live demo of the EmbedKit 01 pricing toggle: switch monthly and yearly billing, change the accent colour, copy the HTML snippet or download it. No sign-up.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TruckRoll AI","url":"https://dongudungu.github.io/truckrollai/"},"inLanguage":"en-US"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this pricing toggle widget free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes. The 01 Pricing Toggle is the one free sample from EmbedKit 12: copy the snippet or download the .html file and use it on your own or client sites. There is no sign-up and no account. The other eleven widgets, the offline Live Customizer and the setup guide are only in the paid kit."}},{"@type":"Question","name":"How do I add the pricing toggle to my website?","acceptedAnswer":{"@type":"Answer","text":"Copy the snippet and paste it into a code embed block on your page builder: an Embed element in Webflow, a Custom HTML block in WordPress, an Embed or Code component in Framer, Embed HTML in Wix or Squarespace, a Custom Liquid block in Shopify, or an Embed in Carrd. The snippet is one style block, one section and one short script, so there is nothing else to load."}},{"@type":"Question","name":"How does the monthly and yearly switch work out the price?","acceptedAnswer":{"@type":"Answer","text":"Each plan carries data-monthly and data-yearly attributes; the yearly figure is the total charged once a year. On yearly the widget shows the yearly total ÷ 12 rounded to cents, and the save badge is 1 − yearly ÷ (monthly × 12) rounded to a whole percent. In the example Pro is $24 a month or $230 a year, which reads $19.17 a month and saves 20%. To change prices, edit the two numbers in the markup."}},{"@type":"Question","name":"Can I change the accent colour and does it support dark mode?","acceptedAnswer":{"@type":"Answer","text":"Yes. The accent colour is the --ek-accent value on the root section and the corner radius is --ek-radius. data-ek-theme=\"auto\" follows the visitor's system setting; set it to light or dark to lock one. The controls above the preview do the same edits, and the copied snippet carries whatever accent and theme you picked."}},{"@type":"Question","name":"Will the widget clash with my site's CSS?","acceptedAnswer":{"@type":"Answer","text":"No. Every class starts with ek- and every selector is scoped to the widget, the root resets its own typography, colour and alignment, and the widget does not restyle the host page. The snippet also loads nothing from outside your site: no web fonts, CDN, images or analytics."}},{"@type":"Question","name":"What is in the paid kit that is not on this page?","acceptedAnswer":{"@type":"Answer","text":"EmbedKit 12 adds eleven more widgets — FAQ accordion, testimonial wall, before/after slider, announcement bar, ROI calculator, changelog timeline, comparison table, logo trust strip, step process tabs, cookie consent banner and floating CTA bar — plus the offline Live Customizer and a 6-page setup guide. It is $9.99 one-time with no refunds allowed, and covers unlimited client sites."}},{"@type":"Question","name":"Are refunds allowed on the paid kit?","acceptedAnswer":{"@type":"Answer","text":"No. EmbedKit 12 is a digital download with no refunds allowed. If a file is broken, missing or does not open, email hello@truckrollai.com and it is fixed or replaced the same business day."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dongudungu.github.io/truckrollai/"},{"@type":"ListItem","position":2,"name":"Pricing toggle widget demo","item":"https://dongudungu.github.io/truckrollai/html-pricing-toggle/"}]}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="TruckRoll AI — home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../#articles">Articles</a>
+      <a href="../#calculators">Free calculators</a>
+      <a href="../#tools">Web tools</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container page calc-page tool-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../">Home</a><span aria-hidden="true">/</span><span class="breadcrumb-current" aria-current="page">Pricing toggle widget</span>
+  </nav>
+  <header class="post-header page-header">
+    <p class="eyebrow">Free sample <span aria-hidden="true">·</span> EmbedKit 12, widget 01 <span aria-hidden="true">·</span> no sign-up</p>
+    <h1>Pricing toggle widget — live demo and copyable HTML</h1>
+    <p class="dek">This is the 01 Pricing Toggle from EmbedKit 12, running on this page the way it would after you paste it into a code embed. Switch Monthly and Yearly, try an accent colour or dark mode, then copy the 12.5 KB snippet or download the .html file. The other eleven widgets stay in the paid kit.</p>
+  </header>
+
+  <aside class="tool-cta" aria-label="EmbedKit 12 — the full kit">
+    <div>
+      <p class="tool-cta-kicker">The full kit · $9.99 one-time · No refunds allowed</p>
+      <p class="tool-cta-text"><strong>EmbedKit 12</strong> is the twelve-widget kit this free sample comes from: eleven more drop-in snippets, the offline Live Customizer and a 6-page setup guide. $9.99 one-time · No refunds allowed · Unlimited client sites.</p>
+    </div>
+    <a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/embedkit-12-drop-in-html-widgets?utm_source=truckrollai&amp;utm_medium=webtool&amp;utm_campaign=embedkit-12-demo" target="_blank" rel="noopener">Get EmbedKit 12 — $9.99 <span aria-hidden="true">→</span></a>
+  </aside>
+
+  <section class="ek-demo" aria-labelledby="ek-demo-heading">
+    <div class="ek-demo-head">
+      <p class="eyebrow">Free sample · widget 01</p>
+      <h2 id="ek-demo-heading" class="ek-demo-title">Live preview — 01 Pricing Toggle</h2>
+      <p class="ek-demo-note">The real snippet from the kit, running in this page. Switch Monthly / Yearly, pick an accent colour or a theme, then copy or download the snippet.</p>
+    </div>
+    <div class="ek-bars">
+      <div class="ek-bar" role="group" aria-label="Preview accent colour">
+        <span class="ek-bar-label">Accent</span>
+        <div class="ek-swatches">
+          <button type="button" class="ek-swatch" data-ek-set-accent="#4F46E5" style="--sw:#4F46E5" aria-pressed="true" aria-label="Indigo accent #4F46E5" title="Indigo #4F46E5"></button>
+          <button type="button" class="ek-swatch" data-ek-set-accent="#0F766E" style="--sw:#0F766E" aria-pressed="false" aria-label="Teal accent #0F766E" title="Teal #0F766E"></button>
+          <button type="button" class="ek-swatch" data-ek-set-accent="#C2410C" style="--sw:#C2410C" aria-pressed="false" aria-label="Orange accent #C2410C" title="Orange #C2410C"></button>
+          <button type="button" class="ek-swatch" data-ek-set-accent="#BE123C" style="--sw:#BE123C" aria-pressed="false" aria-label="Rose accent #BE123C" title="Rose #BE123C"></button>
+          <button type="button" class="ek-swatch" data-ek-set-accent="#334155" style="--sw:#334155" aria-pressed="false" aria-label="Slate accent #334155" title="Slate #334155"></button>
+        </div>
+      </div>
+      <div class="ek-bar" role="group" aria-label="Preview theme">
+        <span class="ek-bar-label">Theme</span>
+        <div class="ek-seg">
+          <button type="button" data-ek-set-mode="light" aria-pressed="false">Light</button>
+          <button type="button" data-ek-set-mode="dark" aria-pressed="false">Dark</button>
+          <button type="button" data-ek-set-mode="auto" aria-pressed="true">Auto</button>
+        </div>
+      </div>
+    </div>
+    <div id="ek-demo-preview" class="ek-demo-stage"></div>
+    <noscript><p class="ek-demo-note">The live preview, the copy button and the download button need JavaScript. The snippet is one 12.5 KB HTML file: <a href="01-pricing-toggle.html.txt" download="ek-01-pricing-toggle.html">download the raw file</a>.</p></noscript>
+    <div class="ek-demo-actions">
+      <button type="button" id="ek-copy" class="ek-demo-btn is-primary">Copy snippet</button>
+      <button type="button" id="ek-download" class="ek-demo-btn">Download .html</button>
+      <span id="ek-demo-status" class="ek-demo-status" role="status" aria-live="polite">Snippet: 12.5 KB · monthly + yearly toggle · no CDN, font or image.</span>
+    </div>
+    <p class="ek-demo-meta">Copy and Download use the accent colour and theme you picked above. Prefer no JavaScript? <a href="01-pricing-toggle.html.txt" download="ek-01-pricing-toggle.html">Raw snippet file (12.5 KB)</a>. It is one style block, one root section and one short script — no external requests.</p>
+  </section>
+
+  <div class="prose">
+    <p><strong>The short answer:</strong> the pricing table above is one file — the 01 Pricing Toggle from EmbedKit 12. Switch Monthly to Yearly and each plan recalculates its per-month price from the yearly total; the badge shows the saving on the featured plan ($24 a month vs $230 a year reads $19.17 a month, save 20%). Copy the 12.5 KB snippet or download the .html file and paste it into a code embed — the widget itself loads nothing from outside your site.</p>
+
+    <h2>Where the snippet goes</h2>
+    <ol>
+      <li><strong>Copy</strong> the snippet with the button above — it carries the accent colour and theme you picked.</li>
+      <li><strong>Paste</strong> it into a code embed block: Webflow's Embed element, a WordPress Custom HTML block, Framer's Embed, Wix or Squarespace Embed HTML, Shopify Custom Liquid, or Carrd's Embed.</li>
+      <li><strong>Edit the numbers.</strong> Each plan's <code>data-monthly</code> is the monthly price and <code>data-yearly</code> is the total charged once a year. The accent is <code>--ek-accent</code> and the corner radius is <code>--ek-radius</code> on the root section; <code>data-ek-theme</code> takes <code>auto</code>, <code>light</code> or <code>dark</code>.</li>
+    </ol>
+
+    <h2>The other eleven widgets (paid kit only)</h2>
+    <p>This page is the one free sample. The remaining eleven snippets, the Live Customizer and the 6-page setup guide are in EmbedKit 12 — $9.99 one-time, no refunds allowed, unlimited client sites. None of the code for those eleven widgets is on this page; the list is only what the kit adds.</p>
+    <ul class="ek-kit-list">
+      <li><strong>02 FAQ Accordion</strong> — Live search, category chips, one answer open at a time, and an empty state when nothing matches.</li>
+      <li><strong>03 Testimonial Wall</strong> — Star ratings and tag chips as filters; a three-column grid on desktop, a swipe row on a phone.</li>
+      <li><strong>04 Before / After Slider</strong> — Drag with a mouse or finger, or use the arrow keys, Home and End. Ships with two inline SVG scenes.</li>
+      <li><strong>05 Announcement Bar</strong> — Coupon copy button with a Copied confirmation, a dismiss that is remembered, and an optional countdown.</li>
+      <li><strong>06 ROI Calculator</strong> — Three sliders update monthly savings, yearly savings and how fast the plan pays for itself.</li>
+      <li><strong>07 Changelog Timeline</strong> — Version, date and New / Improved / Fix filters with expandable release notes.</li>
+      <li><strong>08 Comparison Table</strong> — Check and cross matrix; the feature column stays pinned on phones and tapping a plan outlines its column.</li>
+      <li><strong>09 Logo Trust Strip</strong> — A single-row monochrome marquee that pauses on hover, on keyboard focus and with its Pause button.</li>
+      <li><strong>10 Step Process Tabs</strong> — Four tabs with arrow, Home and End keys, a progress bar and a live step label.</li>
+      <li><strong>11 Cookie Consent Banner</strong> — Accept all, reject optional, or open the category switches; the choice is stored in the browser.</li>
+      <li><strong>12 Floating CTA Bar</strong> — A bottom bar that appears once the page scrolls past it; the dismiss is remembered for the session.</li>
+    </ul>
+
+    <h2>What is in the kit</h2>
+    <ul>
+      <li><strong>EmbedKit 12 widget kit</strong> (ZIP, 48.8 KB): twelve single-file snippets — the pricing toggle is the one on this page — plus a token sheet, a README and the licence.</li>
+      <li><strong>EmbedKit Live Customizer</strong> (one offline HTML file, 180 KB): pick any of the twelve, set the accent colour, Light / Dark / Auto, drag the corner radius from 0 to 28 px, preview at desktop width or 390 px, then copy or download the finished snippet. Runs from your hard drive with no network connection.</li>
+      <li><strong>EmbedKit 12 Setup Guide</strong> (6-page PDF): the widget index with the edit point for each one, paste steps for seven builders, tokens and dark mode, six common problems and their fixes, and accessibility and performance checklists.</li>
+    </ul>
+    <p>Tested before listing in headless Chromium at 1280 and 390 px. Not tested: no widget was published on a live Webflow, WordPress, Framer, Wix, Squarespace, Shopify or Carrd account, and Safari, Firefox and real phones were not run. If a file is broken, missing or does not open, email <a href="mailto:hello@truckrollai.com">hello@truckrollai.com</a> and it is fixed or replaced the same business day.</p>
+
+<details class="faq-item">
+<summary>Is this pricing toggle widget free to use?</summary>
+<div class="faq-answer"><p>Yes. The 01 Pricing Toggle is the one free sample from EmbedKit 12: copy the snippet or download the .html file and use it on your own or client sites. There is no sign-up and no account. The other eleven widgets, the offline Live Customizer and the setup guide are only in the paid kit.</p></div>
+</details>
+<details class="faq-item">
+<summary>How do I add the pricing toggle to my website?</summary>
+<div class="faq-answer"><p>Copy the snippet and paste it into a code embed block on your page builder: an Embed element in Webflow, a Custom HTML block in WordPress, an Embed or Code component in Framer, Embed HTML in Wix or Squarespace, a Custom Liquid block in Shopify, or an Embed in Carrd. The snippet is one style block, one section and one short script, so there is nothing else to load.</p></div>
+</details>
+<details class="faq-item">
+<summary>How does the monthly and yearly switch work out the price?</summary>
+<div class="faq-answer"><p>Each plan carries data-monthly and data-yearly attributes; the yearly figure is the total charged once a year. On yearly the widget shows the yearly total ÷ 12 rounded to cents, and the save badge is 1 − yearly ÷ (monthly × 12) rounded to a whole percent. In the example Pro is $24 a month or $230 a year, which reads $19.17 a month and saves 20%. To change prices, edit the two numbers in the markup.</p></div>
+</details>
+<details class="faq-item">
+<summary>Can I change the accent colour and does it support dark mode?</summary>
+<div class="faq-answer"><p>Yes. The accent colour is the --ek-accent value on the root section and the corner radius is --ek-radius. data-ek-theme=&quot;auto&quot; follows the visitor&#x27;s system setting; set it to light or dark to lock one. The controls above the preview do the same edits, and the copied snippet carries whatever accent and theme you picked.</p></div>
+</details>
+<details class="faq-item">
+<summary>Will the widget clash with my site&#x27;s CSS?</summary>
+<div class="faq-answer"><p>No. Every class starts with ek- and every selector is scoped to the widget, the root resets its own typography, colour and alignment, and the widget does not restyle the host page. The snippet also loads nothing from outside your site: no web fonts, CDN, images or analytics.</p></div>
+</details>
+<details class="faq-item">
+<summary>What is in the paid kit that is not on this page?</summary>
+<div class="faq-answer"><p>EmbedKit 12 adds eleven more widgets — FAQ accordion, testimonial wall, before/after slider, announcement bar, ROI calculator, changelog timeline, comparison table, logo trust strip, step process tabs, cookie consent banner and floating CTA bar — plus the offline Live Customizer and a 6-page setup guide. It is $9.99 one-time with no refunds allowed, and covers unlimited client sites.</p></div>
+</details>
+<details class="faq-item">
+<summary>Are refunds allowed on the paid kit?</summary>
+<div class="faq-answer"><p>No. EmbedKit 12 is a digital download with no refunds allowed. If a file is broken, missing or does not open, email hello@truckrollai.com and it is fixed or replaced the same business day.</p></div>
+</details>
+
+    <aside class="cta-box calc-cta" aria-label="EmbedKit 12 — the full 12-widget kit">
+      <p class="eyebrow">From the shop</p>
+      <h2>Want the other eleven widgets and the offline customizer?</h2>
+      <p><strong>EmbedKit 12</strong> ($9.99 one-time) adds eleven more drop-in widgets — FAQ accordion, testimonial wall, before/after slider, announcement bar, ROI calculator, changelog timeline, comparison table, logo trust strip, step process tabs, cookie consent banner and floating CTA bar — along with the offline Live Customizer and the 6-page setup guide. Each snippet is one style block, one section and one short script, with no build step and no CDN.</p>
+      <p class="cta-actions"><a class="btn btn-primary" href="https://truckrollai.gumroad.com/l/embedkit-12-drop-in-html-widgets?utm_source=truckrollai&amp;utm_medium=webtool&amp;utm_campaign=embedkit-12-demo" target="_blank" rel="noopener">Get EmbedKit 12 on Gumroad — $9.99 <span aria-hidden="true">→</span></a></p>
+      <p class="product-small">Instant download · ZIP + offline customizer + 6-page PDF guide · $9.99 one-time · No refunds allowed · Unlimited client sites · Secure checkout on Gumroad</p>
+    </aside>
+
+    <p class="calc-foot">The preview runs entirely in your browser: the widget itself loads nothing and sends nothing anywhere. This page is the free 01 Pricing Toggle sample from EmbedKit 12 — the other eleven widgets, the Live Customizer and the guide are in the paid kit only. See the <a href="../disclaimer/">disclaimer</a>.</p>
+  </div>
+  <section class="related" aria-labelledby="related-heading">
+    <h2 id="related-heading">More free web tools</h2>
+    <div class="card-grid">
+<a class="card" href="../lut-previewer/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">LUT previewer</span>
+  <span class="card-desc">Drop in a photo or frame, compare 24 filmic .cube looks with a before/after wipe, and download two free LUTs.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../table-extractor/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Table to CSV &amp; JSON</span>
+  <span class="card-desc">Paste a table from any web page and get clean CSV, TSV or JSON. Merged cells and links handled.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../airbnb-profit-calculator/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Airbnb profit calculator</span>
+  <span class="card-desc">Net profit, break-even occupancy, the nightly rate you need and a Schedule E deduction estimate.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../etsy-shopify-fee-calculator/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Etsy &amp; Shopify fee calculator</span>
+  <span class="card-desc">Every Etsy or Shopify fee on one order, your net margin, and the price you need for a target margin.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../email-dark-mode-previewer/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Email dark mode previewer</span>
+  <span class="card-desc">Paste HTML email source, test Dark · Gmail and Dark · Outlook at 640 or 375 px, and extract the plain-text twin.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../hvac-hourly-rate-calculator/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">HVAC &amp; plumbing hourly rate calculator</span>
+  <span class="card-desc">Loaded labor $/hr, overhead per billable hour, your CODB floor and the hourly rate a target net margin needs.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+<a class="card" href="../booth-rent-vs-commission-calculator/">
+  <span class="card-tag">Free webtool</span>
+  <span class="card-title">Booth rent vs commission calculator</span>
+  <span class="card-desc">Weekly chair cost vs a commission chair: break-even service sales, clients per week and the yearly difference.</span>
+  <span class="card-foot"><span class="card-more">Open the tool <span aria-hidden="true">→</span></span></span>
+</a>
+    </div>
+  </section>
+  <script>
+(function(){
+  'use strict';
+  var SNIPPET = "\u003c!-- EmbedKit 12 \u00b7 01 Pricing Toggle \u2014 month / year switch with an auto-calculated save % --\u003e\n\u003cstyle\u003e\n/* EmbedKit 12 base - every selector starts with .ek- so host page CSS cannot leak in */\n.ek-w{all:initial;display:block;position:relative;box-sizing:border-box;--ek-accent:#4F46E5;--ek-radius:14px;--ek-bg:#FFFFFF;--ek-surface:#F8FAFC;--ek-ink:#0F172A;--ek-muted:#64748B;--ek-line:#E2E8F0;--ek-accent-ink:#FFFFFF;--ek-good:#059669;--ek-bad:#DC2626;font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;font-size:16px;font-weight:400;font-style:normal;line-height:1.5;letter-spacing:normal;color:var(--ek-ink);text-align:left;text-transform:none;text-decoration:none;white-space:normal;background:var(--ek-bg);border-radius:var(--ek-radius);padding:24px;-webkit-font-smoothing:antialiased}\n.ek-w[data-ek-theme=\"dark\"]{--ek-bg:#0B1220;--ek-surface:#111A2E;--ek-ink:#F1F5F9;--ek-muted:#94A3B8;--ek-line:#1E293B}\n@media (prefers-color-scheme:dark){.ek-w[data-ek-theme=\"auto\"]{--ek-bg:#0B1220;--ek-surface:#111A2E;--ek-ink:#F1F5F9;--ek-muted:#94A3B8;--ek-line:#1E293B}}\n.ek-w *,.ek-w *::before,.ek-w *::after{box-sizing:border-box}\n.ek-w *{margin:0;padding:0;border:0;background:none;font-family:inherit;font-size:inherit;font-weight:inherit;font-style:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;text-transform:none;text-decoration:none;list-style:none;min-width:0}\n.ek-w button,.ek-w input,.ek-w select,.ek-w textarea{appearance:none;-webkit-appearance:none;border-radius:0;font:inherit;color:inherit}\n.ek-w button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}\n.ek-w a{color:inherit;text-decoration:none}\n.ek-w svg{display:block;max-width:100%}\n.ek-w table{border-collapse:collapse;border-spacing:0}\n.ek-w [hidden]{display:none!important}\n.ek-w[hidden]{display:none!important}\n.ek-w :focus-visible{outline:2px solid var(--ek-accent);outline-offset:2px}\n.ek-w ::selection{background:var(--ek-accent);color:var(--ek-accent-ink)}\n.ek-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}\n@media (prefers-reduced-motion:reduce){.ek-w *,.ek-w *::before,.ek-w *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}\n@media (max-width:480px){.ek-w{padding:16px}}\n.ek-pricing{max-width:980px;margin:0 auto}\n.ek-pricing .ek-head{text-align:center;max-width:580px;margin:0 auto 18px}\n.ek-pricing .ek-kicker{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ek-accent)}\n.ek-pricing .ek-title{font-size:clamp(22px,4vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-top:6px}\n.ek-pricing .ek-sub{margin-top:8px;color:var(--ek-muted);font-size:15px}\n.ek-pricing .ek-switch{display:inline-flex;align-items:center;gap:4px;margin-top:16px;padding:4px;border:1px solid var(--ek-line);border-radius:999px;background:var(--ek-surface)}\n.ek-pricing .ek-switch button{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--ek-muted);transition:background .18s ease,color .18s ease}\n.ek-pricing .ek-switch button[aria-pressed=\"true\"]{background:var(--ek-accent);color:var(--ek-accent-ink)}\n.ek-pricing .ek-switch .ek-save{font-size:11px;font-weight:700;padding:2px 6px;border-radius:999px;background:var(--ek-good);color:#FFFFFF;line-height:1.4}\n.ek-pricing .ek-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}\n.ek-pricing .ek-plan{position:relative;display:flex;flex-direction:column;border:1px solid var(--ek-line);border-radius:var(--ek-radius);background:var(--ek-surface);padding:22px 20px 20px}\n.ek-pricing .ek-plan.ek-is-featured{border-color:var(--ek-accent);background:var(--ek-bg);box-shadow:0 0 0 1px var(--ek-accent),0 16px 36px -22px rgba(15,23,42,.45)}\n.ek-pricing .ek-badge{position:absolute;top:-11px;left:20px;background:var(--ek-accent);color:var(--ek-accent-ink);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px}\n.ek-pricing .ek-name{font-size:15px;font-weight:700}\n.ek-pricing .ek-desc{font-size:13px;color:var(--ek-muted);margin-top:2px;min-height:40px}\n.ek-pricing .ek-price{display:flex;align-items:baseline;gap:4px;margin-top:12px}\n.ek-pricing .ek-amount{font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1}\n.ek-pricing .ek-per{font-size:13px;color:var(--ek-muted)}\n.ek-pricing .ek-billed{font-size:12px;color:var(--ek-muted);margin-top:6px;min-height:20px}\n.ek-pricing .ek-feats{margin-top:14px;display:flex;flex-direction:column;gap:8px;flex:1}\n.ek-pricing .ek-feats li{display:flex;gap:8px;font-size:14px;align-items:flex-start}\n.ek-pricing .ek-feats svg{width:16px;height:16px;margin-top:3px;flex:none;color:var(--ek-accent)}\n.ek-pricing .ek-cta{margin-top:18px;display:block;text-align:center;padding:11px 14px;border-radius:calc(var(--ek-radius) - 4px);border:1px solid var(--ek-line);font-weight:700;font-size:14px;background:var(--ek-bg);color:var(--ek-ink);transition:filter .18s ease}\n.ek-pricing .ek-plan.ek-is-featured .ek-cta{background:var(--ek-accent);border-color:var(--ek-accent);color:var(--ek-accent-ink)}\n.ek-pricing .ek-cta:hover{filter:brightness(1.06)}\n.ek-pricing .ek-foot{text-align:center;color:var(--ek-muted);font-size:13px;margin-top:14px}\n@media (max-width:760px){.ek-pricing .ek-grid{grid-template-columns:1fr}.ek-pricing .ek-plan.ek-is-featured{order:-1}.ek-pricing .ek-desc{min-height:0}.ek-pricing .ek-billed{min-height:0}}\n\u003c/style\u003e\n\u003csection class=\"ek-w ek-pricing\" data-ek-theme=\"auto\" style=\"--ek-accent:#4F46E5;--ek-radius:14px\" aria-label=\"Pricing plans\"\u003e\n\u003cdiv class=\"ek-head\"\u003e\n  \u003cp class=\"ek-kicker\"\u003ePricing\u003c/p\u003e\n  \u003ch2 class=\"ek-title\"\u003eSimple pricing for every stage\u003c/h2\u003e\n  \u003cp class=\"ek-sub\"\u003eStart free. Switch to yearly whenever you want two months back.\u003c/p\u003e\n  \u003cdiv class=\"ek-switch\" role=\"group\" aria-label=\"Billing period\"\u003e\n    \u003cbutton type=\"button\" data-ek-billing=\"monthly\" aria-pressed=\"true\"\u003eMonthly\u003c/button\u003e\n    \u003cbutton type=\"button\" data-ek-billing=\"yearly\" aria-pressed=\"false\"\u003eYearly \u003cspan class=\"ek-save\"\u003e-20%\u003c/span\u003e\u003c/button\u003e\n  \u003c/div\u003e\n\u003c/div\u003e\n\u003c!-- EDIT: plan prices - data-monthly is the monthly price, data-yearly is the total charged once a year --\u003e\n\u003cdiv class=\"ek-grid\"\u003e\n  \u003carticle class=\"ek-plan\" data-monthly=\"0\" data-yearly=\"0\"\u003e\n    \u003ch3 class=\"ek-name\"\u003eStarter\u003c/h3\u003e\n    \u003cp class=\"ek-desc\"\u003eFor side projects and one-page sites.\u003c/p\u003e\n    \u003cp class=\"ek-price\"\u003e\u003cspan class=\"ek-amount\"\u003e$0\u003c/span\u003e\u003cspan class=\"ek-per\"\u003e/month\u003c/span\u003e\u003c/p\u003e\n    \u003cp class=\"ek-billed\"\u003eFree forever, no card\u003c/p\u003e\n    \u003cul class=\"ek-feats\"\u003e\n      \u003cli\u003e\u003csvg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 10.5l4 4 8-9\"/\u003e\u003c/svg\u003e\u003cspan\u003e1 project\u003c/span\u003e\u003c/li\u003e\n      \u003cli\u003e\u003csvg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 10.5l4 4 8-9\"/\u003e\u003c/svg\u003e\u003cspan\u003eCommunity support\u003c/span\u003e\u003c/li\u003e\n      \u003cli\u003e\u003csvg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 10.5l4 4 8-9\"/\u003e\u003c/svg\u003e\u003cspan\u003e1 GB storage\u003c/span\u003e\u003c/li\u003e\n    \u003c/ul\u003e\n    \u003ca class=\"ek-cta\" href=\"#starter\"\u003eStart free\u003c/a\u003e\n  \u003c/article\u003e\n  \u003carticle class=\"ek-plan ek-is-featured\" data-monthly=\"24\" data-yearly=\"230\"\u003e\n    \u003cspan class=\"ek-badge\"\u003eMost popular\u003c/span\u003e\n    \u003ch3 class=\"ek-name\"\u003ePro\u003c/h3\u003e\n    \u003cp class=\"ek-desc\"\u003eFor freelancers shipping client sites every month.\u003c/p\u003e\n    \u003cp class=\"ek-price\"\u003e\u003cspan class=\"ek-amount\"\u003e$24\u003c/span\u003e\u003cspan class=\"ek-per\"\u003e/month\u003c/span\u003e\u003c/p\u003e\n    \u003cp class=\"ek-billed\"\u003eBilled monthly\u003c/p\u003e\n    \u003cul class=\"ek-feats\"\u003e\n      \u003cli\u003e\u003csvg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 10.5l4 4 8-9\"/\u003e\u003c/svg\u003e\u003cspan\u003eUnlimited projects\u003c/span\u003e\u003c/li\u003e\n      \u003cli\u003e\u003csvg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 10.5l4 4 8-9\"/\u003e\u003c/svg\u003e\u003cspan\u003eCustom domain\u003c/span\u003e\u003c/li\u003e\n      \u003cli\u003e\u003csvg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 10.5l4 4 8-9\"/\u003e\u003c/svg\u003e\u003cspan\u003ePriority email support\u003c/span\u003e\u003c/li\u003e\n    \u003c/ul\u003e\n    \u003ca class=\"ek-cta\" href=\"#pro\"\u003eChoose Pro\u003c/a\u003e\n  \u003c/article\u003e\n  \u003carticle class=\"ek-plan\" data-monthly=\"79\" data-yearly=\"758\"\u003e\n    \u003ch3 class=\"ek-name\"\u003eStudio\u003c/h3\u003e\n    \u003cp class=\"ek-desc\"\u003eFor small teams with several sites in the air.\u003c/p\u003e\n    \u003cp class=\"ek-price\"\u003e\u003cspan class=\"ek-amount\"\u003e$79\u003c/span\u003e\u003cspan class=\"ek-per\"\u003e/month\u003c/span\u003e\u003c/p\u003e\n    \u003cp class=\"ek-billed\"\u003eBilled monthly\u003c/p\u003e\n    \u003cul class=\"ek-feats\"\u003e\n      \u003cli\u003e\u003csvg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 10.5l4 4 8-9\"/\u003e\u003c/svg\u003e\u003cspan\u003eEverything in Pro\u003c/span\u003e\u003c/li\u003e\n      \u003cli\u003e\u003csvg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 10.5l4 4 8-9\"/\u003e\u003c/svg\u003e\u003cspan\u003e5 team seats\u003c/span\u003e\u003c/li\u003e\n      \u003cli\u003e\u003csvg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 10.5l4 4 8-9\"/\u003e\u003c/svg\u003e\u003cspan\u003eShared billing and roles\u003c/span\u003e\u003c/li\u003e\n    \u003c/ul\u003e\n    \u003ca class=\"ek-cta\" href=\"#studio\"\u003eChoose Studio\u003c/a\u003e\n  \u003c/article\u003e\n\u003c/div\u003e\n\u003cp class=\"ek-foot\"\u003ePrices in USD. Cancel or switch plans any time.\u003c/p\u003e\n\u003c/section\u003e\n\u003cscript\u003e\n(function(){\n  'use strict';\n  var W = typeof window !== 'undefined' ? window : globalThis;\n  W.EKW = W.EKW || {};\n  var api = {};\n  api.round2 = function(n){ return Math.round(n * 100) / 100; };\n  api.savePct = function(monthly, yearly){\n    monthly = Number(monthly); yearly = Number(yearly);\n    if (!(monthly \u003e 0) || !(yearly \u003e= 0)) return 0;\n    var pct = Math.round((1 - yearly / (monthly * 12)) * 100);\n    return pct \u003e 0 ? pct : 0;\n  };\n  api.perMonth = function(monthly, yearly, billing){\n    if (billing === 'yearly') return api.round2(Number(yearly) / 12);\n    return api.round2(monthly);\n  };\n  api.money = function(n){\n    var v = api.round2(Number(n) || 0);\n    var neg = v \u003c 0;\n    v = Math.abs(v);\n    var parts = v.toFixed(2).split('.');\n    var whole = parts[0].replace(/\\B(?=(\\d{3})+(?!\\d))/g, ',');\n    var out = parts[1] === '00' ? whole : whole + '.' + parts[1];\n    return (neg ? '-$' : '$') + out;\n  };\n  api.describe = function(monthly, yearly, billing){\n    var save = api.savePct(monthly, yearly);\n    if (billing === 'yearly') {\n      return {\n        amount: api.money(api.perMonth(monthly, yearly, 'yearly')),\n        per: '/month',\n        billed: Number(yearly) \u003e 0 ? 'Billed ' + api.money(yearly) + ' once a year - save ' + save + '%' : 'Free forever, no card',\n        save: save\n      };\n    }\n    return {\n      amount: api.money(monthly),\n      per: '/month',\n      billed: Number(monthly) \u003e 0 ? 'Billed monthly' : 'Free forever, no card',\n      save: save\n    };\n  };\n  W.EKW['01'] = api;\n  if (typeof document === 'undefined') return;\n\n  function init(root){\n    var btns = root.querySelectorAll('[data-ek-billing]');\n    var badges = root.querySelectorAll('.ek-save');\n    var plans = root.querySelectorAll('.ek-plan');\n    var featured = root.querySelector('.ek-plan.ek-is-featured');\n    var pct = featured ? api.savePct(featured.getAttribute('data-monthly'), featured.getAttribute('data-yearly')) : 0;\n    function render(billing){\n      for (var b = 0; b \u003c btns.length; b++) {\n        btns[b].setAttribute('aria-pressed', btns[b].getAttribute('data-ek-billing') === billing ? 'true' : 'false');\n      }\n      for (var i = 0; i \u003c plans.length; i++) {\n        var p = plans[i];\n        var d = api.describe(p.getAttribute('data-monthly'), p.getAttribute('data-yearly'), billing);\n        var amount = p.querySelector('.ek-amount');\n        var per = p.querySelector('.ek-per');\n        var billed = p.querySelector('.ek-billed');\n        if (amount) amount.textContent = d.amount;\n        if (per) per.textContent = d.per;\n        if (billed) billed.textContent = d.billed;\n      }\n      for (var s = 0; s \u003c badges.length; s++) badges[s].textContent = '-' + pct + '%';\n    }\n    for (var k = 0; k \u003c btns.length; k++) {\n      btns[k].addEventListener('click', function(e){\n        render(e.currentTarget.getAttribute('data-ek-billing'));\n      });\n    }\n    render('monthly');\n  }\n  var roots = document.querySelectorAll('.ek-pricing');\n  for (var r = 0; r \u003c roots.length; r++) init(roots[r]);\n})();\n\u003c/script\u003e\n";
+  var ROOT_OPEN = '<section class="ek-w ek-pricing" data-ek-theme="auto" style="--ek-accent:#4F46E5;--ek-radius:14px"';
+  var accent = '#4F46E5';
+  var mode = 'auto';
+  var host = document.getElementById('ek-demo-preview');
+  var statusEl = document.getElementById('ek-demo-status');
+  var widget = null;
+
+  function rootOpen(){
+    return '<section class="ek-w ek-pricing" data-ek-theme="' + mode + '" style="--ek-accent:' + accent + ';--ek-radius:14px"';
+  }
+  function currentSnippet(){
+    return SNIPPET.replace(ROOT_OPEN, rootOpen());
+  }
+  function setStatus(msg){
+    if (statusEl) statusEl.textContent = msg;
+  }
+  function apply(){
+    if (!widget) return;
+    widget.setAttribute('data-ek-theme', mode);
+    widget.style.setProperty('--ek-accent', accent);
+  }
+  function mount(){
+    if (!host) return;
+    var wrap = document.createElement('div');
+    wrap.innerHTML = SNIPPET;
+    var scripts = wrap.querySelectorAll('script');
+    for (var i = 0; i < scripts.length; i++){
+      var fresh = document.createElement('script');
+      fresh.textContent = scripts[i].textContent;
+      scripts[i].parentNode.replaceChild(fresh, scripts[i]);
+    }
+    while (wrap.firstChild) host.appendChild(wrap.firstChild);
+    widget = host.querySelector('.ek-w.ek-pricing');
+    apply();
+  }
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.left = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copied(text){
+    setStatus('Copied — ' + (text.length / 1024).toFixed(1) + ' KB snippet on your clipboard. Paste it into a code embed.');
+  }
+  function copySnippet(){
+    var text = currentSnippet();
+    var fail = function(){
+      if (legacyCopy(text)) copied(text);
+      else setStatus('The browser blocked the clipboard — use Download .html instead.');
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ copied(text); }, fail);
+    } else {
+      fail();
+    }
+  }
+  function downloadSnippet(){
+    var text = currentSnippet();
+    var blob = new Blob([text], {type: 'text/html;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'ek-01-pricing-toggle.html';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 1500);
+    setStatus('Downloaded ek-01-pricing-toggle.html (' + (blob.size / 1024).toFixed(1) + ' KB).');
+  }
+
+  var accentBtns = document.querySelectorAll('[data-ek-set-accent]');
+  for (var a = 0; a < accentBtns.length; a++){
+    accentBtns[a].addEventListener('click', function(e){
+      var btn = e.currentTarget;
+      accent = btn.getAttribute('data-ek-set-accent');
+      for (var j = 0; j < accentBtns.length; j++){
+        accentBtns[j].setAttribute('aria-pressed', accentBtns[j] === btn ? 'true' : 'false');
+      }
+      apply();
+      setStatus('Accent ' + accent + ' — Copy and Download use it.');
+    });
+  }
+  var modeBtns = document.querySelectorAll('[data-ek-set-mode]');
+  for (var m = 0; m < modeBtns.length; m++){
+    modeBtns[m].addEventListener('click', function(e){
+      var btn = e.currentTarget;
+      mode = btn.getAttribute('data-ek-set-mode');
+      for (var j = 0; j < modeBtns.length; j++){
+        modeBtns[j].setAttribute('aria-pressed', modeBtns[j] === btn ? 'true' : 'false');
+      }
+      apply();
+      setStatus('Theme ' + mode + ' — Copy and Download use it.');
+    });
+  }
+  var copyBtn = document.getElementById('ek-copy');
+  var dlBtn = document.getElementById('ek-download');
+  if (copyBtn) copyBtn.addEventListener('click', copySnippet);
+  if (dlBtn) dlBtn.addEventListener('click', downloadSnippet);
+  mount();
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0f1c2a"/><path d="M13 17h38v9H36v25h-8V26H13z" fill="#ffffff"/><circle cx="46" cy="47" r="6" fill="#f97316"/></svg>TruckRoll <span class="brand-ai">AI</span></a>
+      <p>Plain, price-checked guides to AI and software for one-to-five truck home service shops.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../final-grade-calculator/">Final grade calculator</a>
+      <a href="../college-gpa-calculator/">College GPA calculator</a>
+      <a href="../weighted-grade-calculator/">Weighted grade calculator</a>
+      <a href="../lut-previewer/">LUT previewer</a>
+      <a href="../table-extractor/">Table to CSV</a>
+      <a href="../airbnb-profit-calculator/">Airbnb profit calculator</a>
+      <a href="../etsy-shopify-fee-calculator/">Etsy &amp; Shopify fee calculator</a>
+      <a href="../email-dark-mode-previewer/">Email dark mode previewer</a>
+      <a href="../hvac-hourly-rate-calculator/">HVAC &amp; plumbing hourly rate calculator</a>
+      <a href="../booth-rent-vs-commission-calculator/">Booth rent vs commission calculator</a>
+      <a href="../html-pricing-toggle/">Pricing toggle widget</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+      <a href="../privacy-policy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../disclaimer/">Disclaimer</a>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© 2026 TruckRoll AI. Independent publication — not affiliated with any vendor mentioned. Nothing on this site is legal, tax or trade advice. <a href="../disclaimer/">Read the full disclaimer</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!-- EmbedKit 12 · 01 Pricing Toggle — month / year switch with an auto-calculated save % -->
+<style>
+/* EmbedKit 12 base - every selector starts with .ek- so host page CSS cannot leak in */
+.ek-w{all:initial;display:block;position:relative;box-sizing:border-box;--ek-accent:#4F46E5;--ek-radius:14px;--ek-bg:#FFFFFF;--ek-surface:#F8FAFC;--ek-ink:#0F172A;--ek-muted:#64748B;--ek-line:#E2E8F0;--ek-accent-ink:#FFFFFF;--ek-good:#059669;--ek-bad:#DC2626;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;font-weight:400;font-style:normal;line-height:1.5;letter-spacing:normal;color:var(--ek-ink);text-align:left;text-transform:none;text-decoration:none;white-space:normal;background:var(--ek-bg);border-radius:var(--ek-radius);padding:24px;-webkit-font-smoothing:antialiased}
+.ek-w[data-ek-theme="dark"]{--ek-bg:#0B1220;--ek-surface:#111A2E;--ek-ink:#F1F5F9;--ek-muted:#94A3B8;--ek-line:#1E293B}
+@media (prefers-color-scheme:dark){.ek-w[data-ek-theme="auto"]{--ek-bg:#0B1220;--ek-surface:#111A2E;--ek-ink:#F1F5F9;--ek-muted:#94A3B8;--ek-line:#1E293B}}
+.ek-w *,.ek-w *::before,.ek-w *::after{box-sizing:border-box}
+.ek-w *{margin:0;padding:0;border:0;background:none;font-family:inherit;font-size:inherit;font-weight:inherit;font-style:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;text-transform:none;text-decoration:none;list-style:none;min-width:0}
+.ek-w button,.ek-w input,.ek-w select,.ek-w textarea{appearance:none;-webkit-appearance:none;border-radius:0;font:inherit;color:inherit}
+.ek-w button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}
+.ek-w a{color:inherit;text-decoration:none}
+.ek-w svg{display:block;max-width:100%}
+.ek-w table{border-collapse:collapse;border-spacing:0}
+.ek-w [hidden]{display:none!important}
+.ek-w[hidden]{display:none!important}
+.ek-w :focus-visible{outline:2px solid var(--ek-accent);outline-offset:2px}
+.ek-w ::selection{background:var(--ek-accent);color:var(--ek-accent-ink)}
+.ek-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.ek-w *,.ek-w *::before,.ek-w *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:480px){.ek-w{padding:16px}}
+.ek-pricing{max-width:980px;margin:0 auto}
+.ek-pricing .ek-head{text-align:center;max-width:580px;margin:0 auto 18px}
+.ek-pricing .ek-kicker{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ek-accent)}
+.ek-pricing .ek-title{font-size:clamp(22px,4vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-top:6px}
+.ek-pricing .ek-sub{margin-top:8px;color:var(--ek-muted);font-size:15px}
+.ek-pricing .ek-switch{display:inline-flex;align-items:center;gap:4px;margin-top:16px;padding:4px;border:1px solid var(--ek-line);border-radius:999px;background:var(--ek-surface)}
+.ek-pricing .ek-switch button{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--ek-muted);transition:background .18s ease,color .18s ease}
+.ek-pricing .ek-switch button[aria-pressed="true"]{background:var(--ek-accent);color:var(--ek-accent-ink)}
+.ek-pricing .ek-switch .ek-save{font-size:11px;font-weight:700;padding:2px 6px;border-radius:999px;background:var(--ek-good);color:#FFFFFF;line-height:1.4}
+.ek-pricing .ek-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+.ek-pricing .ek-plan{position:relative;display:flex;flex-direction:column;border:1px solid var(--ek-line);border-radius:var(--ek-radius);background:var(--ek-surface);padding:22px 20px 20px}
+.ek-pricing .ek-plan.ek-is-featured{border-color:var(--ek-accent);background:var(--ek-bg);box-shadow:0 0 0 1px var(--ek-accent),0 16px 36px -22px rgba(15,23,42,.45)}
+.ek-pricing .ek-badge{position:absolute;top:-11px;left:20px;background:var(--ek-accent);color:var(--ek-accent-ink);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.ek-pricing .ek-name{font-size:15px;font-weight:700}
+.ek-pricing .ek-desc{font-size:13px;color:var(--ek-muted);margin-top:2px;min-height:40px}
+.ek-pricing .ek-price{display:flex;align-items:baseline;gap:4px;margin-top:12px}
+.ek-pricing .ek-amount{font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.ek-pricing .ek-per{font-size:13px;color:var(--ek-muted)}
+.ek-pricing .ek-billed{font-size:12px;color:var(--ek-muted);margin-top:6px;min-height:20px}
+.ek-pricing .ek-feats{margin-top:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ek-pricing .ek-feats li{display:flex;gap:8px;font-size:14px;align-items:flex-start}
+.ek-pricing .ek-feats svg{width:16px;height:16px;margin-top:3px;flex:none;color:var(--ek-accent)}
+.ek-pricing .ek-cta{margin-top:18px;display:block;text-align:center;padding:11px 14px;border-radius:calc(var(--ek-radius) - 4px);border:1px solid var(--ek-line);font-weight:700;font-size:14px;background:var(--ek-bg);color:var(--ek-ink);transition:filter .18s ease}
+.ek-pricing .ek-plan.ek-is-featured .ek-cta{background:var(--ek-accent);border-color:var(--ek-accent);color:var(--ek-accent-ink)}
+.ek-pricing .ek-cta:hover{filter:brightness(1.06)}
+.ek-pricing .ek-foot{text-align:center;color:var(--ek-muted);font-size:13px;margin-top:14px}
+@media (max-width:760px){.ek-pricing .ek-grid{grid-template-columns:1fr}.ek-pricing .ek-plan.ek-is-featured{order:-1}.ek-pricing .ek-desc{min-height:0}.ek-pricing .ek-billed{min-height:0}}
+</style>
+<section class="ek-w ek-pricing" data-ek-theme="auto" style="--ek-accent:#4F46E5;--ek-radius:14px" aria-label="Pricing plans">
+<div class="ek-head">
+  <p class="ek-kicker">Pricing</p>
+  <h2 class="ek-title">Simple pricing for every stage</h2>
+  <p class="ek-sub">Start free. Switch to yearly whenever you want two months back.</p>
+  <div class="ek-switch" role="group" aria-label="Billing period">
+    <button type="button" data-ek-billing="monthly" aria-pressed="true">Monthly</button>
+    <button type="button" data-ek-billing="yearly" aria-pressed="false">Yearly <span class="ek-save">-20%</span></button>
+  </div>
+</div>
+<!-- EDIT: plan prices - data-monthly is the monthly price, data-yearly is the total charged once a year -->
+<div class="ek-grid">
+  <article class="ek-plan" data-monthly="0" data-yearly="0">
+    <h3 class="ek-name">Starter</h3>
+    <p class="ek-desc">For side projects and one-page sites.</p>
+    <p class="ek-price"><span class="ek-amount">$0</span><span class="ek-per">/month</span></p>
+    <p class="ek-billed">Free forever, no card</p>
+    <ul class="ek-feats">
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>1 project</span></li>
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Community support</span></li>
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>1 GB storage</span></li>
+    </ul>
+    <a class="ek-cta" href="#starter">Start free</a>
+  </article>
+  <article class="ek-plan ek-is-featured" data-monthly="24" data-yearly="230">
+    <span class="ek-badge">Most popular</span>
+    <h3 class="ek-name">Pro</h3>
+    <p class="ek-desc">For freelancers shipping client sites every month.</p>
+    <p class="ek-price"><span class="ek-amount">$24</span><span class="ek-per">/month</span></p>
+    <p class="ek-billed">Billed monthly</p>
+    <ul class="ek-feats">
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Unlimited projects</span></li>
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Custom domain</span></li>
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Priority email support</span></li>
+    </ul>
+    <a class="ek-cta" href="#pro">Choose Pro</a>
+  </article>
+  <article class="ek-plan" data-monthly="79" data-yearly="758">
+    <h3 class="ek-name">Studio</h3>
+    <p class="ek-desc">For small teams with several sites in the air.</p>
+    <p class="ek-price"><span class="ek-amount">$79</span><span class="ek-per">/month</span></p>
+    <p class="ek-billed">Billed monthly</p>
+    <ul class="ek-feats">
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Everything in Pro</span></li>
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>5 team seats</span></li>
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Shared billing and roles</span></li>
+    </ul>
+    <a class="ek-cta" href="#studio">Choose Studio</a>
+  </article>
+</div>
+<p class="ek-foot">Prices in USD. Cancel or switch plans any time.</p>
+</section>
+<script>
+(function(){
+  'use strict';
+  var W = typeof window !== 'undefined' ? window : globalThis;
+  W.EKW = W.EKW || {};
+  var api = {};
+  api.round2 = function(n){ return Math.round(n * 100) / 100; };
+  api.savePct = function(monthly, yearly){
+    monthly = Number(monthly); yearly = Number(yearly);
+    if (!(monthly > 0) || !(yearly >= 0)) return 0;
+    var pct = Math.round((1 - yearly / (monthly * 12)) * 100);
+    return pct > 0 ? pct : 0;
+  };
+  api.perMonth = function(monthly, yearly, billing){
+    if (billing === 'yearly') return api.round2(Number(yearly) / 12);
+    return api.round2(monthly);
+  };
+  api.money = function(n){
+    var v = api.round2(Number(n) || 0);
+    var neg = v < 0;
+    v = Math.abs(v);
+    var parts = v.toFixed(2).split('.');
+    var whole = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    var out = parts[1] === '00' ? whole : whole + '.' + parts[1];
+    return (neg ? '-$' : '$') + out;
+  };
+  api.describe = function(monthly, yearly, billing){
+    var save = api.savePct(monthly, yearly);
+    if (billing === 'yearly') {
+      return {
+        amount: api.money(api.perMonth(monthly, yearly, 'yearly')),
+        per: '/month',
+        billed: Number(yearly) > 0 ? 'Billed ' + api.money(yearly) + ' once a year - save ' + save + '%' : 'Free forever, no card',
+        save: save
+      };
+    }
+    return {
+      amount: api.money(monthly),
+      per: '/month',
+      billed: Number(monthly) > 0 ? 'Billed monthly' : 'Free forever, no card',
+      save: save
+    };
+  };
+  W.EKW['01'] = api;
+  if (typeof document === 'undefined') return;
+
+  function init(root){
+    var btns = root.querySelectorAll('[data-ek-billing]');
+    var badges = root.querySelectorAll('.ek-save');
+    var plans = root.querySelectorAll('.ek-plan');
+    var featured = root.querySelector('.ek-plan.ek-is-featured');
+    var pct = featured ? api.savePct(featured.getAttribute('data-monthly'), featured.getAttribute('data-yearly')) : 0;
+    function render(billing){
+      for (var b = 0; b < btns.length; b++) {
+        btns[b].setAttribute('aria-pressed', btns[b].getAttribute('data-ek-billing') === billing ? 'true' : 'false');
+      }
+      for (var i = 0; i < plans.length; i++) {
+        var p = plans[i];
+        var d = api.describe(p.getAttribute('data-monthly'), p.getAttribute('data-yearly'), billing);
+        var amount = p.querySelector('.ek-amount');
+        var per = p.querySelector('.ek-per');
+        var billed = p.querySelector('.ek-billed');
+        if (amount) amount.textContent = d.amount;
+        if (per) per.textContent = d.per;
+        if (billed) billed.textContent = d.billed;
+      }
+      for (var s = 0; s < badges.length; s++) badges[s].textContent = '-' + pct + '%';
+    }
+    for (var k = 0; k < btns.length; k++) {
+      btns[k].addEventListener('click', function(e){
+        render(e.currentTarget.getAttribute('data-ek-billing'));
+      });
+    }
+    render('monthly');
+  }
+  var roots = document.querySelectorAll('.ek-pricing');
+  for (var r = 0; r < roots.length; r++) init(roots[r]);
+})();
+</script>
